@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T15:34:40.520594+00:00",
+ "generated": "2026-11-28T16:04:40.724840+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 2973,
-  "cohort_wallets": 1851,
-  "cohort_qualified": 270,
+  "cohort_runs": 2974,
+  "cohort_wallets": 1860,
+  "cohort_qualified": 271,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-28T16:01:36.651070+00:00",
+   "symbol": "TIMMY",
+   "mint": "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Liquidity $22352 < $25000",
+   "entry_price": 0.0001051,
+   "mcap": 105145,
+   "liq": 22351.63,
+   "h1": 255,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-28T15:02:30.732317+00:00",
    "symbol": "Ring",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T01:01:21.077471+00:00",
-   "symbol": "semigenius",
-   "mint": "BPzJyLJZyFZaYqiQsTgYCUj1GCPY2ZY5JNDg5LgwVsGN",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 22.4% > 12% gate",
-   "entry_price": 2.442e-05,
-   "mcap": 24426,
-   "liq": 9875.48,
-   "h1": -15.59,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -773,7 +773,7 @@
     "Santa",
     "Rizzmas"
    ],
-   "last": "2026-11-27 21:30 UTC"
+   "last": "2026-11-28 16:00 UTC"
   },
   {
    "wallet": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "CINU",
-   "tag": "FADING",
-   "h1": -30.0,
-   "ts": "2026-11-27 22:30 UTC"
-  },
-  {
    "symbol": "Santaball",
    "tag": "FADING",
    "h1": -43.5,
@@ -987,14 +981,14 @@
   {
    "symbol": "Fireball",
    "tag": "WATCH",
-   "h1": -3.6,
-   "ts": "2026-11-28 15:30 UTC"
+   "h1": 3.7,
+   "ts": "2026-11-28 16:00 UTC"
   },
   {
    "symbol": "Rizzmas",
    "tag": "WATCH",
-   "h1": 3.0,
-   "ts": "2026-11-28 15:30 UTC"
+   "h1": 0.2,
+   "ts": "2026-11-28 16:00 UTC"
   },
   {
    "symbol": "PRISMEICE",
@@ -1004,15 +998,21 @@
   },
   {
    "symbol": "BITCOINU",
-   "tag": "FADING",
-   "h1": -29.0,
-   "ts": "2026-11-28 15:30 UTC"
+   "tag": "WATCH",
+   "h1": -3.1,
+   "ts": "2026-11-28 16:00 UTC"
   },
   {
    "symbol": "FINGART",
    "tag": "WATCH",
    "h1": 3.7,
    "ts": "2026-11-28 09:00 UTC"
+  },
+  {
+   "symbol": "STEADY",
+   "tag": "WATCH",
+   "h1": 47.8,
+   "ts": "2026-11-28 16:00 UTC"
   }
  ],
  "live_closes": [
