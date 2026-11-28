@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:04:41.977869+00:00",
+ "generated": "2026-11-28T20:34:42.117017+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 2982,
-  "cohort_wallets": 1917,
+  "cohort_runs": 2983,
+  "cohort_wallets": 1926,
   "cohort_qualified": 272,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 15
+   "count": 16
   },
   {
    "reason": "Top holder 17.1% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-28T20:31:55.013503+00:00",
+   "symbol": "tremps",
+   "mint": "9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump",
+   "score": 104,
+   "decision": "SKIP",
+   "reason": "Liquidity $22712 < $25000",
+   "entry_price": 0.0001076,
+   "mcap": 107678,
+   "liq": 22712.19,
+   "h1": 262,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-28T20:31:55.006351+00:00",
+   "symbol": "SOL0",
+   "mint": "XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 2.393e-05,
+   "mcap": 23935,
+   "liq": 9694.17,
+   "h1": -18.96,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-28T20:02:00.180103+00:00",
    "symbol": "NIHATO",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T05:01:03.026861+00:00",
-   "symbol": "tremp",
-   "mint": "DCM36bKUU98LGfhWNrT8Y3g9SXBVh73Pe8MZS39Wpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Liquidity $14348 < $25000",
-   "entry_price": 4.41e-05,
-   "mcap": 44107,
-   "liq": 14348.35,
-   "h1": 50.33,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T05:01:03.022017+00:00",
-   "symbol": "STT",
-   "mint": "A8yib6EJ5FxSnnuJYzkxZciqutc4mk4iyqd1sAZE438E",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 45.1% > 12% gate",
-   "entry_price": 8.824e-06,
-   "mcap": 8811,
-   "liq": 5480.67,
-   "h1": -70.86,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "VOLALITY",
-   "tag": "FADING",
-   "h1": -25.8,
-   "ts": "2026-11-27 06:00 UTC"
-  },
-  {
    "symbol": "SHIA",
    "tag": "WATCH",
    "h1": -1.8,
@@ -993,8 +987,8 @@
   {
    "symbol": "BITCOINU",
    "tag": "WATCH",
-   "h1": -0.7,
-   "ts": "2026-11-28 20:00 UTC"
+   "h1": -2.7,
+   "ts": "2026-11-28 20:30 UTC"
   },
   {
    "symbol": "FINGART",
@@ -1005,14 +999,20 @@
   {
    "symbol": "STEADY",
    "tag": "WATCH",
-   "h1": 27.8,
-   "ts": "2026-11-28 20:00 UTC"
+   "h1": -3.2,
+   "ts": "2026-11-28 20:30 UTC"
   },
   {
    "symbol": "Zhaki",
    "tag": "WATCH",
    "h1": 0.4,
    "ts": "2026-11-28 18:00 UTC"
+  },
+  {
+   "symbol": "XRP1000",
+   "tag": "CHASE",
+   "h1": 242.0,
+   "ts": "2026-11-28 20:30 UTC"
   }
  ],
  "live_closes": [
