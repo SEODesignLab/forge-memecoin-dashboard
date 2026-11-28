@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:34:41.805867+00:00",
+ "generated": "2026-11-28T20:04:41.977869+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 2981,
-  "cohort_wallets": 1913,
+  "cohort_runs": 2982,
+  "cohort_wallets": 1917,
   "cohort_qualified": 272,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 93
+   "count": 92
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -61,19 +61,34 @@
    "count": 4
   },
   {
+   "reason": "Top holder 18.9% > 12% gate",
+   "count": 4
+  },
+  {
    "reason": "Top holder 20.8% > 12% gate",
    "count": 4
   },
   {
    "reason": "Top holder 19.4% > 12% gate",
    "count": 4
-  },
-  {
-   "reason": "Top holder 14.5% > 12% gate",
-   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-28T20:02:00.180103+00:00",
+   "symbol": "NIHATO",
+   "mint": "4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump",
+   "score": 92,
+   "decision": "SKIP",
+   "reason": "Top holder 18.9% > 12% gate",
+   "entry_price": 6.755e-05,
+   "mcap": 67443,
+   "liq": 21161.65,
+   "h1": 129,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-28T19:32:23.724027+00:00",
    "symbol": "SI",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T05:01:03.015786+00:00",
-   "symbol": "MEMES",
-   "mint": "HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 27.6% > 12% gate",
-   "entry_price": 1.857e-05,
-   "mcap": 18548,
-   "liq": 8466.05,
-   "h1": -38.1,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -788,7 +788,7 @@
     "Christmax",
     "Santa"
    ],
-   "last": "2026-11-27 12:00 UTC"
+   "last": "2026-11-28 20:00 UTC"
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
@@ -993,8 +993,8 @@
   {
    "symbol": "BITCOINU",
    "tag": "WATCH",
-   "h1": -1.0,
-   "ts": "2026-11-28 19:30 UTC"
+   "h1": -0.7,
+   "ts": "2026-11-28 20:00 UTC"
   },
   {
    "symbol": "FINGART",
@@ -1005,8 +1005,8 @@
   {
    "symbol": "STEADY",
    "tag": "WATCH",
-   "h1": 78.6,
-   "ts": "2026-11-28 19:30 UTC"
+   "h1": 27.8,
+   "ts": "2026-11-28 20:00 UTC"
   },
   {
    "symbol": "Zhaki",
