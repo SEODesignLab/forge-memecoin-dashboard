@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:34:49.083625+00:00",
+ "generated": "2026-11-29T19:04:49.271610+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3027,
-  "cohort_wallets": 2000,
-  "cohort_qualified": 278,
+  "cohort_runs": 3028,
+  "cohort_wallets": 1500,
+  "cohort_qualified": 281,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -65,15 +65,30 @@
    "count": 5
   },
   {
-   "reason": "Top holder 15.0% > 12% gate",
-   "count": 4
+   "reason": "Top holder 13.5% > 12% gate",
+   "count": 5
   },
   {
-   "reason": "Top holder 13.8% > 12% gate",
+   "reason": "Top holder 15.0% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-29T19:01:30.400153+00:00",
+   "symbol": "GROKTIMUS",
+   "mint": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 13.5% > 12% gate",
+   "entry_price": 0.0001405,
+   "mcap": 140280,
+   "liq": 32715.66,
+   "h1": 210,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-29T17:32:20.011991+00:00",
    "symbol": "PCAT",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T01:31:39.410584+00:00",
-   "symbol": "FAUCET",
-   "mint": "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.000134,
-   "mcap": 134036,
-   "liq": 26529.71,
-   "h1": 196,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "Rizzmas",
-   "tag": "WATCH",
-   "h1": -3.2,
-   "ts": "2026-11-28 17:00 UTC"
-  },
-  {
    "symbol": "PRISMEICE",
    "tag": "CHASE",
    "h1": 270.0,
@@ -969,8 +963,8 @@
   {
    "symbol": "STEADY",
    "tag": "WATCH",
-   "h1": 21.9,
-   "ts": "2026-11-29 18:30 UTC"
+   "h1": 23.4,
+   "ts": "2026-11-29 19:00 UTC"
   },
   {
    "symbol": "Zhaki",
@@ -981,8 +975,8 @@
   {
    "symbol": "XRP1000",
    "tag": "WATCH",
-   "h1": 42.8,
-   "ts": "2026-11-29 18:30 UTC"
+   "h1": 48.2,
+   "ts": "2026-11-29 19:00 UTC"
   },
   {
    "symbol": "SIS",
@@ -993,8 +987,8 @@
   {
    "symbol": "MoonDoge",
    "tag": "WATCH",
-   "h1": 34.5,
-   "ts": "2026-11-29 18:30 UTC"
+   "h1": -4.5,
+   "ts": "2026-11-29 19:00 UTC"
   },
   {
    "symbol": "MemeGuys",
@@ -1010,9 +1004,15 @@
   },
   {
    "symbol": "fsjal",
+   "tag": "CHASE",
+   "h1": 374149.0,
+   "ts": "2026-11-29 19:00 UTC"
+  },
+  {
+   "symbol": "MOSTO",
    "tag": "WATCH",
-   "h1": 0.6,
-   "ts": "2026-11-29 18:30 UTC"
+   "h1": 44.5,
+   "ts": "2026-11-29 19:00 UTC"
   }
  ],
  "live_closes": [
