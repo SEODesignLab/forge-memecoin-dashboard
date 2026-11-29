@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:04:47.074205+00:00",
+ "generated": "2026-11-29T12:34:47.194242+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3014,
-  "cohort_wallets": 1840,
-  "cohort_qualified": 275,
+  "cohort_runs": 3015,
+  "cohort_wallets": 1850,
+  "cohort_qualified": 276,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 88
+   "count": 87
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 42
+   "count": 43
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-29T12:31:48.909816+00:00",
+   "symbol": "PRILIUS",
+   "mint": "GtxKZsGSp22N16kePXXdXLuKoEdLQs5zE1PPtYkPpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 3.38e-05,
+   "mcap": 33780,
+   "liq": 12325.33,
+   "h1": 14.99,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-29T12:01:47.410924+00:00",
    "symbol": "HELIHUSH",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T21:31:53.419571+00:00",
-   "symbol": "Anthropic",
-   "mint": "yYfBcg5AiPpyzqFJF39yJSdFPGEfDqWCj9gJCnQpump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 19.5% > 12% gate",
-   "entry_price": 3.28e-05,
-   "mcap": 32748,
-   "liq": 11500.39,
-   "h1": 12.3,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -975,8 +975,8 @@
   {
    "symbol": "STEADY",
    "tag": "WATCH",
-   "h1": 65.9,
-   "ts": "2026-11-29 12:00 UTC"
+   "h1": 41.6,
+   "ts": "2026-11-29 12:30 UTC"
   },
   {
    "symbol": "Zhaki",
@@ -987,8 +987,8 @@
   {
    "symbol": "XRP1000",
    "tag": "WATCH",
-   "h1": 1.9,
-   "ts": "2026-11-29 12:00 UTC"
+   "h1": -17.3,
+   "ts": "2026-11-29 12:30 UTC"
   },
   {
    "symbol": "SIS",
@@ -998,15 +998,15 @@
   },
   {
    "symbol": "MoonDoge",
-   "tag": "FADING",
-   "h1": -45.4,
-   "ts": "2026-11-29 12:00 UTC"
+   "tag": "WATCH",
+   "h1": 51.1,
+   "ts": "2026-11-29 12:30 UTC"
   },
   {
    "symbol": "MemeGuys",
-   "tag": "WATCH",
-   "h1": 0.1,
-   "ts": "2026-11-29 12:00 UTC"
+   "tag": "FADING",
+   "h1": -21.7,
+   "ts": "2026-11-29 12:30 UTC"
   },
   {
    "symbol": "BITGOIN",
