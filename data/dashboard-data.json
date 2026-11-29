@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:04:43.580075+00:00",
+ "generated": "2026-11-29T01:34:43.725772+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 2992,
-  "cohort_wallets": 1995,
+  "cohort_runs": 2993,
+  "cohort_wallets": 1500,
   "cohort_qualified": 272,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 88
+   "count": 90
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 24
+   "count": 26
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
@@ -61,19 +61,94 @@
    "count": 5
   },
   {
-   "reason": "Top holder 18.9% > 12% gate",
-   "count": 4
-  },
-  {
-   "reason": "Top holder 20.8% > 12% gate",
-   "count": 4
-  },
-  {
    "reason": "Top holder 19.4% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 14.5% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 18.0% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-29T01:31:39.430798+00:00",
+   "symbol": "USD1",
+   "mint": "5wzh3KWio6EJyE7hotM3xMe8XntBgcbZSLrej2KPpump",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 0.0001154,
+   "mcap": 115408,
+   "liq": 32710.07,
+   "h1": 94.73,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-29T01:31:39.426203+00:00",
+   "symbol": "USD1",
+   "mint": "4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 6.918e-05,
+   "mcap": 69033,
+   "liq": 24403.01,
+   "h1": 15.78,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-29T01:31:39.420329+00:00",
+   "symbol": "SIS",
+   "mint": "ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.001734,
+   "mcap": 1734847,
+   "liq": 97388.61,
+   "h1": 7.28,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-29T01:31:39.410584+00:00",
+   "symbol": "FAUCET",
+   "mint": "Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.000134,
+   "mcap": 134036,
+   "liq": 26529.71,
+   "h1": 196,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-29T01:31:39.403627+00:00",
+   "symbol": "fortnite2",
+   "mint": "9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 12.3% > 12% gate",
+   "entry_price": 7.91e-05,
+   "mcap": 78985,
+   "liq": 19233.65,
+   "h1": 251,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-29T01:01:21.383139+00:00",
    "symbol": "BTCButt",
@@ -598,81 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T16:01:36.651070+00:00",
-   "symbol": "TIMMY",
-   "mint": "B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Liquidity $22352 < $25000",
-   "entry_price": 0.0001051,
-   "mcap": 105145,
-   "liq": 22351.63,
-   "h1": 255,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T15:02:30.732317+00:00",
-   "symbol": "Ring",
-   "mint": "6DEX2ozafaHW5xwD1rgpNoQmgvxsHc6vNtqsbpU2pump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 3.848e-05,
-   "mcap": 38482,
-   "liq": 12748.77,
-   "h1": 31.28,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T15:02:30.726022+00:00",
-   "symbol": "2027",
-   "mint": "2rNXHv3NmzbvD3TSixKtSgY47yDNUGXA5wnvdY6jpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 3.575e-05,
-   "mcap": 32541,
-   "liq": 12243.67,
-   "h1": 22.27,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T14:32:15.022427+00:00",
-   "symbol": "GROKSIE",
-   "mint": "5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 3.899e-05,
-   "mcap": 38934,
-   "liq": 12786.84,
-   "h1": 16.8,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T14:01:48.482111+00:00",
-   "symbol": "John",
-   "mint": "EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 1.745e-05,
-   "mcap": 17452,
-   "liq": 8284.85,
-   "h1": -38.58,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -792,18 +792,18 @@
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
-   "hits": 52,
+   "hits": 53,
    "symbols": [
-    "THUG",
     "CBUCKS",
     "Bust",
     "GATO",
     "Bigfoot",
     "WASTED",
     "SIMPS",
-    "CINU"
+    "CINU",
+    "XRP1000"
    ],
-   "last": "2026-11-29 00:00 UTC"
+   "last": "2026-11-29 01:30 UTC"
   },
   {
    "wallet": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "SHIA",
-   "tag": "WATCH",
-   "h1": -1.8,
-   "ts": "2026-11-27 12:30 UTC"
-  },
-  {
    "symbol": "Snowball",
    "tag": "WATCH",
    "h1": -8.1,
@@ -987,8 +981,8 @@
   {
    "symbol": "BITCOINU",
    "tag": "WATCH",
-   "h1": -14.5,
-   "ts": "2026-11-29 01:00 UTC"
+   "h1": -17.6,
+   "ts": "2026-11-29 01:30 UTC"
   },
   {
    "symbol": "FINGART",
@@ -999,8 +993,8 @@
   {
    "symbol": "STEADY",
    "tag": "WATCH",
-   "h1": 51.6,
-   "ts": "2026-11-29 01:00 UTC"
+   "h1": 2.6,
+   "ts": "2026-11-29 01:30 UTC"
   },
   {
    "symbol": "Zhaki",
@@ -1011,8 +1005,14 @@
   {
    "symbol": "XRP1000",
    "tag": "FADING",
-   "h1": -26.7,
-   "ts": "2026-11-29 01:00 UTC"
+   "h1": -27.6,
+   "ts": "2026-11-29 01:30 UTC"
+  },
+  {
+   "symbol": "SIS",
+   "tag": "WATCH",
+   "h1": 7.2,
+   "ts": "2026-11-29 01:30 UTC"
   }
  ],
  "live_closes": [
