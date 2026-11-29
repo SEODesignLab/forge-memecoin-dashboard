@@ -1,16 +1,16 @@
 {
- "generated": "2026-11-29T22:04:50.272294+00:00",
+ "generated": "2026-11-29T22:34:50.397278+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
-  "paper_skips": 499,
-  "paper_buys": 1,
-  "paper_settled": 1,
-  "paper_wins": 1,
-  "paper_win_rate": 1.0,
+  "paper_skips": 500,
+  "paper_buys": 0,
+  "paper_settled": 0,
+  "paper_wins": 0,
+  "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3034,
-  "cohort_wallets": 1561,
+  "cohort_runs": 3035,
+  "cohort_wallets": 1570,
   "cohort_qualified": 282,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 61
+   "count": 62
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
@@ -45,12 +45,12 @@
    "count": 7
   },
   {
-   "reason": "Top holder 19.6% > 12% gate",
+   "reason": "Top holder 19.2% > 12% gate",
    "count": 6
   },
   {
-   "reason": "Top holder 19.2% > 12% gate",
-   "count": 5
+   "reason": "Top holder 19.6% > 12% gate",
+   "count": 6
   },
   {
    "reason": "Top holder 20.0% > 12% gate",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-29T22:31:22.334564+00:00",
+   "symbol": "fuck",
+   "mint": "4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 3.185e-05,
+   "mcap": 31817,
+   "liq": 12044.07,
+   "h1": 11.24,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-29T22:31:22.327654+00:00",
+   "symbol": "IMG",
+   "mint": "6DKAzQnnZ7LkjMdrdsmHMbp6Q1BHpdkrUtBj2H7Kpump",
+   "score": 107,
+   "decision": "SKIP",
+   "reason": "Liquidity $12787 < $25000",
+   "entry_price": 3.872e-05,
+   "mcap": 38666,
+   "liq": 12786.76,
+   "h1": 32.09,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-29T22:31:22.321644+00:00",
+   "symbol": "TRALA",
+   "mint": "BX1nyEPLZdMuWjiAMFDfr3vizrJ2HaKCi5Tvr9Upump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 19.2% > 12% gate",
+   "entry_price": 3.141e-05,
+   "mcap": 31387,
+   "liq": 11239.49,
+   "h1": 7.68,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-29T21:31:32.687461+00:00",
    "symbol": "RSA",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T08:31:02.832450+00:00",
-   "symbol": "Epstein",
-   "mint": "5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 2.732e-05,
-   "mcap": 27329,
-   "liq": 10381.43,
-   "h1": -6.76,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T08:31:02.825302+00:00",
-   "symbol": "BTC",
-   "mint": "BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 3.021e-05,
-   "mcap": 30218,
-   "liq": 11020.99,
-   "h1": 4.88,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T08:01:32.491817+00:00",
-   "symbol": "cyber",
-   "mint": "8nr6X5Xg27vDCtDMRGZjf45L6eVUvXz4kc2iYVeMpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 5.426e-05,
-   "mcap": 54269,
-   "liq": 15972.37,
-   "h1": 84.56,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -773,7 +773,7 @@
     "STEADY",
     "XRP1000"
    ],
-   "last": "2026-11-29 22:00 UTC"
+   "last": "2026-11-29 22:30 UTC"
   },
   {
    "wallet": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
@@ -963,8 +963,8 @@
   {
    "symbol": "STEADY",
    "tag": "WATCH",
-   "h1": 5.2,
-   "ts": "2026-11-29 22:00 UTC"
+   "h1": -7.5,
+   "ts": "2026-11-29 22:30 UTC"
   },
   {
    "symbol": "Zhaki",
@@ -975,8 +975,8 @@
   {
    "symbol": "XRP1000",
    "tag": "WATCH",
-   "h1": -10.1,
-   "ts": "2026-11-29 22:00 UTC"
+   "h1": -11.4,
+   "ts": "2026-11-29 22:30 UTC"
   },
   {
    "symbol": "SIS",
@@ -987,8 +987,8 @@
   {
    "symbol": "MoonDoge",
    "tag": "FADING",
-   "h1": -42.5,
-   "ts": "2026-11-29 22:00 UTC"
+   "h1": -45.5,
+   "ts": "2026-11-29 22:30 UTC"
   },
   {
    "symbol": "MemeGuys",
