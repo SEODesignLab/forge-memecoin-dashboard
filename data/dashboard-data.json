@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:34:45.279085+00:00",
+ "generated": "2026-11-29T07:04:45.494113+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3003,
-  "cohort_wallets": 1664,
+  "cohort_runs": 3004,
+  "cohort_wallets": 1683,
   "cohort_qualified": 273,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 30
+   "count": 32
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
@@ -61,19 +61,49 @@
    "count": 5
   },
   {
-   "reason": "Top holder 19.4% > 12% gate",
-   "count": 4
-  },
-  {
-   "reason": "Top holder 14.5% > 12% gate",
-   "count": 4
-  },
-  {
    "reason": "Top holder 18.0% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 19.3% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 20.5% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-29T07:01:18.527310+00:00",
+   "symbol": "USDC",
+   "mint": "GuPKdBTzzt8yofrGjgfpNBYT9JCJgTe35Lw3Ndiypump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 4.529e-05,
+   "mcap": 45299,
+   "liq": 14294.47,
+   "h1": 53.74,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-29T07:01:18.521502+00:00",
+   "symbol": "Catyo",
+   "mint": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 3.616e-05,
+   "mcap": 36167,
+   "liq": 12178.48,
+   "h1": 23.38,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-29T06:30:57.744005+00:00",
    "symbol": "SANTA",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T17:32:27.891534+00:00",
-   "symbol": "WOKE3",
-   "mint": "ErWB4aW7W1Dj58xjA6v5wSAiTJ17K21FND6fu9rJpump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 0.0002154,
-   "mcap": 215414,
-   "liq": 31439.26,
-   "h1": 20.18,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-28T17:32:27.886141+00:00",
-   "symbol": "TIMMY",
-   "mint": "6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 0.0001421,
-   "mcap": 142200,
-   "liq": 26137.25,
-   "h1": 207,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -732,18 +732,18 @@
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
-   "hits": 120,
+   "hits": 121,
    "symbols": [
-    "Max",
     "Christmax",
     "SIMPS",
     "Santa",
     "SHIA",
     "CINU",
     "STEADY",
-    "XRP1000"
+    "XRP1000",
+    "BITGOIN"
    ],
-   "last": "2026-11-29 04:30 UTC"
+   "last": "2026-11-29 07:00 UTC"
   },
   {
    "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
@@ -987,32 +987,32 @@
   {
    "symbol": "XRP1000",
    "tag": "WATCH",
-   "h1": 23.0,
-   "ts": "2026-11-29 06:30 UTC"
+   "h1": 19.0,
+   "ts": "2026-11-29 07:00 UTC"
   },
   {
    "symbol": "SIS",
    "tag": "WATCH",
-   "h1": -0.3,
-   "ts": "2026-11-29 06:30 UTC"
+   "h1": 6.2,
+   "ts": "2026-11-29 07:00 UTC"
   },
   {
    "symbol": "MoonDoge",
    "tag": "WATCH",
-   "h1": -2.7,
-   "ts": "2026-11-29 06:30 UTC"
+   "h1": -17.7,
+   "ts": "2026-11-29 07:00 UTC"
   },
   {
    "symbol": "MemeGuys",
-   "tag": "FADING",
-   "h1": -25.0,
-   "ts": "2026-11-29 06:30 UTC"
+   "tag": "WATCH",
+   "h1": -8.9,
+   "ts": "2026-11-29 07:00 UTC"
   },
   {
    "symbol": "BITGOIN",
    "tag": "WATCH",
-   "h1": -9.4,
-   "ts": "2026-11-29 06:30 UTC"
+   "h1": -12.7,
+   "ts": "2026-11-29 07:00 UTC"
   }
  ],
  "live_closes": [
