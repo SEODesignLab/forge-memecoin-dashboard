@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T20:34:59.555865+00:00",
+ "generated": "2026-11-30T21:04:59.749876+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3079,
-  "cohort_wallets": 1919,
+  "cohort_runs": 3080,
+  "cohort_wallets": 1923,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 79
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -69,11 +69,41 @@
    "count": 5
   },
   {
-   "reason": "Top holder 20.1% > 12% gate",
+   "reason": "Top holder 20.0% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-30T21:01:22.233937+00:00",
+   "symbol": "EI",
+   "mint": "GCYZn2TvkoqDQV8k8u7ug3YEnVMJfj5XLAPYNoj9pump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "Top holder 16.2% > 12% gate",
+   "entry_price": 5.076e-05,
+   "mcap": 50730,
+   "liq": 14805.32,
+   "h1": 68.13,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-30T21:01:22.229131+00:00",
+   "symbol": "DERP",
+   "mint": "FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001858,
+   "mcap": 185807,
+   "liq": 29458.1,
+   "h1": 434,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-30T20:01:19.190497+00:00",
    "symbol": "HODL",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T06:01:15.133715+00:00",
-   "symbol": "NPC",
-   "mint": "F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
-   "score": 101,
-   "decision": "SKIP",
-   "reason": "Liquidity $24048 < $25000",
-   "entry_price": 0.0001171,
-   "mcap": 117127,
-   "liq": 24047.95,
-   "h1": 292,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T05:31:18.899800+00:00",
-   "symbol": "DUCK",
-   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 14.2% > 12% gate",
-   "entry_price": 7.589e-05,
-   "mcap": 71156,
-   "liq": 18964.59,
-   "h1": 131,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "MOSTO",
     "AURA"
    ],
-   "last": "2026-11-30 18:00 UTC"
+   "last": "2026-11-30 21:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -987,8 +987,8 @@
   {
    "symbol": "MOSTO",
    "tag": "WATCH",
-   "h1": 19.7,
-   "ts": "2026-11-30 20:30 UTC"
+   "h1": 9.1,
+   "ts": "2026-11-30 21:00 UTC"
   },
   {
    "symbol": "AURA",
