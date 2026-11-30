@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:34:00.221615+00:00",
+ "generated": "2026-11-30T23:04:00.407762+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3083,
-  "cohort_wallets": 1942,
+  "cohort_runs": 3084,
+  "cohort_wallets": 1951,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-30T23:00:25.267340+00:00",
+   "symbol": "XORA",
+   "mint": "BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Top holder 20.6% > 12% gate",
+   "entry_price": 3.382e-05,
+   "mcap": 33825,
+   "liq": 12085.2,
+   "h1": 21.09,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-30T22:30:17.393916+00:00",
    "symbol": "Chat",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T14:31:14.394911+00:00",
-   "symbol": "INFINITE",
-   "mint": "GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003264,
-   "mcap": 326305,
-   "liq": 40208.73,
-   "h1": 531,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "XRP1000",
-   "tag": "WATCH",
-   "h1": 1.9,
-   "ts": "2026-11-30 20:00 UTC"
-  },
-  {
    "symbol": "SIS",
    "tag": "WATCH",
    "h1": 24.8,
@@ -1011,8 +1005,14 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 3.7,
-   "ts": "2026-11-30 22:30 UTC"
+   "h1": 1.7,
+   "ts": "2026-11-30 23:00 UTC"
+  },
+  {
+   "symbol": "Echo",
+   "tag": "WATCH",
+   "h1": 2.0,
+   "ts": "2026-11-30 23:00 UTC"
   }
  ],
  "live_closes": [
