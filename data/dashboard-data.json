@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:04:59.092953+00:00",
+ "generated": "2026-11-30T19:34:59.226679+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3076,
-  "cohort_wallets": 1899,
+  "cohort_runs": 3077,
+  "cohort_wallets": 1905,
   "cohort_qualified": 286,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 80
+   "count": 79
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-30T19:31:12.664098+00:00",
+   "symbol": "ALLIN",
+   "mint": "B99XvpnBohCts9uV6q1esUdeVPp63kJA34zCa4yRpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Liquidity $22130 < $25000",
+   "entry_price": 0.0001073,
+   "mcap": 107348,
+   "liq": 22129.82,
+   "h1": 267,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-30T19:31:12.659350+00:00",
+   "symbol": "SI",
+   "mint": "FmnrghRKA5LhRVbtsnjzEPcse86S5d2mHqY6ph6qpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 13.0% > 12% gate",
+   "entry_price": 0.0001326,
+   "mcap": 132504,
+   "liq": 24950.99,
+   "h1": 354,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-30T19:31:12.653173+00:00",
+   "symbol": "PUMPCAT",
+   "mint": "83Sak13y3trqxSNS7FwqEvfA3FAA2QfGLLXSEf3rpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 19.3% > 12% gate",
+   "entry_price": 6.529e-05,
+   "mcap": 65291,
+   "liq": 20961.09,
+   "h1": 44.95,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-30T19:01:37.454882+00:00",
    "symbol": "Q",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T05:01:15.144383+00:00",
-   "symbol": "Peepleware",
-   "mint": "9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 27.5% > 12% gate",
-   "entry_price": 3.225e-05,
-   "mcap": 32256,
-   "liq": 14543.29,
-   "h1": -72.52,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T05:01:15.138003+00:00",
-   "symbol": "Coin",
-   "mint": "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Liquidity $19208 < $25000",
-   "entry_price": 7.258e-05,
-   "mcap": 72479,
-   "liq": 19208.09,
-   "h1": -9.07,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T05:01:15.132559+00:00",
-   "symbol": "BIB",
-   "mint": "8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 32.5% > 12% gate",
-   "entry_price": 1.345e-05,
-   "mcap": 13450,
-   "liq": 7240.79,
-   "h1": -53.49,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -951,8 +951,8 @@
   {
    "symbol": "XRP1000",
    "tag": "WATCH",
-   "h1": -2.8,
-   "ts": "2026-11-30 19:00 UTC"
+   "h1": -6.8,
+   "ts": "2026-11-30 19:30 UTC"
   },
   {
    "symbol": "SIS",
