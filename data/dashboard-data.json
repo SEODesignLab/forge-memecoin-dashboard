@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T05:04:52.543872+00:00",
+ "generated": "2026-11-30T05:34:52.702329+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3048,
-  "cohort_wallets": 1684,
+  "cohort_runs": 3049,
+  "cohort_wallets": 1691,
   "cohort_qualified": 284,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-30T05:31:18.899800+00:00",
+   "symbol": "DUCK",
+   "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 14.2% > 12% gate",
+   "entry_price": 7.589e-05,
+   "mcap": 71156,
+   "liq": 18964.59,
+   "h1": 131,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-30T05:31:18.891093+00:00",
+   "symbol": "AIB",
+   "mint": "bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "Chase filter: +946% in 1h > 40% cap",
+   "entry_price": 0.0003769,
+   "mcap": 376857,
+   "liq": 43879.31,
+   "h1": 946,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-30T05:01:15.151331+00:00",
    "symbol": "Coinbase",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T16:31:39.752549+00:00",
-   "symbol": "SI",
-   "mint": "8R2cKbYBMHV1tRKtyh896iVbsfygeqHxeyvGBcDVpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 13.2% > 12% gate",
-   "entry_price": 8.037e-05,
-   "mcap": 80229,
-   "liq": 19344.31,
-   "h1": 170,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T16:31:39.746753+00:00",
-   "symbol": "BADEND",
-   "mint": "6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump",
-   "score": 99,
-   "decision": "SKIP",
-   "reason": "Mint/freeze not renounced",
-   "entry_price": 6.794e-05,
-   "mcap": 67897,
-   "liq": 17424.14,
-   "h1": 69.91,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "MOSTO",
     "AURA"
    ],
-   "last": "2026-11-30 03:30 UTC"
+   "last": "2026-11-30 05:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -943,16 +943,10 @@
  ],
  "mints": [
   {
-   "symbol": "FINGART",
-   "tag": "WATCH",
-   "h1": 3.7,
-   "ts": "2026-11-28 09:00 UTC"
-  },
-  {
    "symbol": "STEADY",
    "tag": "WATCH",
-   "h1": -7.9,
-   "ts": "2026-11-30 05:00 UTC"
+   "h1": 0.3,
+   "ts": "2026-11-30 05:30 UTC"
   },
   {
    "symbol": "Zhaki",
@@ -963,8 +957,8 @@
   {
    "symbol": "XRP1000",
    "tag": "WATCH",
-   "h1": -5.8,
-   "ts": "2026-11-30 05:00 UTC"
+   "h1": -8.5,
+   "ts": "2026-11-30 05:30 UTC"
   },
   {
    "symbol": "SIS",
@@ -1005,14 +999,20 @@
   {
    "symbol": "AURA",
    "tag": "WATCH",
-   "h1": 1.2,
-   "ts": "2026-11-30 05:00 UTC"
+   "h1": 2.3,
+   "ts": "2026-11-30 05:30 UTC"
   },
   {
    "symbol": "Dogetimus",
    "tag": "FADING",
    "h1": -26.9,
    "ts": "2026-11-30 04:00 UTC"
+  },
+  {
+   "symbol": "AIB",
+   "tag": "CHASE",
+   "h1": 946.0,
+   "ts": "2026-11-30 05:30 UTC"
   }
  ],
  "live_closes": [
