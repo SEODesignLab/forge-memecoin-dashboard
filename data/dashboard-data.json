@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:04:00.407762+00:00",
+ "generated": "2026-11-30T23:34:00.551247+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3084,
-  "cohort_wallets": 1951,
+  "cohort_runs": 3085,
+  "cohort_wallets": 1968,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 80
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -37,12 +37,12 @@
    "count": 11
   },
   {
-   "reason": "Top holder 17.1% > 12% gate",
-   "count": 7
+   "reason": "Top holder 18.6% > 12% gate",
+   "count": 6
   },
   {
-   "reason": "Top holder 18.6% > 12% gate",
-   "count": 7
+   "reason": "Top holder 17.1% > 12% gate",
+   "count": 6
   },
   {
    "reason": "Top holder 16.3% > 12% gate",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-30T23:30:16.363248+00:00",
+   "symbol": "CS",
+   "mint": "skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003521,
+   "mcap": 352197,
+   "liq": 41999.2,
+   "h1": 160,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-30T23:30:16.352754+00:00",
+   "symbol": "Winston",
+   "mint": "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+   "score": 103,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003662,
+   "mcap": 366210,
+   "liq": 44254.9,
+   "h1": 297,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-30T23:30:16.345330+00:00",
+   "symbol": "Larpinu",
+   "mint": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 12.6% > 12% gate",
+   "entry_price": 9.799e-05,
+   "mcap": 97813,
+   "liq": 22602.67,
+   "h1": 227,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-30T23:00:25.267340+00:00",
    "symbol": "XORA",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T15:31:12.062265+00:00",
-   "symbol": "SLOP",
-   "mint": "Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Liquidity $11741 < $25000",
-   "entry_price": 2.201e-05,
-   "mcap": 22014,
-   "liq": 11741.23,
-   "h1": -24.99,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T15:01:30.444509+00:00",
-   "symbol": "PEELY",
-   "mint": "83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "Liquidity $17387 < $25000",
-   "entry_price": 6.662e-05,
-   "mcap": 66512,
-   "liq": 17387.49,
-   "h1": 126,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T14:31:14.399784+00:00",
-   "symbol": "INFINITE",
-   "mint": "AVaWGQgvM2fqQLmuYB5xeNpbuQ9n6uaxEjTcewHupump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 19.5% > 12% gate",
-   "entry_price": 3.717e-05,
-   "mcap": 37133,
-   "liq": 12374.72,
-   "h1": 26.9,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "SIS",
-   "tag": "WATCH",
-   "h1": 24.8,
-   "ts": "2026-11-29 11:30 UTC"
-  },
-  {
    "symbol": "MoonDoge",
    "tag": "FADING",
    "h1": -45.5,
@@ -1005,14 +999,20 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 1.7,
-   "ts": "2026-11-30 23:00 UTC"
+   "h1": 6.9,
+   "ts": "2026-11-30 23:30 UTC"
   },
   {
    "symbol": "Echo",
    "tag": "WATCH",
-   "h1": 2.0,
-   "ts": "2026-11-30 23:00 UTC"
+   "h1": -13.5,
+   "ts": "2026-11-30 23:30 UTC"
+  },
+  {
+   "symbol": "GROKTIMUS",
+   "tag": "WATCH",
+   "h1": 37.7,
+   "ts": "2026-11-30 23:30 UTC"
   }
  ],
  "live_closes": [
