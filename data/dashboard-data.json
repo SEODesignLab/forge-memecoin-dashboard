@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:04:58.399219+00:00",
+ "generated": "2026-11-30T17:34:58.571449+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3072,
-  "cohort_wallets": 1873,
+  "cohort_runs": 3073,
+  "cohort_wallets": 1884,
   "cohort_qualified": 286,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 79
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-11-30T17:31:16.276274+00:00",
+   "symbol": "SHIT",
+   "mint": "E4JUoevuCryxy8une8Z2Pzw9CeXb1cdyNtSYCSJMpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Top holder 17.7% > 12% gate",
+   "entry_price": 3.627e-05,
+   "mcap": 36236,
+   "liq": 12572.71,
+   "h1": 21.53,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-11-30T17:31:16.271681+00:00",
+   "symbol": "Yumi",
+   "mint": "3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump",
+   "score": 104,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0002012,
+   "mcap": 201256,
+   "liq": 31042.45,
+   "h1": 486,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-30T17:01:24.107260+00:00",
    "symbol": "HUBBZ",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T23:32:00.366087+00:00",
-   "symbol": "Sigma",
-   "mint": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 13.8% > 12% gate",
-   "entry_price": 8.874e-05,
-   "mcap": 88595,
-   "liq": 20504.06,
-   "h1": 179,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-29T23:32:00.361163+00:00",
-   "symbol": "Kimchi",
-   "mint": "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0004117,
-   "mcap": 411742,
-   "liq": 45770.87,
-   "h1": 355,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -951,8 +951,8 @@
   {
    "symbol": "XRP1000",
    "tag": "WATCH",
-   "h1": -5.2,
-   "ts": "2026-11-30 17:00 UTC"
+   "h1": -7.7,
+   "ts": "2026-11-30 17:30 UTC"
   },
   {
    "symbol": "SIS",
@@ -987,8 +987,8 @@
   {
    "symbol": "MOSTO",
    "tag": "WATCH",
-   "h1": -17.3,
-   "ts": "2026-11-30 17:00 UTC"
+   "h1": 1.2,
+   "ts": "2026-11-30 17:30 UTC"
   },
   {
    "symbol": "AURA",
