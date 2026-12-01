@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:04:06.780085+00:00",
+ "generated": "2026-12-01T18:34:06.937037+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3122,
-  "cohort_wallets": 1628,
+  "cohort_runs": 3123,
+  "cohort_wallets": 1650,
   "cohort_qualified": 288,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 79
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -61,19 +61,64 @@
    "count": 5
   },
   {
-   "reason": "Top holder 14.8% > 12% gate",
-   "count": 4
-  },
-  {
    "reason": "Top holder 18.0% > 12% gate",
    "count": 4
   },
   {
    "reason": "Top holder 13.5% > 12% gate",
    "count": 4
+  },
+  {
+   "reason": "Top holder 20.0% > 12% gate",
+   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T18:30:46.935093+00:00",
+   "symbol": "THEO",
+   "mint": "5PPYEyj9btfdspoJWeCdzuGwkUZScvdEd3z8eQLfpump",
+   "score": 104,
+   "decision": "SKIP",
+   "reason": "Top holder 19.9% > 12% gate",
+   "entry_price": 3.027e-05,
+   "mcap": 30232,
+   "liq": 11202.63,
+   "h1": 2.46,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T18:30:46.930571+00:00",
+   "symbol": "AST",
+   "mint": "8f7kmPP1heDyUmWkNP41TBtmp2f8woDxEAW7W9CBpump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "Top holder 17.6% > 12% gate",
+   "entry_price": 4.06e-05,
+   "mcap": 40579,
+   "liq": 13165.96,
+   "h1": 32.86,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T18:30:46.924230+00:00",
+   "symbol": "PURRPS",
+   "mint": "GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump",
+   "score": 107,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001645,
+   "mcap": 164514,
+   "liq": 28043.4,
+   "h1": 346,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T17:30:30.262844+00:00",
    "symbol": "DARKAGE",
@@ -629,51 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T02:30:22.309500+00:00",
-   "symbol": "WLFI",
-   "mint": "GNCGinXbvUpdrqpF6PnbsMAsjGC2tZwvrZ5ggjfDpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 15.7% > 12% gate",
-   "entry_price": 5.111e-05,
-   "mcap": 51117,
-   "liq": 14971.47,
-   "h1": 67.79,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T02:30:22.301943+00:00",
-   "symbol": "GROKTIMUS",
-   "mint": "ApjDvQHuRTb8bVSC3THBzmgVFV9ThhBLbMCxBx8cpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 17.5% > 12% gate",
-   "entry_price": 4.482e-05,
-   "mcap": 44754,
-   "liq": 13942.14,
-   "h1": 38.94,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T02:30:22.292708+00:00",
-   "symbol": "PEGE",
-   "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0005635,
-   "mcap": 563600,
-   "liq": 54869.15,
-   "h1": 508,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -729,7 +729,7 @@
     "MOSTO",
     "AURA"
    ],
-   "last": "2026-12-01 17:30 UTC"
+   "last": "2026-12-01 18:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -774,7 +774,7 @@
     "MOSTO",
     "CBUCKS"
    ],
-   "last": "2026-12-01 05:00 UTC"
+   "last": "2026-12-01 18:30 UTC"
   },
   {
    "wallet": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
@@ -976,8 +976,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 5.1,
-   "ts": "2026-12-01 18:00 UTC"
+   "h1": -5.4,
+   "ts": "2026-12-01 18:30 UTC"
   },
   {
    "symbol": "Echo",
@@ -988,20 +988,20 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "FADING",
-   "h1": -44.3,
-   "ts": "2026-12-01 18:00 UTC"
+   "h1": -27.0,
+   "ts": "2026-12-01 18:30 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": -2.8,
-   "ts": "2026-12-01 18:00 UTC"
+   "h1": -19.1,
+   "ts": "2026-12-01 18:30 UTC"
   },
   {
    "symbol": "SICLA",
    "tag": "WATCH",
-   "h1": 17.2,
-   "ts": "2026-12-01 18:00 UTC"
+   "h1": -7.6,
+   "ts": "2026-12-01 18:30 UTC"
   },
   {
    "symbol": "xoxa",
