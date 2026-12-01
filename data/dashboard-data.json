@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-01T09:34:03.940179+00:00",
+ "generated": "2026-12-01T10:04:04.125460+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
-  "paper_skips": 500,
-  "paper_buys": 0,
+  "paper_skips": 499,
+  "paper_buys": 1,
   "paper_settled": 0,
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3105,
-  "cohort_wallets": 1805,
+  "cohort_runs": 3106,
+  "cohort_wallets": 1828,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T10:00:24.659476+00:00",
+   "symbol": "MUUNGKEY",
+   "mint": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
+   "score": 95,
+   "decision": "PAPER_BUY",
+   "reason": "OK study:holder10%full,unlockedLP\u00d70.85,band85-99",
+   "entry_price": 0.0001244,
+   "mcap": 124412,
+   "liq": 25158.79,
+   "h1": -29.28,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T09:30:15.929627+00:00",
    "symbol": "FIGHT",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T21:31:15.827576+00:00",
-   "symbol": "YEET",
-   "mint": "5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 16.2% > 12% gate",
-   "entry_price": 5.094e-05,
-   "mcap": 50880,
-   "liq": 14886.86,
-   "h1": 77.47,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -975,8 +975,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 56.2,
-   "ts": "2026-12-01 09:30 UTC"
+   "h1": 23.8,
+   "ts": "2026-12-01 10:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -987,20 +987,20 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": 11.7,
-   "ts": "2026-12-01 09:30 UTC"
+   "h1": 5.0,
+   "ts": "2026-12-01 10:00 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": 35.1,
-   "ts": "2026-12-01 09:30 UTC"
+   "h1": -9.2,
+   "ts": "2026-12-01 10:00 UTC"
   },
   {
    "symbol": "SICLA",
-   "tag": "WATCH",
-   "h1": -9.1,
-   "ts": "2026-12-01 09:30 UTC"
+   "tag": "FADING",
+   "h1": -28.7,
+   "ts": "2026-12-01 10:00 UTC"
   },
   {
    "symbol": "xoxa",
@@ -1010,9 +1010,9 @@
   },
   {
    "symbol": "MUUNGKEY",
-   "tag": "WATCH",
-   "h1": 62.2,
-   "ts": "2026-12-01 09:30 UTC"
+   "tag": "FADING",
+   "h1": -26.3,
+   "ts": "2026-12-01 10:00 UTC"
   }
  ],
  "live_closes": [
