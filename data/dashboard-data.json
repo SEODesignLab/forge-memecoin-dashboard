@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:34:05.603552+00:00",
+ "generated": "2026-12-01T15:04:05.778906+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3115,
-  "cohort_wallets": 1993,
+  "cohort_runs": 3116,
+  "cohort_wallets": 1500,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -37,6 +37,10 @@
    "count": 10
   },
   {
+   "reason": "Top holder 19.7% > 12% gate",
+   "count": 6
+  },
+  {
    "reason": "Top holder 17.1% > 12% gate",
    "count": 6
   },
@@ -50,10 +54,6 @@
   },
   {
    "reason": "Top holder 19.6% > 12% gate",
-   "count": 5
-  },
-  {
-   "reason": "Top holder 19.7% > 12% gate",
    "count": 5
   },
   {
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T15:00:20.353021+00:00",
+   "symbol": "SPERM",
+   "mint": "HbAVSKSzBW67KLePwVSx5rgmtYsZRF3sm6CMWYLupump",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "Top holder 19.7% > 12% gate",
+   "entry_price": 3.237e-05,
+   "mcap": 32374,
+   "liq": 11743.37,
+   "h1": 9.36,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T14:30:26.607985+00:00",
    "symbol": "NFP",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T22:30:17.389191+00:00",
-   "symbol": "RSI",
-   "mint": "4YaVpBexxppVgNwrpeXLjsZ1rfiq27ik6RoKDAa4pump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Liquidity $11638 < $25000",
-   "entry_price": 3.279e-05,
-   "mcap": 32792,
-   "liq": 11637.54,
-   "h1": 8.21,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -733,18 +733,18 @@
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
-   "hits": 123,
+   "hits": 124,
    "symbols": [
-    "Santa",
     "SHIA",
     "CINU",
     "STEADY",
     "XRP1000",
     "BITGOIN",
     "CBUCKS",
-    "AURA"
+    "AURA",
+    "GROKTIMUS"
    ],
-   "last": "2026-11-30 22:30 UTC"
+   "last": "2026-12-01 15:00 UTC"
   },
   {
    "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
@@ -834,7 +834,7 @@
     "STEADY",
     "XRP1000"
    ],
-   "last": "2026-12-01 09:30 UTC"
+   "last": "2026-12-01 15:00 UTC"
   },
   {
    "wallet": "HFX2dqzyQeRAdkjp41D4qThfsPPSyBDkVoruBr93zhY9",
@@ -976,8 +976,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 1.0,
-   "ts": "2026-12-01 14:30 UTC"
+   "h1": 1.6,
+   "ts": "2026-12-01 15:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -988,20 +988,20 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "FADING",
-   "h1": -54.6,
-   "ts": "2026-12-01 14:30 UTC"
+   "h1": -38.2,
+   "ts": "2026-12-01 15:00 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": 12.1,
-   "ts": "2026-12-01 14:30 UTC"
+   "h1": -2.5,
+   "ts": "2026-12-01 15:00 UTC"
   },
   {
    "symbol": "SICLA",
    "tag": "WATCH",
-   "h1": 31.9,
-   "ts": "2026-12-01 14:30 UTC"
+   "h1": 5.0,
+   "ts": "2026-12-01 15:00 UTC"
   },
   {
    "symbol": "xoxa",
