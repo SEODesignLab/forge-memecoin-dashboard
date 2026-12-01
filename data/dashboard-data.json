@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T02:04:01.477859+00:00",
+ "generated": "2026-12-01T02:34:01.626782+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3090,
-  "cohort_wallets": 1519,
+  "cohort_runs": 3091,
+  "cohort_wallets": 1535,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 79
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -45,11 +45,11 @@
    "count": 6
   },
   {
-   "reason": "Top holder 19.2% > 12% gate",
+   "reason": "Top holder 13.5% > 12% gate",
    "count": 5
   },
   {
-   "reason": "Top holder 13.5% > 12% gate",
+   "reason": "Top holder 17.5% > 12% gate",
    "count": 5
   },
   {
@@ -69,11 +69,71 @@
    "count": 4
   },
   {
-   "reason": "Top holder 17.5% > 12% gate",
+   "reason": "Top holder 16.3% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T02:30:22.309500+00:00",
+   "symbol": "WLFI",
+   "mint": "GNCGinXbvUpdrqpF6PnbsMAsjGC2tZwvrZ5ggjfDpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 15.7% > 12% gate",
+   "entry_price": 5.111e-05,
+   "mcap": 51117,
+   "liq": 14971.47,
+   "h1": 67.79,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T02:30:22.301943+00:00",
+   "symbol": "GROKTIMUS",
+   "mint": "ApjDvQHuRTb8bVSC3THBzmgVFV9ThhBLbMCxBx8cpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 17.5% > 12% gate",
+   "entry_price": 4.482e-05,
+   "mcap": 44754,
+   "liq": 13942.14,
+   "h1": 38.94,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T02:30:22.292708+00:00",
+   "symbol": "PEGE",
+   "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0005635,
+   "mcap": 563600,
+   "liq": 54869.15,
+   "h1": 508,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T02:30:22.284606+00:00",
+   "symbol": "ELBOCA",
+   "mint": "4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump",
+   "score": 101,
+   "decision": "SKIP",
+   "reason": "Top holder 12.3% > 12% gate",
+   "entry_price": 9.391e-05,
+   "mcap": 93911,
+   "liq": 20920.5,
+   "h1": 17.44,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T02:00:15.233317+00:00",
    "symbol": "FI",
@@ -613,66 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T18:01:27.591423+00:00",
-   "symbol": "candlecat",
-   "mint": "BjaK5wvRncP9MeDesWMtC5bz9qbC3DRf13hnKy5Kpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 16.7% > 12% gate",
-   "entry_price": 5.417e-05,
-   "mcap": 54101,
-   "liq": 15405.96,
-   "h1": 77.46,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T18:01:27.587116+00:00",
-   "symbol": "AI",
-   "mint": "HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "Top holder 17.5% > 12% gate",
-   "entry_price": 3.988e-05,
-   "mcap": 39818,
-   "liq": 13055.66,
-   "h1": 35.62,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T18:01:27.582689+00:00",
-   "symbol": "BENI",
-   "mint": "7u2CTFVEYHWa5EVtsYGcUtJzbJcNjacVXYvNc7wupump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "Top holder 12.1% > 12% gate",
-   "entry_price": 8.523e-05,
-   "mcap": 85164,
-   "liq": 19866.48,
-   "h1": 184,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T18:01:27.574412+00:00",
-   "symbol": "INF",
-   "mint": "3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump",
-   "score": 109,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002492,
-   "mcap": 249202,
-   "liq": 35302.32,
-   "h1": 173,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -803,7 +803,7 @@
     "STEADY",
     "CBUCKS"
    ],
-   "last": "2026-11-30 11:30 UTC"
+   "last": "2026-12-01 02:30 UTC"
   },
   {
    "wallet": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "MoonDoge",
-   "tag": "FADING",
-   "h1": -45.5,
-   "ts": "2026-11-29 22:30 UTC"
-  },
-  {
    "symbol": "MemeGuys",
    "tag": "FADING",
    "h1": -41.1,
@@ -999,8 +993,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 63.6,
-   "ts": "2026-12-01 02:00 UTC"
+   "h1": -2.7,
+   "ts": "2026-12-01 02:30 UTC"
   },
   {
    "symbol": "Echo",
@@ -1010,9 +1004,15 @@
   },
   {
    "symbol": "GROKTIMUS",
-   "tag": "FADING",
-   "h1": -25.7,
-   "ts": "2026-12-01 02:00 UTC"
+   "tag": "WATCH",
+   "h1": -15.4,
+   "ts": "2026-12-01 02:30 UTC"
+  },
+  {
+   "symbol": "FI",
+   "tag": "WATCH",
+   "h1": 120.0,
+   "ts": "2026-12-01 02:30 UTC"
   }
  ],
  "live_closes": [
