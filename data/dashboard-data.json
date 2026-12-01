@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:34:00.896017+00:00",
+ "generated": "2026-12-01T01:04:01.123166+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3087,
-  "cohort_wallets": 1993,
+  "cohort_runs": 3088,
+  "cohort_wallets": 1500,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -45,10 +45,6 @@
    "count": 6
   },
   {
-   "reason": "Top holder 16.3% > 12% gate",
-   "count": 5
-  },
-  {
    "reason": "Top holder 19.2% > 12% gate",
    "count": 5
   },
@@ -71,9 +67,43 @@
   {
    "reason": "Top holder 17.5% > 12% gate",
    "count": 4
+  },
+  {
+   "reason": "Top holder 16.3% > 12% gate",
+   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T01:00:16.901439+00:00",
+   "symbol": "LMSM",
+   "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 12.4% > 12% gate",
+   "entry_price": 7.998e-05,
+   "mcap": 79850,
+   "liq": 19787.84,
+   "h1": 161,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T01:00:16.895744+00:00",
+   "symbol": "shift",
+   "mint": "36TC49PTPZ7phBARfsZG71HWWsf6evserdWYAevkpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 38.9% > 12% gate",
+   "entry_price": 3.45e-05,
+   "mcap": 34416,
+   "liq": 15171.63,
+   "h1": -22,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T00:00:25.793746+00:00",
    "symbol": "SNGGLE",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T17:01:24.102809+00:00",
-   "symbol": "PUMP",
-   "mint": "HAVVjUJRZmK25BrgU2bQqk3pzvMZw4jep9EQ7mrFpump",
-   "score": 110,
-   "decision": "SKIP",
-   "reason": "Top holder 17.7% > 12% gate",
-   "entry_price": 4.181e-05,
-   "mcap": 41759,
-   "liq": 13335.33,
-   "h1": 46.43,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T17:01:24.098036+00:00",
-   "symbol": "Santadia",
-   "mint": "CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump",
-   "score": 99,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002162,
-   "mcap": 216201,
-   "liq": 32245.79,
-   "h1": 506,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -999,8 +999,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 0.7,
-   "ts": "2026-12-01 00:30 UTC"
+   "h1": 10.1,
+   "ts": "2026-12-01 01:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": 10.0,
-   "ts": "2026-12-01 00:30 UTC"
+   "h1": 18.7,
+   "ts": "2026-12-01 01:00 UTC"
   }
  ],
  "live_closes": [
