@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T20:34:07.569076+00:00",
+ "generated": "2026-12-01T21:04:07.777083+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3127,
-  "cohort_wallets": 1737,
+  "cohort_runs": 3128,
+  "cohort_wallets": 1762,
   "cohort_qualified": 289,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 72
+   "count": 73
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
@@ -74,6 +74,81 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T21:00:41.824451+00:00",
+   "symbol": "$BROKE",
+   "mint": "CR7qZaHhkUgNF5hi6is2mbNFRg5AiunGeF4NVcxdpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Mint/freeze not renounced",
+   "entry_price": 2.643e-05,
+   "mcap": 26436,
+   "liq": 10420.59,
+   "h1": -13.28,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T21:00:41.816980+00:00",
+   "symbol": "GROKTIMUS",
+   "mint": "B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Liquidity $12650 < $25000",
+   "entry_price": 3.712e-05,
+   "mcap": 37125,
+   "liq": 12650.46,
+   "h1": 24.44,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T21:00:41.812313+00:00",
+   "symbol": "ROCCO",
+   "mint": "4PLsRXmbjSPD18orx2Kqh86qmfVh2qNsSpiExFVYpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 21.3% > 12% gate",
+   "entry_price": 3.745e-05,
+   "mcap": 37460,
+   "liq": 12683.43,
+   "h1": 17.25,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T21:00:41.807436+00:00",
+   "symbol": "AI",
+   "mint": "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001694,
+   "mcap": 169476,
+   "liq": 30515.03,
+   "h1": 538,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T21:00:41.799763+00:00",
+   "symbol": "SHEEP",
+   "mint": "GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Top holder 16.1% > 12% gate",
+   "entry_price": 6.018e-05,
+   "mcap": 60185,
+   "liq": 17410.57,
+   "h1": 103,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T20:00:24.796236+00:00",
    "symbol": "SpaceX",
@@ -599,81 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T07:00:19.738116+00:00",
-   "symbol": "PIGOGO",
-   "mint": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Liquidity $20277 < $25000",
-   "entry_price": 8.787e-05,
-   "mcap": 87730,
-   "liq": 20276.69,
-   "h1": 187,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T06:30:14.134805+00:00",
-   "symbol": "FIGHT",
-   "mint": "AykftU2TeRTaLQTGyBNcV4MgYu9KrxTC6EeWJUfdpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Liquidity $14191 < $25000",
-   "entry_price": 4.633e-05,
-   "mcap": 46335,
-   "liq": 14191.07,
-   "h1": 52.11,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T06:30:14.129389+00:00",
-   "symbol": "xoxa",
-   "mint": "7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "Top holder 16.1% > 12% gate",
-   "entry_price": 4.554e-05,
-   "mcap": 45448,
-   "liq": 14053.71,
-   "h1": 48.84,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T06:00:22.897848+00:00",
-   "symbol": "GTA6 Coin",
-   "mint": "5EaBcAYTv7vtW6UqX711g1X9VVkwicUc8Gv23ktDpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 52.8% > 12% gate",
-   "entry_price": 3.484e-05,
-   "mcap": 34800,
-   "liq": 12146.55,
-   "h1": 14.16,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T05:00:21.162734+00:00",
-   "symbol": "Pump",
-   "mint": "6EvkkC3nhgq2ncb784X8n7nNvgZZh81ovhcMcjm3pump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 30.5% > 12% gate",
-   "entry_price": 2.525e-05,
-   "mcap": 25257,
-   "liq": 12360.26,
-   "h1": -44.22,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -729,7 +729,7 @@
     "MOSTO",
     "AURA"
    ],
-   "last": "2026-12-01 20:00 UTC"
+   "last": "2026-12-01 21:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -789,7 +789,7 @@
     "CBUCKS",
     "$XMAS"
    ],
-   "last": "2026-12-01 20:00 UTC"
+   "last": "2026-12-01 21:00 UTC"
   },
   {
    "wallet": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
@@ -970,8 +970,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 15.1,
-   "ts": "2026-12-01 20:30 UTC"
+   "h1": 8.7,
+   "ts": "2026-12-01 21:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -982,20 +982,20 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "FADING",
-   "h1": -76.9,
-   "ts": "2026-12-01 20:30 UTC"
+   "h1": -76.4,
+   "ts": "2026-12-01 21:00 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": 3.1,
-   "ts": "2026-12-01 20:30 UTC"
+   "h1": -15.3,
+   "ts": "2026-12-01 21:00 UTC"
   },
   {
    "symbol": "SICLA",
-   "tag": "FADING",
-   "h1": -33.8,
-   "ts": "2026-12-01 20:30 UTC"
+   "tag": "WATCH",
+   "h1": -13.5,
+   "ts": "2026-12-01 21:00 UTC"
   },
   {
    "symbol": "xoxa",
@@ -1012,8 +1012,8 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": 3.3,
-   "ts": "2026-12-01 20:30 UTC"
+   "h1": 2.6,
+   "ts": "2026-12-01 21:00 UTC"
   }
  ],
  "live_closes": [
