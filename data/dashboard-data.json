@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:34:00.551247+00:00",
+ "generated": "2026-12-01T00:04:00.730038+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3085,
-  "cohort_wallets": 1968,
+  "cohort_runs": 3086,
+  "cohort_wallets": 1984,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 82
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T00:00:25.793746+00:00",
+   "symbol": "SNGGLE",
+   "mint": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Liquidity $8502 < $25000",
+   "entry_price": 1.821e-05,
+   "mcap": 18197,
+   "liq": 8502.03,
+   "h1": -44.92,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T00:00:25.789133+00:00",
+   "symbol": "Archive ",
+   "mint": "7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump",
+   "score": 92,
+   "decision": "SKIP",
+   "reason": "Top holder 26.6% > 12% gate",
+   "entry_price": 2.073e-05,
+   "mcap": 20187,
+   "liq": 9058.37,
+   "h1": -29.93,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-11-30T23:30:16.363248+00:00",
    "symbol": "CS",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T16:31:15.624625+00:00",
-   "symbol": "NAT",
-   "mint": "9RZwJZpHE4QJMgJdCpNQTjkWSVJ9D6WAmqhoNyEopump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 20.4% > 12% gate",
-   "entry_price": 2.674e-05,
-   "mcap": 26713,
-   "liq": 10395.58,
-   "h1": -7.06,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T16:01:24.438220+00:00",
-   "symbol": "Biscuit",
-   "mint": "CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump",
-   "score": 101,
-   "decision": "SKIP",
-   "reason": "Liquidity $12016 < $25000",
-   "entry_price": 3.415e-05,
-   "mcap": 34105,
-   "liq": 12015.88,
-   "h1": 16.44,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -999,20 +999,20 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 6.9,
-   "ts": "2026-11-30 23:30 UTC"
+   "h1": -5.7,
+   "ts": "2026-12-01 00:00 UTC"
   },
   {
    "symbol": "Echo",
-   "tag": "WATCH",
-   "h1": -13.5,
-   "ts": "2026-11-30 23:30 UTC"
+   "tag": "FADING",
+   "h1": -36.2,
+   "ts": "2026-12-01 00:00 UTC"
   },
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": 37.7,
-   "ts": "2026-11-30 23:30 UTC"
+   "h1": 59.2,
+   "ts": "2026-12-01 00:00 UTC"
   }
  ],
  "live_closes": [
