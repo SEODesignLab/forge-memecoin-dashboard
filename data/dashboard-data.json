@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:34:08.244238+00:00",
+ "generated": "2026-12-01T23:04:08.409183+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3131,
-  "cohort_wallets": 1815,
+  "cohort_runs": 3132,
+  "cohort_wallets": 1829,
   "cohort_qualified": 289,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T23:00:29.013610+00:00",
+   "symbol": "PUMPCEMBER",
+   "mint": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "Top holder 16.8% > 12% gate",
+   "entry_price": 4.64e-05,
+   "mcap": 46355,
+   "liq": 14273.55,
+   "h1": 51.53,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T23:00:29.007261+00:00",
+   "symbol": "MUSKRACK",
+   "mint": "4peJekWi15PHZdQPA4svHvvCcS3k9nGJN3r9TPB2pump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "Top holder 26.6% > 12% gate",
+   "entry_price": 4.991e-05,
+   "mcap": 49842,
+   "liq": 14688.3,
+   "h1": 64.85,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T22:30:32.188256+00:00",
    "symbol": "FOMOGUY",
@@ -643,37 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T10:00:24.659476+00:00",
-   "symbol": "MUUNGKEY",
-   "mint": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
-   "score": 95,
-   "decision": "PAPER_BUY",
-   "reason": "OK study:holder10%full,unlockedLP\u00d70.85,band85-99",
-   "entry_price": 0.0001244,
-   "mcap": 124412,
-   "liq": 25158.79,
-   "h1": -29.28,
-   "settled": true,
-   "exit_price": 0.0001766,
-   "pnl_pct": 0.4196,
-   "settled_ts": "2026-12-01T11:04:04.419106+00:00"
-  },
-  {
-   "ts": "2026-12-01T09:30:15.929627+00:00",
-   "symbol": "FIGHT",
-   "mint": "6L1M2sMGu9DRQyAa21B9MmU8nGo48bSgABhBzVNCpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Liquidity $12857 < $25000",
-   "entry_price": 3.875e-05,
-   "mcap": 38757,
-   "liq": 12857.18,
-   "h1": 26.32,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -729,7 +728,7 @@
     "AURA",
     "$XMAS"
    ],
-   "last": "2026-12-01 22:30 UTC"
+   "last": "2026-12-01 23:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -763,18 +762,18 @@
   },
   {
    "wallet": "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
-   "hits": 64,
+   "hits": 65,
    "symbols": [
-    "SCINU",
     "SIMPS",
     "Santa",
     "Rizzmas",
     "STEADY",
     "XRP1000",
     "MOSTO",
-    "CBUCKS"
+    "CBUCKS",
+    "$XMAS"
    ],
-   "last": "2026-12-01 18:30 UTC"
+   "last": "2026-12-01 23:00 UTC"
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
@@ -982,20 +981,20 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": -6.4,
-   "ts": "2026-12-01 22:30 UTC"
+   "h1": 0.3,
+   "ts": "2026-12-01 23:00 UTC"
   },
   {
    "symbol": "FI",
-   "tag": "WATCH",
-   "h1": -14.8,
-   "ts": "2026-12-01 22:30 UTC"
+   "tag": "FADING",
+   "h1": -41.9,
+   "ts": "2026-12-01 23:00 UTC"
   },
   {
    "symbol": "SICLA",
    "tag": "WATCH",
-   "h1": -2.2,
-   "ts": "2026-12-01 22:30 UTC"
+   "h1": 9.3,
+   "ts": "2026-12-01 23:00 UTC"
   },
   {
    "symbol": "xoxa",
@@ -1012,8 +1011,8 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": -5.6,
-   "ts": "2026-12-01 22:30 UTC"
+   "h1": 0.5,
+   "ts": "2026-12-01 23:00 UTC"
   }
  ],
  "live_closes": [
