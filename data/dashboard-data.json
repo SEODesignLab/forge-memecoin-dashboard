@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:34:03.287868+00:00",
+ "generated": "2026-12-01T08:04:03.471884+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3101,
-  "cohort_wallets": 1702,
+  "cohort_runs": 3102,
+  "cohort_wallets": 1726,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 79
+   "count": 78
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T08:00:18.262693+00:00",
+   "symbol": "FIGHT",
+   "mint": "7Xpyf9qqamZq488U5DY5vYeTHH18vH52SU8UHDLFpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 14.9% > 12% gate",
+   "entry_price": 5.607e-05,
+   "mcap": 56077,
+   "liq": 15731.88,
+   "h1": 74,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T07:30:20.726540+00:00",
    "symbol": "MONKE",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T20:01:19.190497+00:00",
-   "symbol": "HODL",
-   "mint": "H47hg7sitV65NhXPLb9C5oXTbfjBDf7ySrKwgcbwpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 14.6% > 12% gate",
-   "entry_price": 5.698e-05,
-   "mcap": 56986,
-   "liq": 15853.22,
-   "h1": 100,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "fsjal",
-   "tag": "WATCH",
-   "h1": 0.1,
-   "ts": "2026-11-29 19:30 UTC"
-  },
-  {
    "symbol": "MOSTO",
    "tag": "WATCH",
    "h1": 1.4,
@@ -981,8 +975,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -1.0,
-   "ts": "2026-12-01 07:30 UTC"
+   "h1": -2.8,
+   "ts": "2026-12-01 08:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -993,26 +987,32 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": 2.0,
-   "ts": "2026-12-01 07:30 UTC"
+   "h1": 2.4,
+   "ts": "2026-12-01 08:00 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": 22.6,
-   "ts": "2026-12-01 07:30 UTC"
+   "h1": -7.1,
+   "ts": "2026-12-01 08:00 UTC"
   },
   {
    "symbol": "SICLA",
    "tag": "WATCH",
-   "h1": -0.1,
-   "ts": "2026-12-01 07:30 UTC"
+   "h1": 2.7,
+   "ts": "2026-12-01 08:00 UTC"
   },
   {
    "symbol": "xoxa",
+   "tag": "WATCH",
+   "h1": 17.6,
+   "ts": "2026-12-01 08:00 UTC"
+  },
+  {
+   "symbol": "MUUNGKEY",
    "tag": "CHASE",
-   "h1": 197.0,
-   "ts": "2026-12-01 07:30 UTC"
+   "h1": 192.0,
+   "ts": "2026-12-01 08:00 UTC"
   }
  ],
  "live_closes": [
