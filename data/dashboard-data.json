@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:04:08.409183+00:00",
+ "generated": "2026-12-01T23:34:08.560240+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3132,
-  "cohort_wallets": 1829,
+  "cohort_runs": 3133,
+  "cohort_wallets": 1840,
   "cohort_qualified": 289,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T23:30:27.847980+00:00",
+   "symbol": "BUFFETT",
+   "mint": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
+   "score": 101,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001206,
+   "mcap": 120635,
+   "liq": 25291.91,
+   "h1": 673,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T23:00:29.013610+00:00",
    "symbol": "PUMPCEMBER",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T11:00:21.982214+00:00",
-   "symbol": "KYBER",
-   "mint": "Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "Top holder 24.2% > 12% gate",
-   "entry_price": 3.7e-05,
-   "mcap": 37004,
-   "liq": 15064.76,
-   "h1": -16.66,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "AURA",
     "$XMAS"
    ],
-   "last": "2026-12-01 23:00 UTC"
+   "last": "2026-12-01 23:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -833,7 +833,7 @@
     "STEADY",
     "XRP1000"
    ],
-   "last": "2026-12-01 18:00 UTC"
+   "last": "2026-12-01 23:30 UTC"
   },
   {
    "wallet": "HFX2dqzyQeRAdkjp41D4qThfsPPSyBDkVoruBr93zhY9",
@@ -986,15 +986,15 @@
   },
   {
    "symbol": "FI",
-   "tag": "FADING",
-   "h1": -41.9,
-   "ts": "2026-12-01 23:00 UTC"
+   "tag": "WATCH",
+   "h1": -18.7,
+   "ts": "2026-12-01 23:30 UTC"
   },
   {
    "symbol": "SICLA",
-   "tag": "WATCH",
-   "h1": 9.3,
-   "ts": "2026-12-01 23:00 UTC"
+   "tag": "FADING",
+   "h1": -20.4,
+   "ts": "2026-12-01 23:30 UTC"
   },
   {
    "symbol": "xoxa",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": 0.5,
-   "ts": "2026-12-01 23:00 UTC"
+   "h1": -10.8,
+   "ts": "2026-12-01 23:30 UTC"
   }
  ],
  "live_closes": [
