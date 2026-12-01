@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T03:34:01.990679+00:00",
+ "generated": "2026-12-01T04:04:02.157055+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3093,
-  "cohort_wallets": 1565,
+  "cohort_runs": 3094,
+  "cohort_wallets": 1579,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 80
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T04:00:14.243571+00:00",
+   "symbol": "LMSM",
+   "mint": "8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Top holder 14.9% > 12% gate",
+   "entry_price": 5.841e-05,
+   "mcap": 58419,
+   "liq": 16780.75,
+   "h1": 89.75,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-01T04:00:14.238773+00:00",
+   "symbol": "SICLA",
+   "mint": "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0006716,
+   "mcap": 671622,
+   "liq": 58847.57,
+   "h1": 1718,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T03:30:26.148107+00:00",
    "symbol": "LUCIEN",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T18:31:17.627430+00:00",
-   "symbol": "GROKTIMUS",
-   "mint": "6sPeRdFf6S3w1bUjuG2BUQRPkxDeiy4GhPbkMfgHpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 16.4% > 12% gate",
-   "entry_price": 4.123e-05,
-   "mcap": 41234,
-   "liq": 13106.91,
-   "h1": 28.91,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T18:31:17.623034+00:00",
-   "symbol": "JDood",
-   "mint": "EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "Top holder 18.0% > 12% gate",
-   "entry_price": 4.488e-05,
-   "mcap": 44846,
-   "liq": 13907.76,
-   "h1": 50.59,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -993,8 +993,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -7.8,
-   "ts": "2026-12-01 03:30 UTC"
+   "h1": -5.1,
+   "ts": "2026-12-01 04:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -1004,15 +1004,15 @@
   },
   {
    "symbol": "GROKTIMUS",
-   "tag": "WATCH",
-   "h1": -9.3,
-   "ts": "2026-12-01 03:30 UTC"
+   "tag": "FADING",
+   "h1": -22.8,
+   "ts": "2026-12-01 04:00 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": 24.6,
-   "ts": "2026-12-01 03:30 UTC"
+   "h1": -4.3,
+   "ts": "2026-12-01 04:00 UTC"
   }
  ],
  "live_closes": [
