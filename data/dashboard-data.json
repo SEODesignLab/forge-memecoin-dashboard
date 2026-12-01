@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-01T10:34:04.261024+00:00",
+ "generated": "2026-12-01T11:04:04.537137+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
   "paper_skips": 499,
   "paper_buys": 1,
-  "paper_settled": 0,
-  "paper_wins": 0,
-  "paper_win_rate": null,
+  "paper_settled": 1,
+  "paper_wins": 1,
+  "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3107,
-  "cohort_wallets": 1849,
+  "cohort_runs": 3108,
+  "cohort_wallets": 1869,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -75,6 +75,21 @@
  ],
  "paper": [
   {
+   "ts": "2026-12-01T11:00:21.982214+00:00",
+   "symbol": "KYBER",
+   "mint": "Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "Top holder 24.2% > 12% gate",
+   "entry_price": 3.7e-05,
+   "mcap": 37004,
+   "liq": 15064.76,
+   "h1": -16.66,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
    "ts": "2026-12-01T10:00:24.659476+00:00",
    "symbol": "MUUNGKEY",
    "mint": "9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump",
@@ -85,9 +100,10 @@
    "mcap": 124412,
    "liq": 25158.79,
    "h1": -29.28,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
+   "settled": true,
+   "exit_price": 0.0001766,
+   "pnl_pct": 0.4196,
+   "settled_ts": "2026-12-01T11:04:04.419106+00:00"
   },
   {
    "ts": "2026-12-01T09:30:15.929627+00:00",
@@ -658,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T21:31:15.832024+00:00",
-   "symbol": "TRUMPMAS",
-   "mint": "7KiffmKw14XZZbypbsTr22bG1AymrUPdovDsFUbJpump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "Top holder 15.8% > 12% gate",
-   "entry_price": 5.578e-05,
-   "mcap": 55711,
-   "liq": 15878.47,
-   "h1": 85.91,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -975,8 +976,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -2.1,
-   "ts": "2026-12-01 10:30 UTC"
+   "h1": 1.1,
+   "ts": "2026-12-01 11:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -987,20 +988,20 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": 5.3,
-   "ts": "2026-12-01 10:30 UTC"
+   "h1": 27.5,
+   "ts": "2026-12-01 11:00 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": -5.1,
-   "ts": "2026-12-01 10:30 UTC"
+   "h1": 22.1,
+   "ts": "2026-12-01 11:00 UTC"
   },
   {
    "symbol": "SICLA",
-   "tag": "WATCH",
-   "h1": -17.9,
-   "ts": "2026-12-01 10:30 UTC"
+   "tag": "FADING",
+   "h1": -41.2,
+   "ts": "2026-12-01 11:00 UTC"
   },
   {
    "symbol": "xoxa",
@@ -1011,8 +1012,8 @@
   {
    "symbol": "MUUNGKEY",
    "tag": "WATCH",
-   "h1": -3.8,
-   "ts": "2026-12-01 10:30 UTC"
+   "h1": 19.1,
+   "ts": "2026-12-01 11:00 UTC"
   }
  ],
  "live_closes": [
