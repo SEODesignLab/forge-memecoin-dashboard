@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:04:01.123166+00:00",
+ "generated": "2026-12-01T01:34:01.261650+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 0,
   "paper_win_rate": null,
   "need_settled": 50,
-  "cohort_runs": 3088,
-  "cohort_wallets": 1500,
+  "cohort_runs": 3089,
+  "cohort_wallets": 1510,
   "cohort_qualified": 287,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T01:30:19.627119+00:00",
+   "symbol": "WLFI",
+   "mint": "AcA7pcpogJHutbNaVTnGNAcSJpyXHxwXaqQENf9bpump",
+   "score": 107,
+   "decision": "SKIP",
+   "reason": "Top holder 17.3% > 12% gate",
+   "entry_price": 4.531e-05,
+   "mcap": 45320,
+   "liq": 13908.89,
+   "h1": 50.25,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T01:00:16.901439+00:00",
    "symbol": "LMSM",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-11-30T17:01:24.107260+00:00",
-   "symbol": "HUBBZ",
-   "mint": "9aLu6gB5iAW2xkbrGfRJUDDuN3ujhmcpa3vATfHhpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 16.5% > 12% gate",
-   "entry_price": 5.118e-05,
-   "mcap": 51186,
-   "liq": 15066.17,
-   "h1": 71.39,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -999,8 +999,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 10.1,
-   "ts": "2026-12-01 01:00 UTC"
+   "h1": 68.0,
+   "ts": "2026-12-01 01:30 UTC"
   },
   {
    "symbol": "Echo",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": 18.7,
-   "ts": "2026-12-01 01:00 UTC"
+   "h1": 5.2,
+   "ts": "2026-12-01 01:30 UTC"
   }
  ],
  "live_closes": [
