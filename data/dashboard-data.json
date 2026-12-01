@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:04:08.101256+00:00",
+ "generated": "2026-12-01T22:34:08.244238+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3130,
-  "cohort_wallets": 1802,
+  "cohort_runs": 3131,
+  "cohort_wallets": 1815,
   "cohort_qualified": 289,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 82
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-01T22:30:32.188256+00:00",
+   "symbol": "FOMOGUY",
+   "mint": "BEfCCJNsCZVis1N9dMk9yTb4XhHyaxgBfsc56ruWpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Liquidity $15317 < $25000",
+   "entry_price": 4.362e-05,
+   "mcap": 43627,
+   "liq": 15316.57,
+   "h1": 46.3,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-01T22:00:27.187830+00:00",
    "symbol": "sol",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T09:30:15.924492+00:00",
-   "symbol": "snowfall",
-   "mint": "CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "Top holder 19.4% > 12% gate",
-   "entry_price": 3.069e-05,
-   "mcap": 30695,
-   "liq": 11469.99,
-   "h1": -4.16,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -729,7 +729,7 @@
     "AURA",
     "$XMAS"
    ],
-   "last": "2026-12-01 22:00 UTC"
+   "last": "2026-12-01 22:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -744,7 +744,7 @@
     "GROKTIMUS",
     "$XMAS"
    ],
-   "last": "2026-12-01 20:00 UTC"
+   "last": "2026-12-01 22:30 UTC"
   },
   {
    "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
@@ -819,7 +819,7 @@
     "STEADY",
     "XRP1000"
    ],
-   "last": "2026-12-01 20:00 UTC"
+   "last": "2026-12-01 22:30 UTC"
   },
   {
    "wallet": "GLiCiNEnku3pQsmkVkRvnDLbfUN9BWbsrPDWLdPaADng",
@@ -982,20 +982,20 @@
   {
    "symbol": "GROKTIMUS",
    "tag": "WATCH",
-   "h1": 1.1,
-   "ts": "2026-12-01 22:00 UTC"
+   "h1": -6.4,
+   "ts": "2026-12-01 22:30 UTC"
   },
   {
    "symbol": "FI",
    "tag": "WATCH",
-   "h1": 11.9,
-   "ts": "2026-12-01 22:00 UTC"
+   "h1": -14.8,
+   "ts": "2026-12-01 22:30 UTC"
   },
   {
    "symbol": "SICLA",
    "tag": "WATCH",
-   "h1": 102.0,
-   "ts": "2026-12-01 22:00 UTC"
+   "h1": -2.2,
+   "ts": "2026-12-01 22:30 UTC"
   },
   {
    "symbol": "xoxa",
@@ -1012,8 +1012,8 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": 0.3,
-   "ts": "2026-12-01 22:00 UTC"
+   "h1": -5.6,
+   "ts": "2026-12-01 22:30 UTC"
   }
  ],
  "live_closes": [
