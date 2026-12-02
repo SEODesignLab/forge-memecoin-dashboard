@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T22:34:16.160031+00:00",
+ "generated": "2026-12-02T23:04:16.322840+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3179,
-  "cohort_wallets": 1877,
+  "cohort_runs": 3180,
+  "cohort_wallets": 1884,
   "cohort_qualified": 293,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T23:00:30.426902+00:00",
+   "symbol": "Neko",
+   "mint": "8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 75>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 4.664e-05,
+   "mcap": 46647,
+   "liq": 15459.07,
+   "h1": 54.48,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T23:00:30.419444+00:00",
+   "symbol": "FENUS",
+   "mint": "89wjj9ziV1H9dfJoUP4ArjxgQxTNr9Em8DzFwhDKLend",
+   "score": 92,
+   "decision": "SKIP",
+   "reason": "Top holder 29.2% > 12% gate",
+   "entry_price": 1.541e-05,
+   "mcap": 15417,
+   "liq": 9001.7,
+   "h1": -45,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T22:30:30.342603+00:00",
    "symbol": "AGI",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T06:30:26.858851+00:00",
-   "symbol": "LAURA",
-   "mint": "7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003121,
-   "mcap": 312178,
-   "liq": 39736.42,
-   "h1": 240,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T06:30:26.848802+00:00",
-   "symbol": "RIP.BUFFETT",
-   "mint": "CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001552,
-   "mcap": 155228,
-   "liq": 27012.94,
-   "h1": 412,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "DD",
     "BLACKOUT"
    ],
-   "last": "2026-12-02 22:30 UTC"
+   "last": "2026-12-02 23:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -773,7 +773,7 @@
     "XMAS",
     "DD"
    ],
-   "last": "2026-12-02 22:30 UTC"
+   "last": "2026-12-02 23:00 UTC"
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
@@ -945,8 +945,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -9.4,
-   "ts": "2026-12-02 22:30 UTC"
+   "h1": -17.1,
+   "ts": "2026-12-02 23:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -992,9 +992,9 @@
   },
   {
    "symbol": "CatBoy",
-   "tag": "WATCH",
-   "h1": -6.8,
-   "ts": "2026-12-02 22:30 UTC"
+   "tag": "FADING",
+   "h1": -33.8,
+   "ts": "2026-12-02 23:00 UTC"
   },
   {
    "symbol": "BIBBLOOP",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "DD",
    "tag": "WATCH",
-   "h1": -3.5,
-   "ts": "2026-12-02 22:30 UTC"
+   "h1": -0.1,
+   "ts": "2026-12-02 23:00 UTC"
   },
   {
    "symbol": "BLACKOUT",
    "tag": "WATCH",
-   "h1": 2.9,
-   "ts": "2026-12-02 22:30 UTC"
+   "h1": 34.4,
+   "ts": "2026-12-02 23:00 UTC"
   }
  ],
  "live_closes": [
