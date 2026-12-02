@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T04:34:10.187769+00:00",
+ "generated": "2026-12-02T05:04:10.372709+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3143,
-  "cohort_wallets": 1952,
+  "cohort_runs": 3144,
+  "cohort_wallets": 1957,
   "cohort_qualified": 292,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T05:00:24.701574+00:00",
+   "symbol": "BUFFETT",
+   "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0002164,
+   "mcap": 216398,
+   "liq": 33299.27,
+   "h1": 132,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T05:00:24.693255+00:00",
+   "symbol": "xia",
+   "mint": "A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "Liquidity $13431 < $25000",
+   "entry_price": 4.064e-05,
+   "mcap": 40596,
+   "liq": 13431.4,
+   "h1": 32.8,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T04:30:25.502113+00:00",
    "symbol": "GTA6 Coin",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T20:00:24.791440+00:00",
-   "symbol": "XMASS",
-   "mint": "2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002592,
-   "mcap": 259291,
-   "liq": 36117.07,
-   "h1": 601,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T19:00:26.821650+00:00",
-   "symbol": "ADA",
-   "mint": "86n2iwjeB7imrrYQsjH4gtXoqAxQ1kmmsxSy9W2ypump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 19.5% > 12% gate",
-   "entry_price": 3.933e-05,
-   "mcap": 39283,
-   "liq": 13163.61,
-   "h1": 26.62,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -963,8 +963,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -0.8,
-   "ts": "2026-12-02 04:30 UTC"
+   "h1": -1.8,
+   "ts": "2026-12-02 05:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": 16.4,
-   "ts": "2026-12-02 04:30 UTC"
+   "h1": 4.0,
+   "ts": "2026-12-02 05:00 UTC"
   }
  ],
  "live_closes": [
