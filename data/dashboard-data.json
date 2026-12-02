@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:04:14.657137+00:00",
+ "generated": "2026-12-02T18:34:14.811721+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3170,
-  "cohort_wallets": 1793,
+  "cohort_runs": 3171,
+  "cohort_wallets": 1801,
   "cohort_qualified": 293,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 76
+   "count": 79
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -53,10 +53,6 @@
    "count": 6
   },
   {
-   "reason": "Top holder 18.6% > 12% gate",
-   "count": 5
-  },
-  {
    "reason": "Top holder 18.0% > 12% gate",
    "count": 5
   },
@@ -65,15 +61,79 @@
    "count": 5
   },
   {
-   "reason": "Top holder 16.7% > 12% gate",
+   "reason": "Top holder 19.6% > 12% gate",
    "count": 4
   },
   {
-   "reason": "Top holder 19.6% > 12% gate",
+   "reason": "Top holder 18.6% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 19.2% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T18:30:31.509071+00:00",
+   "symbol": "TAILINU",
+   "mint": "CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001637,
+   "mcap": 163711,
+   "liq": 27884.19,
+   "h1": 357,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T18:30:31.502779+00:00",
+   "symbol": "MOONDOG",
+   "mint": "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump",
+   "score": 103,
+   "decision": "SKIP",
+   "reason": "Liquidity $24389 < $25000",
+   "entry_price": 0.0001226,
+   "mcap": 122637,
+   "liq": 24389.07,
+   "h1": 239,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T18:30:31.498216+00:00",
+   "symbol": "PRESS",
+   "mint": "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001632,
+   "mcap": 162949,
+   "liq": 28189.22,
+   "h1": 46.79,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T18:30:31.489339+00:00",
+   "symbol": "SI",
+   "mint": "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0004208,
+   "mcap": 420779,
+   "liq": 46347.82,
+   "h1": 322,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T17:30:28.888230+00:00",
    "symbol": "pup",
@@ -613,66 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T04:30:25.492303+00:00",
-   "symbol": "Slownobi",
-   "mint": "5RVQFt18c7Sh3vHcP6UWQYUVNpjbGqz7CgR8QYkmpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Top holder 18.2% > 12% gate",
-   "entry_price": 4.397e-05,
-   "mcap": 43973,
-   "liq": 13756.23,
-   "h1": 46.14,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T04:30:25.486645+00:00",
-   "symbol": "RIP.BUFFETT",
-   "mint": "ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump",
-   "score": 107,
-   "decision": "SKIP",
-   "reason": "Liquidity $21150 < $25000",
-   "entry_price": 9.731e-05,
-   "mcap": 97314,
-   "liq": 21149.86,
-   "h1": 220,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T04:00:30.195608+00:00",
-   "symbol": "BUFFET",
-   "mint": "8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003452,
-   "mcap": 345290,
-   "liq": 42784.98,
-   "h1": 2.69,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T03:00:28.020922+00:00",
-   "symbol": "R.I.P-Buffett",
-   "mint": "9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 18.8% > 12% gate",
-   "entry_price": 3.962e-05,
-   "mcap": 39625,
-   "liq": 12921.45,
-   "h1": 30.75,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "XMAS",
     "DD"
    ],
-   "last": "2026-12-02 18:00 UTC"
+   "last": "2026-12-02 18:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -943,16 +943,10 @@
  ],
  "mints": [
   {
-   "symbol": "BRUH",
-   "tag": "WATCH",
-   "h1": -5.3,
-   "ts": "2026-11-30 13:00 UTC"
-  },
-  {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -4.7,
-   "ts": "2026-12-02 18:00 UTC"
+   "h1": -2.5,
+   "ts": "2026-12-02 18:30 UTC"
   },
   {
    "symbol": "Echo",
@@ -993,14 +987,14 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": -3.7,
-   "ts": "2026-12-02 18:00 UTC"
+   "h1": -6.6,
+   "ts": "2026-12-02 18:30 UTC"
   },
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": -0.1,
-   "ts": "2026-12-02 18:00 UTC"
+   "h1": 1.1,
+   "ts": "2026-12-02 18:30 UTC"
   },
   {
    "symbol": "BIBBLOOP",
@@ -1011,8 +1005,14 @@
   {
    "symbol": "DD",
    "tag": "WATCH",
-   "h1": 15.5,
-   "ts": "2026-12-02 18:00 UTC"
+   "h1": -12.1,
+   "ts": "2026-12-02 18:30 UTC"
+  },
+  {
+   "symbol": "BLACKOUT",
+   "tag": "WATCH",
+   "h1": -5.3,
+   "ts": "2026-12-02 18:30 UTC"
   }
  ],
  "live_closes": [
