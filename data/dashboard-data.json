@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:04:10.372709+00:00",
+ "generated": "2026-12-02T05:34:10.513690+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3144,
-  "cohort_wallets": 1957,
+  "cohort_runs": 3145,
+  "cohort_wallets": 1969,
   "cohort_qualified": 292,
   "live_closes": 18,
   "live_wins": 4,
@@ -34,7 +34,7 @@
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
-   "count": 10
+   "count": 9
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T05:30:20.843826+00:00",
+   "symbol": "POKE",
+   "mint": "8ZZq9NQjZ1hcte7M4KP1JQLz3MDe1TJTUpwL1T45pump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Liquidity $14420 < $25000",
+   "entry_price": 3.38e-05,
+   "mcap": 33802,
+   "liq": 14420.23,
+   "h1": 91.75,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T05:30:20.838541+00:00",
+   "symbol": "BIBBLOOP",
+   "mint": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "Top holder 16.6% > 12% gate",
+   "entry_price": 5.552e-05,
+   "mcap": 53566,
+   "liq": 15739.78,
+   "h1": 84.75,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T05:00:24.701574+00:00",
    "symbol": "BUFFETT",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T21:00:41.799763+00:00",
-   "symbol": "SHEEP",
-   "mint": "GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 16.1% > 12% gate",
-   "entry_price": 6.018e-05,
-   "mcap": 60185,
-   "liq": 17410.57,
-   "h1": 103,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T20:00:24.796236+00:00",
-   "symbol": "SpaceX",
-   "mint": "AXmMrvjNcsp2vUzPhZwReBaRv4VciBVw7AtCZ8wDpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 48>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 4.365e-05,
-   "mcap": 43655,
-   "liq": 13793.36,
-   "h1": 42.61,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "$XMAS",
     "XMAS"
    ],
-   "last": "2026-12-02 04:30 UTC"
+   "last": "2026-12-02 05:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "Dogetimus",
-   "tag": "FADING",
-   "h1": -26.9,
-   "ts": "2026-11-30 04:00 UTC"
-  },
-  {
    "symbol": "AIB",
    "tag": "CHASE",
    "h1": 946.0,
@@ -963,8 +957,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -1.8,
-   "ts": "2026-12-02 05:00 UTC"
+   "h1": 0.4,
+   "ts": "2026-12-02 05:30 UTC"
   },
   {
    "symbol": "Echo",
@@ -1011,8 +1005,14 @@
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": 4.0,
-   "ts": "2026-12-02 05:00 UTC"
+   "h1": 0.6,
+   "ts": "2026-12-02 05:30 UTC"
+  },
+  {
+   "symbol": "BIBBLOOP",
+   "tag": "WATCH",
+   "h1": 84.8,
+   "ts": "2026-12-02 05:30 UTC"
   }
  ],
  "live_closes": [
