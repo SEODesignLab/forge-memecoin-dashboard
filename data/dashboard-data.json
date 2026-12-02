@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:34:11.163738+00:00",
+ "generated": "2026-12-02T08:04:11.370584+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3149,
-  "cohort_wallets": 1536,
+  "cohort_runs": 3150,
+  "cohort_wallets": 1551,
   "cohort_qualified": 292,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 75
+   "count": 74
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T08:00:22.995966+00:00",
+   "symbol": "GTA6 Coin",
+   "mint": "5QGZBhtktywhStYdRy14Ytje3XAV9uoSpPVk3M2wpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 17.8% > 12% gate",
+   "entry_price": 4.216e-05,
+   "mcap": 42102,
+   "liq": 13429.15,
+   "h1": 29.06,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T07:30:35.112221+00:00",
    "symbol": "BUFFETT",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T22:30:32.188256+00:00",
-   "symbol": "FOMOGUY",
-   "mint": "BEfCCJNsCZVis1N9dMk9yTb4XhHyaxgBfsc56ruWpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Liquidity $15317 < $25000",
-   "entry_price": 4.362e-05,
-   "mcap": 43627,
-   "liq": 15316.57,
-   "h1": 46.3,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "$XMAS",
     "XMAS"
    ],
-   "last": "2026-12-02 07:30 UTC"
+   "last": "2026-12-02 08:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -957,8 +957,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 9.9,
-   "ts": "2026-12-02 07:30 UTC"
+   "h1": 31.0,
+   "ts": "2026-12-02 08:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -999,20 +999,20 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": 2.2,
-   "ts": "2026-12-02 07:30 UTC"
+   "h1": 4.7,
+   "ts": "2026-12-02 08:00 UTC"
   },
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": 3.8,
-   "ts": "2026-12-02 07:30 UTC"
+   "h1": 2.0,
+   "ts": "2026-12-02 08:00 UTC"
   },
   {
    "symbol": "BIBBLOOP",
-   "tag": "WATCH",
-   "h1": 121.0,
-   "ts": "2026-12-02 07:30 UTC"
+   "tag": "CHASE",
+   "h1": 209.0,
+   "ts": "2026-12-02 08:00 UTC"
   }
  ],
  "live_closes": [
