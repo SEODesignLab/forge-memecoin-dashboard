@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:04:12.341458+00:00",
+ "generated": "2026-12-02T11:34:12.479013+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3156,
-  "cohort_wallets": 1651,
+  "cohort_runs": 3157,
+  "cohort_wallets": 1663,
   "cohort_qualified": 293,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T11:30:22.206758+00:00",
+   "symbol": "ILAUNCH",
+   "mint": "F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
+   "score": 101,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 52>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 3.125e-05,
+   "mcap": 31254,
+   "liq": 12693.3,
+   "h1": 5.22,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T08:31:05.512799+00:00",
    "symbol": "HAKIMI",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T23:00:29.013610+00:00",
-   "symbol": "PUMPCEMBER",
-   "mint": "8ixLXGPxYTQMn8R1M3MXP2WgC2im7UpFkESekLampump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "Top holder 16.8% > 12% gate",
-   "entry_price": 4.64e-05,
-   "mcap": 46355,
-   "liq": 14273.55,
-   "h1": 51.53,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "$XMAS",
     "XMAS"
    ],
-   "last": "2026-12-02 11:00 UTC"
+   "last": "2026-12-02 11:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -957,8 +957,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -0.2,
-   "ts": "2026-12-02 11:00 UTC"
+   "h1": 2.4,
+   "ts": "2026-12-02 11:30 UTC"
   },
   {
    "symbol": "Echo",
@@ -999,20 +999,20 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": 25.0,
-   "ts": "2026-12-02 11:00 UTC"
+   "h1": 20.4,
+   "ts": "2026-12-02 11:30 UTC"
   },
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": 2.9,
-   "ts": "2026-12-02 11:00 UTC"
+   "h1": 5.7,
+   "ts": "2026-12-02 11:30 UTC"
   },
   {
    "symbol": "BIBBLOOP",
-   "tag": "FADING",
-   "h1": -59.8,
-   "ts": "2026-12-02 11:00 UTC"
+   "tag": "WATCH",
+   "h1": -1.9,
+   "ts": "2026-12-02 11:30 UTC"
   }
  ],
  "live_closes": [
