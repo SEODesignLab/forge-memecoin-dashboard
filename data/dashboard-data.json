@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:04:15.331808+00:00",
+ "generated": "2026-12-02T20:34:15.498916+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3174,
-  "cohort_wallets": 1833,
+  "cohort_runs": 3175,
+  "cohort_wallets": 1840,
   "cohort_qualified": 293,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T20:30:23.677420+00:00",
+   "symbol": "SHIP",
+   "mint": "7tcHAx6aeibbYYVbTZP8DGiujrn6L1XEtLgGVwwY1U1D",
+   "score": 101,
+   "decision": "SKIP",
+   "reason": "Liquidity $13008 < $25000",
+   "entry_price": 3.31e-05,
+   "mcap": 33107,
+   "liq": 13008.4,
+   "h1": 10.86,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T20:00:28.587729+00:00",
    "symbol": "CASINU",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T05:00:24.701574+00:00",
-   "symbol": "BUFFETT",
-   "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002164,
-   "mcap": 216398,
-   "liq": 33299.27,
-   "h1": 132,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "DD",
     "BLACKOUT"
    ],
-   "last": "2026-12-02 20:00 UTC"
+   "last": "2026-12-02 20:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -944,9 +944,9 @@
  "mints": [
   {
    "symbol": "XMAS",
-   "tag": "WATCH",
-   "h1": -6.9,
-   "ts": "2026-12-02 20:00 UTC"
+   "tag": "FADING",
+   "h1": -20.4,
+   "ts": "2026-12-02 20:30 UTC"
   },
   {
    "symbol": "Echo",
@@ -993,8 +993,8 @@
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": -3.4,
-   "ts": "2026-12-02 20:00 UTC"
+   "h1": -17.4,
+   "ts": "2026-12-02 20:30 UTC"
   },
   {
    "symbol": "BIBBLOOP",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "DD",
    "tag": "WATCH",
-   "h1": 3.9,
-   "ts": "2026-12-02 20:00 UTC"
+   "h1": 3.2,
+   "ts": "2026-12-02 20:30 UTC"
   },
   {
    "symbol": "BLACKOUT",
    "tag": "WATCH",
-   "h1": 17.4,
-   "ts": "2026-12-02 20:00 UTC"
+   "h1": 42.6,
+   "ts": "2026-12-02 20:30 UTC"
   }
  ],
  "live_closes": [
