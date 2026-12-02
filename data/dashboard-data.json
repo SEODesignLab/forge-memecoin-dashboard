@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T21:34:15.831590+00:00",
+ "generated": "2026-12-02T22:04:16.021104+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3177,
-  "cohort_wallets": 1863,
+  "cohort_runs": 3178,
+  "cohort_wallets": 1870,
   "cohort_qualified": 293,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 80
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T22:00:25.975253+00:00",
+   "symbol": "Soratan",
+   "mint": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001824,
+   "mcap": 182409,
+   "liq": 31391.65,
+   "h1": 509,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T22:00:25.967916+00:00",
+   "symbol": "AICOIN",
+   "mint": "8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Top holder 31.6% > 12% gate",
+   "entry_price": 0.0001074,
+   "mcap": 107411,
+   "liq": 67887.85,
+   "h1": -27.31,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T21:30:26.439677+00:00",
    "symbol": "TERMINUS",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T06:00:29.853608+00:00",
-   "symbol": "Appix0",
-   "mint": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "Liquidity $23795 < $25000",
-   "entry_price": 0.0001199,
-   "mcap": 119966,
-   "liq": 23795.05,
-   "h1": 294,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T05:30:20.843826+00:00",
-   "symbol": "POKE",
-   "mint": "8ZZq9NQjZ1hcte7M4KP1JQLz3MDe1TJTUpwL1T45pump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Liquidity $14420 < $25000",
-   "entry_price": 3.38e-05,
-   "mcap": 33802,
-   "liq": 14420.23,
-   "h1": 91.75,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "DD",
     "BLACKOUT"
    ],
-   "last": "2026-12-02 21:30 UTC"
+   "last": "2026-12-02 22:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -945,8 +945,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": -0.6,
-   "ts": "2026-12-02 21:30 UTC"
+   "h1": -8.1,
+   "ts": "2026-12-02 22:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -993,8 +993,8 @@
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": 0.5,
-   "ts": "2026-12-02 21:30 UTC"
+   "h1": 17.1,
+   "ts": "2026-12-02 22:00 UTC"
   },
   {
    "symbol": "BIBBLOOP",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "DD",
    "tag": "WATCH",
-   "h1": -0.7,
-   "ts": "2026-12-02 21:30 UTC"
+   "h1": 1.2,
+   "ts": "2026-12-02 22:00 UTC"
   },
   {
    "symbol": "BLACKOUT",
    "tag": "WATCH",
-   "h1": -0.4,
-   "ts": "2026-12-02 21:30 UTC"
+   "h1": -6.5,
+   "ts": "2026-12-02 22:00 UTC"
   }
  ],
  "live_closes": [
