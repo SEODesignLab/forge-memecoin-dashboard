@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:34:10.513690+00:00",
+ "generated": "2026-12-02T06:04:10.716068+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3145,
-  "cohort_wallets": 1969,
+  "cohort_runs": 3146,
+  "cohort_wallets": 1988,
   "cohort_qualified": 292,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 77
+   "count": 76
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -35,10 +35,6 @@
   {
    "reason": "Top holder 19.5% > 12% gate",
    "count": 9
-  },
-  {
-   "reason": "Top holder 19.7% > 12% gate",
-   "count": 7
   },
   {
    "reason": "Top holder 17.1% > 12% gate",
@@ -53,8 +49,12 @@
    "count": 6
   },
   {
+   "reason": "Top holder 19.7% > 12% gate",
+   "count": 6
+  },
+  {
    "reason": "Top holder 16.2% > 12% gate",
-   "count": 5
+   "count": 6
   },
   {
    "reason": "Top holder 13.5% > 12% gate",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T06:00:29.863854+00:00",
+   "symbol": "GTA6 Coin",
+   "mint": "HYvTA7wD9deqGpGxcwBU6EQ5di4SMZLP1G7Wv9jzpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 13.6% > 12% gate",
+   "entry_price": 6.561e-05,
+   "mcap": 65614,
+   "liq": 17056.77,
+   "h1": 106,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T06:00:29.859362+00:00",
+   "symbol": "HOLD",
+   "mint": "Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "Top holder 16.2% > 12% gate",
+   "entry_price": 3.289e-05,
+   "mcap": 32897,
+   "liq": 11931.28,
+   "h1": 6.21,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T06:00:29.853608+00:00",
+   "symbol": "Appix0",
+   "mint": "7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "Liquidity $23795 < $25000",
+   "entry_price": 0.0001199,
+   "mcap": 119966,
+   "liq": 23795.05,
+   "h1": 294,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T05:30:20.843826+00:00",
    "symbol": "POKE",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T21:00:41.816980+00:00",
-   "symbol": "GROKTIMUS",
-   "mint": "B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Liquidity $12650 < $25000",
-   "entry_price": 3.712e-05,
-   "mcap": 37125,
-   "liq": 12650.46,
-   "h1": 24.44,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T21:00:41.812313+00:00",
-   "symbol": "ROCCO",
-   "mint": "4PLsRXmbjSPD18orx2Kqh86qmfVh2qNsSpiExFVYpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 21.3% > 12% gate",
-   "entry_price": 3.745e-05,
-   "mcap": 37460,
-   "liq": 12683.43,
-   "h1": 17.25,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T21:00:41.807436+00:00",
-   "symbol": "AI",
-   "mint": "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001694,
-   "mcap": 169476,
-   "liq": 30515.03,
-   "h1": 538,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -957,8 +957,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 0.4,
-   "ts": "2026-12-02 05:30 UTC"
+   "h1": -0.2,
+   "ts": "2026-12-02 06:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "CatBoy",
    "tag": "WATCH",
-   "h1": 0.6,
-   "ts": "2026-12-02 05:30 UTC"
+   "h1": -5.1,
+   "ts": "2026-12-02 06:00 UTC"
   },
   {
    "symbol": "BIBBLOOP",
    "tag": "WATCH",
-   "h1": 84.8,
-   "ts": "2026-12-02 05:30 UTC"
+   "h1": -8.2,
+   "ts": "2026-12-02 06:00 UTC"
   }
  ],
  "live_closes": [
