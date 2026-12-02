@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:34:09.191174+00:00",
+ "generated": "2026-12-02T02:04:09.390289+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3137,
-  "cohort_wallets": 1900,
-  "cohort_qualified": 291,
+  "cohort_runs": 3138,
+  "cohort_wallets": 1915,
+  "cohort_qualified": 292,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 79
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -53,10 +53,6 @@
    "count": 6
   },
   {
-   "reason": "Top holder 18.0% > 12% gate",
-   "count": 5
-  },
-  {
    "reason": "Top holder 16.2% > 12% gate",
    "count": 5
   },
@@ -71,9 +67,43 @@
   {
    "reason": "Top holder 16.7% > 12% gate",
    "count": 4
+  },
+  {
+   "reason": "Top holder 19.6% > 12% gate",
+   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-02T02:00:28.911833+00:00",
+   "symbol": "PQB",
+   "mint": "54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Liquidity $14268 < $25000",
+   "entry_price": 4.489e-05,
+   "mcap": 44888,
+   "liq": 14267.88,
+   "h1": 53.46,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-02T02:00:28.905511+00:00",
+   "symbol": "BUFFETT",
+   "mint": "G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0005281,
+   "mcap": 528181,
+   "liq": 52613.08,
+   "h1": 468,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T01:30:27.149899+00:00",
    "symbol": "AGI",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T17:00:24.275488+00:00",
-   "symbol": "ALFRED",
-   "mint": "6hJTHYjxXvUA9FH6n4B8qRPuU82ucUmziSt9hC1Kpump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 17.8% > 12% gate",
-   "entry_price": 3.572e-05,
-   "mcap": 35726,
-   "liq": 12397.57,
-   "h1": 14.2,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-01T16:30:30.293216+00:00",
-   "symbol": "BATTLE",
-   "mint": "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump",
-   "score": 99,
-   "decision": "SKIP",
-   "reason": "Top holder 18.8% > 12% gate",
-   "entry_price": 3.953e-05,
-   "mcap": 39466,
-   "liq": 13022.48,
-   "h1": 29.34,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "AURA",
     "$XMAS"
    ],
-   "last": "2026-12-02 01:30 UTC"
+   "last": "2026-12-02 02:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -807,18 +807,18 @@
   },
   {
    "wallet": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
-   "hits": 44,
+   "hits": 45,
    "symbols": [
-    "CBUCKS",
     "BIG",
     "GATO",
     "COGE",
     "Bust",
     "Rizzmas",
     "STEADY",
-    "XRP1000"
+    "XRP1000",
+    "$XMAS"
    ],
-   "last": "2026-12-01 22:30 UTC"
+   "last": "2026-12-02 02:00 UTC"
   },
   {
    "wallet": "GLiCiNEnku3pQsmkVkRvnDLbfUN9BWbsrPDWLdPaADng",
@@ -969,8 +969,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 6.8,
-   "ts": "2026-12-02 01:30 UTC"
+   "h1": 7.6,
+   "ts": "2026-12-02 02:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -986,15 +986,15 @@
   },
   {
    "symbol": "FI",
-   "tag": "FADING",
-   "h1": -33.9,
-   "ts": "2026-12-02 01:30 UTC"
+   "tag": "WATCH",
+   "h1": 26.0,
+   "ts": "2026-12-02 02:00 UTC"
   },
   {
    "symbol": "SICLA",
    "tag": "WATCH",
-   "h1": 10.1,
-   "ts": "2026-12-02 01:30 UTC"
+   "h1": -4.6,
+   "ts": "2026-12-02 02:00 UTC"
   },
   {
    "symbol": "xoxa",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "$XMAS",
    "tag": "WATCH",
-   "h1": -5.2,
-   "ts": "2026-12-02 01:30 UTC"
+   "h1": -3.7,
+   "ts": "2026-12-02 02:00 UTC"
   }
  ],
  "live_closes": [
