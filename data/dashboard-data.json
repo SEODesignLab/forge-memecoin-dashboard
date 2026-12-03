@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:04:22.030134+00:00",
+ "generated": "2026-12-03T16:34:22.176887+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3214,
-  "cohort_wallets": 1729,
+  "cohort_runs": 3215,
+  "cohort_wallets": 1744,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T16:30:32.287208+00:00",
+   "symbol": "Vague",
+   "mint": "HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "Liquidity $7212 < $25000",
+   "entry_price": 1.43e-05,
+   "mcap": 14304,
+   "liq": 7212.48,
+   "h1": 83.24,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T16:30:32.282307+00:00",
+   "symbol": "QMEOW",
+   "mint": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
+   "score": 109,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003598,
+   "mcap": 359878,
+   "liq": 40981.23,
+   "h1": 946,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T16:00:37.131256+00:00",
    "symbol": "LMEOW",
@@ -644,36 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T23:00:30.419444+00:00",
-   "symbol": "FENUS",
-   "mint": "89wjj9ziV1H9dfJoUP4ArjxgQxTNr9Em8DzFwhDKLend",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 29.2% > 12% gate",
-   "entry_price": 1.541e-05,
-   "mcap": 15417,
-   "liq": 9001.7,
-   "h1": -45,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T22:30:30.342603+00:00",
-   "symbol": "AGI",
-   "mint": "sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 52>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 5.568e-05,
-   "mcap": 55686,
-   "liq": 16999.23,
-   "h1": 90.03,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -988,14 +988,14 @@
   {
    "symbol": "MARS",
    "tag": "FADING",
-   "h1": -21.2,
-   "ts": "2026-12-03 16:00 UTC"
+   "h1": -28.8,
+   "ts": "2026-12-03 16:30 UTC"
   },
   {
    "symbol": "QI",
    "tag": "FADING",
-   "h1": -58.3,
-   "ts": "2026-12-03 16:00 UTC"
+   "h1": -53.5,
+   "ts": "2026-12-03 16:30 UTC"
   },
   {
    "symbol": "QI",
@@ -1006,14 +1006,14 @@
   {
    "symbol": "BB84",
    "tag": "WATCH",
-   "h1": 28.0,
-   "ts": "2026-12-03 16:00 UTC"
+   "h1": 15.3,
+   "ts": "2026-12-03 16:30 UTC"
   },
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": 45.9,
-   "ts": "2026-12-03 16:00 UTC"
+   "h1": -6.8,
+   "ts": "2026-12-03 16:30 UTC"
   }
  ],
  "live_closes": [
