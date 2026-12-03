@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:04:20.300530+00:00",
+ "generated": "2026-12-03T11:34:20.447657+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3204,
-  "cohort_wallets": 1640,
+  "cohort_runs": 3205,
+  "cohort_wallets": 1648,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T11:30:31.916557+00:00",
+   "symbol": "QAL",
+   "mint": "EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "Top holder 21.6% > 12% gate",
+   "entry_price": 2.008e-05,
+   "mcap": 20054,
+   "liq": 8538.2,
+   "h1": -23.18,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T11:00:25.832059+00:00",
    "symbol": "Quantcum",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T18:30:31.489339+00:00",
-   "symbol": "SI",
-   "mint": "Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0004208,
-   "mcap": 420779,
-   "liq": 46347.82,
-   "h1": 322,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -1012,8 +1012,8 @@
   {
    "symbol": "MARS",
    "tag": "WATCH",
-   "h1": 32.9,
-   "ts": "2026-12-03 11:00 UTC"
+   "h1": 104.0,
+   "ts": "2026-12-03 11:30 UTC"
   }
  ],
  "live_closes": [
