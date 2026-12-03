@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-03T02:34:17.470086+00:00",
+ "generated": "2026-12-03T03:04:17.742320+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
   "paper_skips": 498,
   "paper_buys": 2,
-  "paper_settled": 1,
+  "paper_settled": 2,
   "paper_wins": 1,
-  "paper_win_rate": 1.0,
+  "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3187,
-  "cohort_wallets": 1925,
+  "cohort_runs": 3188,
+  "cohort_wallets": 1933,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -100,9 +100,10 @@
    "mcap": 149484,
    "liq": 29111.12,
    "h1": -32.34,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
+   "settled": true,
+   "exit_price": 1.664e-06,
+   "pnl_pct": -0.9889,
+   "settled_ts": "2026-12-03T03:04:17.620337+00:00"
   },
   {
    "ts": "2026-12-03T02:00:35.059968+00:00",
@@ -943,12 +944,6 @@
  ],
  "mints": [
   {
-   "symbol": "XMAS",
-   "tag": "WATCH",
-   "h1": 45.3,
-   "ts": "2026-12-03 01:00 UTC"
-  },
-  {
    "symbol": "Echo",
    "tag": "FADING",
    "h1": -36.2,
@@ -1011,8 +1006,14 @@
   {
    "symbol": "BLACKOUT",
    "tag": "WATCH",
-   "h1": 21.9,
-   "ts": "2026-12-03 02:30 UTC"
+   "h1": 18.4,
+   "ts": "2026-12-03 03:00 UTC"
+  },
+  {
+   "symbol": "FUNNY",
+   "tag": "WATCH",
+   "h1": 11.2,
+   "ts": "2026-12-03 03:00 UTC"
   }
  ],
  "live_closes": [
