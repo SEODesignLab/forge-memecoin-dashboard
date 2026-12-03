@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:34:22.176887+00:00",
+ "generated": "2026-12-03T17:04:22.373332+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3215,
-  "cohort_wallets": 1744,
+  "cohort_runs": 3216,
+  "cohort_wallets": 1757,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 77
+   "count": 78
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T17:00:39.227267+00:00",
+   "symbol": "MIRACLE",
+   "mint": "HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 25.9% > 12% gate",
+   "entry_price": 2.152e-05,
+   "mcap": 21493,
+   "liq": 9054.24,
+   "h1": -24.17,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T17:00:39.222461+00:00",
+   "symbol": "QBTC",
+   "mint": "DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump",
+   "score": 109,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003344,
+   "mcap": 334418,
+   "liq": 40272.61,
+   "h1": 251,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T16:30:32.287208+00:00",
    "symbol": "Vague",
@@ -644,36 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T23:30:31.634737+00:00",
-   "symbol": "Omni",
-   "mint": "3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 39.1% > 12% gate",
-   "entry_price": 1.107e-05,
-   "mcap": 10968,
-   "liq": 7999.01,
-   "h1": -61.51,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T23:00:30.426902+00:00",
-   "symbol": "Neko",
-   "mint": "8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 75>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 4.664e-05,
-   "mcap": 46647,
-   "liq": 15459.07,
-   "h1": 54.48,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -988,14 +988,14 @@
   {
    "symbol": "MARS",
    "tag": "FADING",
-   "h1": -28.8,
-   "ts": "2026-12-03 16:30 UTC"
+   "h1": -20.3,
+   "ts": "2026-12-03 17:00 UTC"
   },
   {
    "symbol": "QI",
    "tag": "FADING",
-   "h1": -53.5,
-   "ts": "2026-12-03 16:30 UTC"
+   "h1": -31.8,
+   "ts": "2026-12-03 17:00 UTC"
   },
   {
    "symbol": "QI",
@@ -1006,14 +1006,14 @@
   {
    "symbol": "BB84",
    "tag": "WATCH",
-   "h1": 15.3,
-   "ts": "2026-12-03 16:30 UTC"
+   "h1": 13.7,
+   "ts": "2026-12-03 17:00 UTC"
   },
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": -6.8,
-   "ts": "2026-12-03 16:30 UTC"
+   "h1": 1.7,
+   "ts": "2026-12-03 17:00 UTC"
   }
  ],
  "live_closes": [
