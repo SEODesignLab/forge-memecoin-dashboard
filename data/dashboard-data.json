@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T22:04:23.963303+00:00",
+ "generated": "2026-12-03T22:34:24.113200+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3226,
-  "cohort_wallets": 1896,
+  "cohort_runs": 3227,
+  "cohort_wallets": 1914,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 82
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T22:30:37.436627+00:00",
+   "symbol": "QCOIN",
+   "mint": "4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump",
+   "score": 113,
+   "decision": "SKIP",
+   "reason": "Liquidity $12029 < $25000",
+   "entry_price": 3.459e-05,
+   "mcap": 34598,
+   "liq": 12029.19,
+   "h1": 23.84,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T22:30:37.428131+00:00",
+   "symbol": "PQL",
+   "mint": "5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 27.8% > 12% gate",
+   "entry_price": 1.696e-05,
+   "mcap": 16937,
+   "liq": 8252.92,
+   "h1": -42.79,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T22:00:32.874854+00:00",
    "symbol": "TIMMY",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T09:30:31.975043+00:00",
-   "symbol": "QOOMER",
-   "mint": "GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 79>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 1.824e-05,
-   "mcap": 18245,
-   "liq": 10540.57,
-   "h1": -45.59,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T08:30:28.268017+00:00",
-   "symbol": "QAL",
-   "mint": "EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "Liquidity $19497 < $25000",
-   "entry_price": 8.605e-05,
-   "mcap": 86055,
-   "liq": 19496.73,
-   "h1": 206,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "QI",
     "486"
    ],
-   "last": "2026-12-03 21:30 UTC"
+   "last": "2026-12-03 22:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -975,44 +975,44 @@
   {
    "symbol": "MARS",
    "tag": "WATCH",
-   "h1": -3.0,
-   "ts": "2026-12-03 22:00 UTC"
+   "h1": 8.3,
+   "ts": "2026-12-03 22:30 UTC"
   },
   {
    "symbol": "QI",
    "tag": "FADING",
-   "h1": -37.2,
-   "ts": "2026-12-03 22:00 UTC"
+   "h1": -27.2,
+   "ts": "2026-12-03 22:30 UTC"
   },
   {
    "symbol": "QI",
    "tag": "WATCH",
-   "h1": 0.8,
-   "ts": "2026-12-03 22:00 UTC"
+   "h1": 10.1,
+   "ts": "2026-12-03 22:30 UTC"
   },
   {
    "symbol": "BB84",
    "tag": "WATCH",
-   "h1": -16.0,
-   "ts": "2026-12-03 22:00 UTC"
+   "h1": -15.5,
+   "ts": "2026-12-03 22:30 UTC"
   },
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": -1.0,
-   "ts": "2026-12-03 22:00 UTC"
+   "h1": -3.1,
+   "ts": "2026-12-03 22:30 UTC"
   },
   {
    "symbol": "486",
    "tag": "WATCH",
-   "h1": -18.7,
-   "ts": "2026-12-03 22:00 UTC"
+   "h1": -15.0,
+   "ts": "2026-12-03 22:30 UTC"
   },
   {
    "symbol": "SQI",
    "tag": "WATCH",
-   "h1": -16.8,
-   "ts": "2026-12-03 22:00 UTC"
+   "h1": 8.3,
+   "ts": "2026-12-03 22:30 UTC"
   }
  ],
  "live_closes": [
