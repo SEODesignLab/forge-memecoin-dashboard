@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:04:20.621456+00:00",
+ "generated": "2026-12-03T12:34:20.779136+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3206,
-  "cohort_wallets": 1653,
+  "cohort_runs": 3207,
+  "cohort_wallets": 1657,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T12:30:28.131932+00:00",
+   "symbol": "HOLD",
+   "mint": "6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Liquidity $12907 < $25000",
+   "entry_price": 2.78e-05,
+   "mcap": 27809,
+   "liq": 12906.67,
+   "h1": -38.2,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T12:00:35.615311+00:00",
    "symbol": "MUSKCLAW",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T18:30:31.502779+00:00",
-   "symbol": "MOONDOG",
-   "mint": "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump",
-   "score": 103,
-   "decision": "SKIP",
-   "reason": "Liquidity $24389 < $25000",
-   "entry_price": 0.0001226,
-   "mcap": 122637,
-   "liq": 24389.07,
-   "h1": 239,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -774,7 +774,7 @@
     "XMAS",
     "DD"
    ],
-   "last": "2026-12-03 00:00 UTC"
+   "last": "2026-12-03 12:30 UTC"
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
@@ -1006,14 +1006,14 @@
   {
    "symbol": "MARS",
    "tag": "WATCH",
-   "h1": 4.1,
-   "ts": "2026-12-03 12:00 UTC"
+   "h1": 23.5,
+   "ts": "2026-12-03 12:30 UTC"
   },
   {
    "symbol": "QI",
    "tag": "CHASE",
-   "h1": 441.0,
-   "ts": "2026-12-03 12:00 UTC"
+   "h1": 657.0,
+   "ts": "2026-12-03 12:30 UTC"
   }
  ],
  "live_closes": [
