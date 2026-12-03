@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T07:34:19.107197+00:00",
+ "generated": "2026-12-03T08:04:19.321632+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3197,
-  "cohort_wallets": 1548,
+  "cohort_runs": 3198,
+  "cohort_wallets": 1568,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T08:00:27.439727+00:00",
+   "symbol": "Wheel",
+   "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 24.0% > 12% gate",
+   "entry_price": 2.211e-05,
+   "mcap": 22117,
+   "liq": 9040.18,
+   "h1": -2.18,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T06:30:31.632449+00:00",
    "symbol": "FLOXEN",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T16:30:27.082956+00:00",
-   "symbol": "BUFFETT",
-   "mint": "AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump",
-   "score": 110,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 80>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 0.0001237,
-   "mcap": 123758,
-   "liq": 24072.53,
-   "h1": 314,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -994,14 +994,14 @@
   {
    "symbol": "FUNNY",
    "tag": "WATCH",
-   "h1": -0.9,
-   "ts": "2026-12-03 07:30 UTC"
+   "h1": 2.6,
+   "ts": "2026-12-03 08:00 UTC"
   },
   {
    "symbol": "NAUGHTY",
    "tag": "WATCH",
-   "h1": -8.9,
-   "ts": "2026-12-03 07:30 UTC"
+   "h1": -5.1,
+   "ts": "2026-12-03 08:00 UTC"
   },
   {
    "symbol": "Chadmas",
@@ -1011,9 +1011,9 @@
   },
   {
    "symbol": "MARS",
-   "tag": "WATCH",
-   "h1": 1.4,
-   "ts": "2026-12-03 07:30 UTC"
+   "tag": "FADING",
+   "h1": -31.2,
+   "ts": "2026-12-03 08:00 UTC"
   }
  ],
  "live_closes": [
