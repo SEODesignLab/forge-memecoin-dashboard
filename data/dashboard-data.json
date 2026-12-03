@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:04:22.373332+00:00",
+ "generated": "2026-12-03T17:34:22.515449+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3216,
-  "cohort_wallets": 1757,
+  "cohort_runs": 3217,
+  "cohort_wallets": 1771,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T17:30:34.328392+00:00",
+   "symbol": "QLM",
+   "mint": "9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Liquidity $20628 < $25000",
+   "entry_price": 9.576e-05,
+   "mcap": 95762,
+   "liq": 20628.13,
+   "h1": -22.98,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T17:00:39.227267+00:00",
    "symbol": "MIRACLE",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T23:30:31.642446+00:00",
-   "symbol": "GIGAPILL",
-   "mint": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001638,
-   "mcap": 163782,
-   "liq": 27979.65,
-   "h1": 68.21,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -988,14 +988,14 @@
   {
    "symbol": "MARS",
    "tag": "FADING",
-   "h1": -20.3,
-   "ts": "2026-12-03 17:00 UTC"
+   "h1": -24.2,
+   "ts": "2026-12-03 17:30 UTC"
   },
   {
    "symbol": "QI",
-   "tag": "FADING",
-   "h1": -31.8,
-   "ts": "2026-12-03 17:00 UTC"
+   "tag": "WATCH",
+   "h1": 26.1,
+   "ts": "2026-12-03 17:30 UTC"
   },
   {
    "symbol": "QI",
@@ -1006,14 +1006,14 @@
   {
    "symbol": "BB84",
    "tag": "WATCH",
-   "h1": 13.7,
-   "ts": "2026-12-03 17:00 UTC"
+   "h1": 13.8,
+   "ts": "2026-12-03 17:30 UTC"
   },
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": 1.7,
-   "ts": "2026-12-03 17:00 UTC"
+   "h1": -4.8,
+   "ts": "2026-12-03 17:30 UTC"
   }
  ],
  "live_closes": [
