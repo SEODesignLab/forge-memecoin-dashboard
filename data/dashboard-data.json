@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:34:20.447657+00:00",
+ "generated": "2026-12-03T12:04:20.621456+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3205,
-  "cohort_wallets": 1648,
+  "cohort_runs": 3206,
+  "cohort_wallets": 1653,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 78
+   "count": 77
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T12:00:35.615311+00:00",
+   "symbol": "MUSKCLAW",
+   "mint": "EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 13.4% > 12% gate",
+   "entry_price": 8.359e-05,
+   "mcap": 83596,
+   "liq": 21701.9,
+   "h1": 213,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T11:30:31.916557+00:00",
    "symbol": "QAL",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T18:30:31.498216+00:00",
-   "symbol": "PRESS",
-   "mint": "12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001632,
-   "mcap": 162949,
-   "liq": 28189.22,
-   "h1": 46.79,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -944,12 +944,6 @@
  ],
  "mints": [
   {
-   "symbol": "SICLA",
-   "tag": "FADING",
-   "h1": -24.2,
-   "ts": "2026-12-02 03:00 UTC"
-  },
-  {
    "symbol": "xoxa",
    "tag": "WATCH",
    "h1": -5.8,
@@ -1012,8 +1006,14 @@
   {
    "symbol": "MARS",
    "tag": "WATCH",
-   "h1": 104.0,
-   "ts": "2026-12-03 11:30 UTC"
+   "h1": 4.1,
+   "ts": "2026-12-03 12:00 UTC"
+  },
+  {
+   "symbol": "QI",
+   "tag": "CHASE",
+   "h1": 441.0,
+   "ts": "2026-12-03 12:00 UTC"
   }
  ],
  "live_closes": [
