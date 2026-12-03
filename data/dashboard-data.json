@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:04:19.321632+00:00",
+ "generated": "2026-12-03T08:34:19.439747+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3198,
-  "cohort_wallets": 1568,
+  "cohort_runs": 3199,
+  "cohort_wallets": 1586,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T08:30:28.268017+00:00",
+   "symbol": "QAL",
+   "mint": "EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "Liquidity $19497 < $25000",
+   "entry_price": 8.605e-05,
+   "mcap": 86055,
+   "liq": 19496.73,
+   "h1": 206,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T08:00:27.439727+00:00",
    "symbol": "Wheel",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T16:30:27.088102+00:00",
-   "symbol": "BALUN",
-   "mint": "Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "Top holder 18.0% > 12% gate",
-   "entry_price": 4.79e-05,
-   "mcap": 47814,
-   "liq": 14907.78,
-   "h1": 65.61,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -994,14 +994,14 @@
   {
    "symbol": "FUNNY",
    "tag": "WATCH",
-   "h1": 2.6,
-   "ts": "2026-12-03 08:00 UTC"
+   "h1": 1.7,
+   "ts": "2026-12-03 08:30 UTC"
   },
   {
    "symbol": "NAUGHTY",
    "tag": "WATCH",
-   "h1": -5.1,
-   "ts": "2026-12-03 08:00 UTC"
+   "h1": -2.6,
+   "ts": "2026-12-03 08:30 UTC"
   },
   {
    "symbol": "Chadmas",
@@ -1011,9 +1011,9 @@
   },
   {
    "symbol": "MARS",
-   "tag": "FADING",
-   "h1": -31.2,
-   "ts": "2026-12-03 08:00 UTC"
+   "tag": "WATCH",
+   "h1": -12.8,
+   "ts": "2026-12-03 08:30 UTC"
   }
  ],
  "live_closes": [
