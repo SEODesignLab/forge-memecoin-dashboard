@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:34:19.761293+00:00",
+ "generated": "2026-12-03T10:04:19.952006+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3201,
-  "cohort_wallets": 1611,
+  "cohort_runs": 3202,
+  "cohort_wallets": 1619,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T10:00:22.880164+00:00",
+   "symbol": "NECTAR",
+   "mint": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump",
+   "score": 104,
+   "decision": "SKIP",
+   "reason": "Liquidity $9320 < $25000",
+   "entry_price": 2.372e-05,
+   "mcap": 23680,
+   "liq": 9320.2,
+   "h1": -11.77,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T09:30:31.980264+00:00",
    "symbol": "SOLQ",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T17:30:28.866817+00:00",
-   "symbol": "DOOM",
-   "mint": "3yUSA5ErP5nUJokJNdBU66mqDWf6Je5gThJKMg6Kpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 25.5% > 12% gate",
-   "entry_price": 2.264e-05,
-   "mcap": 22619,
-   "liq": 9454.28,
-   "h1": -7.69,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -718,18 +718,18 @@
  "wallets": [
   {
    "wallet": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-   "hits": 140,
+   "hits": 141,
    "symbols": [
-    "XRP1000",
     "TIND",
     "MOSTO",
     "AURA",
     "$XMAS",
     "XMAS",
     "DD",
-    "BLACKOUT"
+    "BLACKOUT",
+    "CBUCKS"
    ],
-   "last": "2026-12-03 01:30 UTC"
+   "last": "2026-12-03 10:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -808,18 +808,18 @@
   },
   {
    "wallet": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
-   "hits": 45,
+   "hits": 46,
    "symbols": [
-    "BIG",
     "GATO",
     "COGE",
     "Bust",
     "Rizzmas",
     "STEADY",
     "XRP1000",
-    "$XMAS"
+    "$XMAS",
+    "CBUCKS"
    ],
-   "last": "2026-12-02 17:00 UTC"
+   "last": "2026-12-03 10:00 UTC"
   },
   {
    "wallet": "GLiCiNEnku3pQsmkVkRvnDLbfUN9BWbsrPDWLdPaADng",
@@ -994,8 +994,8 @@
   {
    "symbol": "FUNNY",
    "tag": "WATCH",
-   "h1": 11.4,
-   "ts": "2026-12-03 09:30 UTC"
+   "h1": 2.2,
+   "ts": "2026-12-03 10:00 UTC"
   },
   {
    "symbol": "NAUGHTY",
@@ -1012,8 +1012,8 @@
   {
    "symbol": "MARS",
    "tag": "WATCH",
-   "h1": 0.5,
-   "ts": "2026-12-03 09:30 UTC"
+   "h1": -17.2,
+   "ts": "2026-12-03 10:00 UTC"
   }
  ],
  "live_closes": [
