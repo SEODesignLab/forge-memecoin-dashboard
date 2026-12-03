@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T23:04:24.313981+00:00",
+ "generated": "2026-12-03T23:34:24.453237+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3228,
-  "cohort_wallets": 1930,
+  "cohort_runs": 3229,
+  "cohort_wallets": 1944,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -69,11 +69,56 @@
    "count": 4
   },
   {
-   "reason": "Top holder 18.6% > 12% gate",
+   "reason": "Top holder 14.5% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T23:30:37.610276+00:00",
+   "symbol": "FALQ",
+   "mint": "Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 14.5% > 12% gate",
+   "entry_price": 6.49e-05,
+   "mcap": 64909,
+   "liq": 16829.4,
+   "h1": 109,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T23:30:37.604217+00:00",
+   "symbol": "qOMPUTE",
+   "mint": "ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0006307,
+   "mcap": 630681,
+   "liq": 56193.79,
+   "h1": 494,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T23:30:37.596145+00:00",
+   "symbol": "QLESS",
+   "mint": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003837,
+   "mcap": 383719,
+   "liq": 43393.04,
+   "h1": 329,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T23:00:33.519198+00:00",
    "symbol": "SI",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T10:30:34.256676+00:00",
-   "symbol": "PqSC",
-   "mint": "3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "Top holder 18.3% > 12% gate",
-   "entry_price": 6.467e-05,
-   "mcap": 64675,
-   "liq": 19819.11,
-   "h1": 56.76,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T10:30:34.251350+00:00",
-   "symbol": "EPEP",
-   "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump",
-   "score": 105,
-   "decision": "SKIP",
-   "reason": "Top holder 12.7% > 12% gate",
-   "entry_price": 6.189e-05,
-   "mcap": 61778,
-   "liq": 16884.08,
-   "h1": 129,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T10:00:22.880164+00:00",
-   "symbol": "NECTAR",
-   "mint": "Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "Liquidity $9320 < $25000",
-   "entry_price": 2.372e-05,
-   "mcap": 23680,
-   "liq": 9320.2,
-   "h1": -11.77,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -974,9 +974,9 @@
   },
   {
    "symbol": "MARS",
-   "tag": "WATCH",
-   "h1": 5.2,
-   "ts": "2026-12-03 23:00 UTC"
+   "tag": "FADING",
+   "h1": -25.2,
+   "ts": "2026-12-03 23:30 UTC"
   },
   {
    "symbol": "QI",
@@ -987,20 +987,20 @@
   {
    "symbol": "QI",
    "tag": "WATCH",
-   "h1": 14.1,
-   "ts": "2026-12-03 23:00 UTC"
+   "h1": 3.0,
+   "ts": "2026-12-03 23:30 UTC"
   },
   {
    "symbol": "BB84",
    "tag": "WATCH",
-   "h1": -1.9,
-   "ts": "2026-12-03 23:00 UTC"
+   "h1": 1.8,
+   "ts": "2026-12-03 23:30 UTC"
   },
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": -5.4,
-   "ts": "2026-12-03 23:00 UTC"
+   "h1": -2.5,
+   "ts": "2026-12-03 23:30 UTC"
   },
   {
    "symbol": "486",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "SQI",
    "tag": "WATCH",
-   "h1": 18.7,
-   "ts": "2026-12-03 23:00 UTC"
+   "h1": 33.9,
+   "ts": "2026-12-03 23:30 UTC"
   }
  ],
  "live_closes": [
