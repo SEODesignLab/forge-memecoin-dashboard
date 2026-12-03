@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:34:23.782230+00:00",
+ "generated": "2026-12-03T22:04:23.963303+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3225,
-  "cohort_wallets": 1876,
+  "cohort_runs": 3226,
+  "cohort_wallets": 1896,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T22:00:32.874854+00:00",
+   "symbol": "TIMMY",
+   "mint": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
+   "score": 101,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001406,
+   "mcap": 140642,
+   "liq": 25616.31,
+   "h1": 57.76,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T21:30:36.563256+00:00",
    "symbol": "PQS",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T08:00:27.439727+00:00",
-   "symbol": "Wheel",
-   "mint": "5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 24.0% > 12% gate",
-   "entry_price": 2.211e-05,
-   "mcap": 22117,
-   "liq": 9040.18,
-   "h1": -2.18,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -762,18 +762,18 @@
   },
   {
    "wallet": "F7p3dFrjRTbtRp8FRF6qHLomXbKRBzpvBLjtQcfcgmNe",
-   "hits": 68,
+   "hits": 69,
    "symbols": [
-    "STEADY",
     "XRP1000",
     "MOSTO",
     "CBUCKS",
     "$XMAS",
     "XMAS",
     "DD",
-    "QI"
+    "QI",
+    "SQI"
    ],
-   "last": "2026-12-03 20:00 UTC"
+   "last": "2026-12-03 22:00 UTC"
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
@@ -975,44 +975,44 @@
   {
    "symbol": "MARS",
    "tag": "WATCH",
-   "h1": 33.5,
-   "ts": "2026-12-03 21:30 UTC"
+   "h1": -3.0,
+   "ts": "2026-12-03 22:00 UTC"
+  },
+  {
+   "symbol": "QI",
+   "tag": "FADING",
+   "h1": -37.2,
+   "ts": "2026-12-03 22:00 UTC"
   },
   {
    "symbol": "QI",
    "tag": "WATCH",
-   "h1": 7.3,
-   "ts": "2026-12-03 21:30 UTC"
-  },
-  {
-   "symbol": "QI",
-   "tag": "WATCH",
-   "h1": -18.7,
-   "ts": "2026-12-03 19:30 UTC"
+   "h1": 0.8,
+   "ts": "2026-12-03 22:00 UTC"
   },
   {
    "symbol": "BB84",
    "tag": "WATCH",
-   "h1": -10.6,
-   "ts": "2026-12-03 21:30 UTC"
+   "h1": -16.0,
+   "ts": "2026-12-03 22:00 UTC"
   },
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": 1.9,
-   "ts": "2026-12-03 21:30 UTC"
+   "h1": -1.0,
+   "ts": "2026-12-03 22:00 UTC"
   },
   {
    "symbol": "486",
    "tag": "WATCH",
-   "h1": -6.0,
-   "ts": "2026-12-03 21:30 UTC"
+   "h1": -18.7,
+   "ts": "2026-12-03 22:00 UTC"
   },
   {
    "symbol": "SQI",
-   "tag": "FADING",
-   "h1": -21.0,
-   "ts": "2026-12-03 21:30 UTC"
+   "tag": "WATCH",
+   "h1": -16.8,
+   "ts": "2026-12-03 22:00 UTC"
   }
  ],
  "live_closes": [
