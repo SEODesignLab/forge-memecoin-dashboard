@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:04:18.651182+00:00",
+ "generated": "2026-12-03T06:34:18.797950+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3194,
-  "cohort_wallets": 1500,
+  "cohort_runs": 3195,
+  "cohort_wallets": 1517,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 80
+   "count": 78
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T06:30:31.632449+00:00",
+   "symbol": "FLOXEN",
+   "mint": "5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 12.5% > 12% gate",
+   "entry_price": 8.361e-05,
+   "mcap": 83614,
+   "liq": 19150.41,
+   "h1": 48.55,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T06:30:31.627210+00:00",
+   "symbol": "SAFE",
+   "mint": "5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Liquidity $13298 < $25000",
+   "entry_price": 2.696e-05,
+   "mcap": 26967,
+   "liq": 13297.99,
+   "h1": -39.05,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T04:30:22.465776+00:00",
    "symbol": "PQC",
@@ -644,36 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T16:00:24.338092+00:00",
-   "symbol": "AICOIN",
-   "mint": "7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "Top holder 14.5% > 12% gate",
-   "entry_price": 5.626e-05,
-   "mcap": 56265,
-   "liq": 16062.07,
-   "h1": 93.24,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T15:00:21.059119+00:00",
-   "symbol": "DD",
-   "mint": "GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 13.8% > 12% gate",
-   "entry_price": 7.064e-05,
-   "mcap": 70569,
-   "liq": 17744.09,
-   "h1": 137,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -994,14 +994,14 @@
   {
    "symbol": "FUNNY",
    "tag": "WATCH",
-   "h1": -8.1,
-   "ts": "2026-12-03 06:00 UTC"
+   "h1": -1.3,
+   "ts": "2026-12-03 06:30 UTC"
   },
   {
    "symbol": "NAUGHTY",
    "tag": "WATCH",
-   "h1": -4.9,
-   "ts": "2026-12-03 06:00 UTC"
+   "h1": -0.9,
+   "ts": "2026-12-03 06:30 UTC"
   },
   {
    "symbol": "Chadmas",
@@ -1012,8 +1012,8 @@
   {
    "symbol": "MARS",
    "tag": "WATCH",
-   "h1": -4.2,
-   "ts": "2026-12-03 06:00 UTC"
+   "h1": -10.6,
+   "ts": "2026-12-03 06:30 UTC"
   }
  ],
  "live_closes": [
