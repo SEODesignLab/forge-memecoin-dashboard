@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:34:16.806266+00:00",
+ "generated": "2026-12-03T01:04:17.018250+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3183,
-  "cohort_wallets": 1908,
+  "cohort_runs": 3184,
+  "cohort_wallets": 1916,
   "cohort_qualified": 293,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T01:00:29.172068+00:00",
+   "symbol": "GROKIA",
+   "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "Chase filter: +497% in 1h > 40% cap",
+   "entry_price": 0.0002146,
+   "mcap": 214441,
+   "liq": 33308.06,
+   "h1": 497,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T01:00:29.164952+00:00",
+   "symbol": "weenie",
+   "mint": "Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 52>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 3.929e-05,
+   "mcap": 39295,
+   "liq": 14393.05,
+   "h1": 35.46,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-02T23:30:31.652043+00:00",
    "symbol": "COMMUNITY",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T08:31:05.512799+00:00",
-   "symbol": "HAKIMI",
-   "mint": "3HR4nE7RzfcCMnHZ22pgA38dXMyzYkAhHTYvbbgVpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Liquidity $10858 < $25000",
-   "entry_price": 2.829e-05,
-   "mcap": 28295,
-   "liq": 10858.46,
-   "h1": -7.78,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T08:00:22.995966+00:00",
-   "symbol": "GTA6 Coin",
-   "mint": "5QGZBhtktywhStYdRy14Ytje3XAV9uoSpPVk3M2wpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 17.8% > 12% gate",
-   "entry_price": 4.216e-05,
-   "mcap": 42102,
-   "liq": 13429.15,
-   "h1": 29.06,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -945,8 +945,8 @@
   {
    "symbol": "XMAS",
    "tag": "WATCH",
-   "h1": 3.5,
-   "ts": "2026-12-03 00:30 UTC"
+   "h1": 45.3,
+   "ts": "2026-12-03 01:00 UTC"
   },
   {
    "symbol": "Echo",
@@ -993,8 +993,8 @@
   {
    "symbol": "CatBoy",
    "tag": "FADING",
-   "h1": -40.7,
-   "ts": "2026-12-03 00:30 UTC"
+   "h1": -71.5,
+   "ts": "2026-12-03 01:00 UTC"
   },
   {
    "symbol": "BIBBLOOP",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "BLACKOUT",
    "tag": "WATCH",
-   "h1": -1.4,
-   "ts": "2026-12-03 00:30 UTC"
+   "h1": -12.8,
+   "ts": "2026-12-03 01:00 UTC"
   }
  ],
  "live_closes": [
