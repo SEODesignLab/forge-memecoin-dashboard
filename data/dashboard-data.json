@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-03T01:34:17.149761+00:00",
+ "generated": "2026-12-03T02:04:17.346072+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
-  "paper_skips": 499,
-  "paper_buys": 1,
+  "paper_skips": 498,
+  "paper_buys": 2,
   "paper_settled": 1,
   "paper_wins": 1,
   "paper_win_rate": 1.0,
   "need_settled": 50,
-  "cohort_runs": 3185,
-  "cohort_wallets": 1919,
+  "cohort_runs": 3186,
+  "cohort_wallets": 1920,
   "cohort_qualified": 293,
   "live_closes": 18,
   "live_wins": 4,
@@ -61,19 +61,79 @@
    "count": 5
   },
   {
-   "reason": "Top holder 18.6% > 12% gate",
-   "count": 4
-  },
-  {
-   "reason": "Top holder 19.2% > 12% gate",
-   "count": 4
-  },
-  {
    "reason": "Top holder 16.3% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 19.1% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 17.5% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T02:00:35.066823+00:00",
+   "symbol": "GROKIA",
+   "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump",
+   "score": 101,
+   "decision": "PAPER_BUY",
+   "reason": "OK study:holder5%full,unlockedLP\u00d70.85",
+   "entry_price": 0.0001496,
+   "mcap": 149484,
+   "liq": 29111.12,
+   "h1": -32.34,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T02:00:35.059968+00:00",
+   "symbol": "hCAT",
+   "mint": "EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "Top holder 12.5% > 12% gate",
+   "entry_price": 9.181e-05,
+   "mcap": 91816,
+   "liq": 21563.57,
+   "h1": 207,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T02:00:35.055230+00:00",
+   "symbol": "S-CLAUDIA",
+   "mint": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0009875,
+   "mcap": 987558,
+   "liq": 72257.96,
+   "h1": 980,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T02:00:35.047128+00:00",
+   "symbol": "Roth",
+   "mint": "7aTxEdqc8EN92F3HnkExKTAmN74ZCsVxry2gv6iP45cz",
+   "score": 105,
+   "decision": "SKIP",
+   "reason": "Top holder 14.7% > 12% gate",
+   "entry_price": 2.281e-05,
+   "mcap": 22405,
+   "liq": 6564.33,
+   "h1": 93.08,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T01:00:29.172068+00:00",
    "symbol": "GROKIA",
@@ -613,66 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T12:30:20.503235+00:00",
-   "symbol": "BUTTHOLE",
-   "mint": "huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ",
-   "score": 107,
-   "decision": "SKIP",
-   "reason": "Top holder 19.8% > 12% gate",
-   "entry_price": 3.051e-05,
-   "mcap": 30514,
-   "liq": 11849.37,
-   "h1": 11.81,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T12:00:28.454149+00:00",
-   "symbol": "Social",
-   "mint": "3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 13.8% > 12% gate",
-   "entry_price": 6.849e-05,
-   "mcap": 68390,
-   "liq": 17858.98,
-   "h1": 108,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T12:00:28.445258+00:00",
-   "symbol": "BEL-0",
-   "mint": "2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Liquidity $7923 < $25000",
-   "entry_price": 1.565e-05,
-   "mcap": 15659,
-   "liq": 7923.43,
-   "h1": -49.84,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T11:30:22.206758+00:00",
-   "symbol": "ILAUNCH",
-   "mint": "F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM",
-   "score": 101,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 52>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 3.125e-05,
-   "mcap": 31254,
-   "liq": 12693.3,
-   "h1": 5.22,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -893,22 +893,22 @@
     "Bigfoot",
     "DD"
    ],
-   "last": "2026-12-03 01:30 UTC"
+   "last": "2026-12-03 02:00 UTC"
   },
   {
    "wallet": "Aud2Dfp4x2Dxcbmb6vYiLhSGSrfUZMA4nky1XPtVZmNa",
-   "hits": 27,
+   "hits": 28,
    "symbols": [
-    "VIBED",
     "COGE",
     "Lucia",
     "CHAR",
     "SIM",
     "LRS",
     "Bigfoot",
-    "Bust"
+    "Bust",
+    "DD"
    ],
-   "last": "2026-11-22 17:30 UTC"
+   "last": "2026-12-03 02:00 UTC"
   },
   {
    "wallet": "77H4ozFy3cZT54rsGLebyDB5nHfczakZdSEzF35aqMVX",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "DD",
    "tag": "WATCH",
-   "h1": 7.2,
-   "ts": "2026-12-03 01:30 UTC"
+   "h1": 10.7,
+   "ts": "2026-12-03 02:00 UTC"
   },
   {
    "symbol": "BLACKOUT",
    "tag": "WATCH",
-   "h1": -16.9,
-   "ts": "2026-12-03 01:30 UTC"
+   "h1": 12.5,
+   "ts": "2026-12-03 02:00 UTC"
   }
  ],
  "live_closes": [
