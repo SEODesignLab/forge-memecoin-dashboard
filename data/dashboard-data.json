@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:04:19.952006+00:00",
+ "generated": "2026-12-03T10:34:20.092368+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3202,
-  "cohort_wallets": 1619,
+  "cohort_runs": 3203,
+  "cohort_wallets": 1630,
   "cohort_qualified": 295,
   "live_closes": 18,
   "live_wins": 4,
@@ -61,19 +61,49 @@
    "count": 5
   },
   {
-   "reason": "Top holder 19.1% > 12% gate",
-   "count": 4
-  },
-  {
    "reason": "Top holder 17.5% > 12% gate",
    "count": 4
   },
   {
    "reason": "Top holder 18.8% > 12% gate",
    "count": 4
+  },
+  {
+   "reason": "Top holder 18.9% > 12% gate",
+   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-03T10:30:34.256676+00:00",
+   "symbol": "PqSC",
+   "mint": "3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump",
+   "score": 104,
+   "decision": "SKIP",
+   "reason": "Top holder 18.3% > 12% gate",
+   "entry_price": 6.467e-05,
+   "mcap": 64675,
+   "liq": 19819.11,
+   "h1": 56.76,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-03T10:30:34.251350+00:00",
+   "symbol": "EPEP",
+   "mint": "GXrW9EAaiyu9rbnpCY7FCVRVF7QMFrcjoiLnjQZipump",
+   "score": 105,
+   "decision": "SKIP",
+   "reason": "Top holder 12.7% > 12% gate",
+   "entry_price": 6.189e-05,
+   "mcap": 61778,
+   "liq": 16884.08,
+   "h1": 129,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-03T10:00:22.880164+00:00",
    "symbol": "NECTAR",
@@ -644,36 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T17:30:28.880271+00:00",
-   "symbol": "PVE",
-   "mint": "647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 32.3% > 12% gate",
-   "entry_price": 1.293e-05,
-   "mcap": 12925,
-   "liq": 6867.77,
-   "h1": -58.69,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-02T17:30:28.875221+00:00",
-   "symbol": "BUFFETT",
-   "mint": "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003758,
-   "mcap": 375780,
-   "liq": 44175.75,
-   "h1": 303,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -994,8 +994,8 @@
   {
    "symbol": "FUNNY",
    "tag": "WATCH",
-   "h1": 2.2,
-   "ts": "2026-12-03 10:00 UTC"
+   "h1": -0.7,
+   "ts": "2026-12-03 10:30 UTC"
   },
   {
    "symbol": "NAUGHTY",
@@ -1011,9 +1011,9 @@
   },
   {
    "symbol": "MARS",
-   "tag": "WATCH",
-   "h1": -17.2,
-   "ts": "2026-12-03 10:00 UTC"
+   "tag": "FADING",
+   "h1": -35.8,
+   "ts": "2026-12-03 10:30 UTC"
   }
  ],
  "live_closes": [
