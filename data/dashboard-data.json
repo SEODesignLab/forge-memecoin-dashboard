@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:34:32.128710+00:00",
+ "generated": "2026-12-04T23:04:32.345176+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3275,
-  "cohort_wallets": 1907,
+  "cohort_runs": 3276,
+  "cohort_wallets": 1919,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 80
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T23:00:40.252171+00:00",
+   "symbol": "QUANTUMGUY",
+   "mint": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "Top holder 19.3% > 12% gate",
+   "entry_price": 2.748e-05,
+   "mcap": 27481,
+   "liq": 9576.98,
+   "h1": 9.37,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T22:30:44.931238+00:00",
    "symbol": "Jeff",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T06:00:42.978216+00:00",
-   "symbol": "Jesus",
-   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-   "score": 99,
-   "decision": "SKIP",
-   "reason": "Liquidity $18683 < $25000",
-   "entry_price": 7.9e-05,
-   "mcap": 78925,
-   "liq": 18682.9,
-   "h1": 143,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -1011,8 +1011,8 @@
   {
    "symbol": "SANTA",
    "tag": "WATCH",
-   "h1": 10.1,
-   "ts": "2026-12-04 22:30 UTC"
+   "h1": -7.3,
+   "ts": "2026-12-04 23:00 UTC"
   }
  ],
  "live_closes": [
