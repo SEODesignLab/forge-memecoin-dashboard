@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:34:29.440726+00:00",
+ "generated": "2026-12-04T15:04:29.647011+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3259,
-  "cohort_wallets": 1761,
+  "cohort_runs": 3260,
+  "cohort_wallets": 1775,
   "cohort_qualified": 299,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 84
+   "count": 83
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -42,6 +42,10 @@
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
+   "count": 5
+  },
+  {
+   "reason": "Top holder 17.8% > 12% gate",
    "count": 5
   },
   {
@@ -61,10 +65,6 @@
    "count": 4
   },
   {
-   "reason": "Top holder 17.8% > 12% gate",
-   "count": 4
-  },
-  {
    "reason": "Top holder 20.4% > 12% gate",
    "count": 4
   },
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T15:00:40.364513+00:00",
+   "symbol": "dickdog",
+   "mint": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
+   "score": 92,
+   "decision": "SKIP",
+   "reason": "Top holder 22.7% > 12% gate",
+   "entry_price": 2.484e-05,
+   "mcap": 24850,
+   "liq": 9654.94,
+   "h1": -11.3,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T15:00:40.357810+00:00",
+   "symbol": "Swan",
+   "mint": "2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Top holder 17.8% > 12% gate",
+   "entry_price": 3.959e-05,
+   "mcap": 39525,
+   "liq": 12418.81,
+   "h1": 49.02,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T14:30:44.165811+00:00",
    "symbol": "Suzy",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T20:30:35.378699+00:00",
-   "symbol": "PQC",
-   "mint": "bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 17.5% > 12% gate",
-   "entry_price": 4.089e-05,
-   "mcap": 40888,
-   "liq": 12976.77,
-   "h1": -35.47,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T20:30:35.373591+00:00",
-   "symbol": "QEPE",
-   "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003971,
-   "mcap": 397140,
-   "liq": 43715.93,
-   "h1": 356,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "SQI",
     "GIFTMAS"
    ],
-   "last": "2026-12-04 12:30 UTC"
+   "last": "2026-12-04 15:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -777,18 +777,18 @@
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
-   "hits": 57,
+   "hits": 58,
    "symbols": [
-    "WASTED",
     "SIMPS",
     "CINU",
     "XRP1000",
     "STEADY",
     "CBUCKS",
     "$XMAS",
-    "SQI"
+    "SQI",
+    "PumpMas"
    ],
-   "last": "2026-12-04 07:00 UTC"
+   "last": "2026-12-04 15:00 UTC"
   },
   {
    "wallet": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
@@ -807,18 +807,18 @@
   },
   {
    "wallet": "7iVCXQn4u6tiTEfNVqbWSEsRdEi69E9oYsSMiepuECwi",
-   "hits": 46,
+   "hits": 47,
    "symbols": [
-    "GATO",
     "COGE",
     "Bust",
     "Rizzmas",
     "STEADY",
     "XRP1000",
     "$XMAS",
-    "CBUCKS"
+    "CBUCKS",
+    "PumpMas"
    ],
-   "last": "2026-12-04 13:00 UTC"
+   "last": "2026-12-04 15:00 UTC"
   },
   {
    "wallet": "GLiCiNEnku3pQsmkVkRvnDLbfUN9BWbsrPDWLdPaADng",
@@ -945,8 +945,8 @@
   {
    "symbol": "NAUGHTY",
    "tag": "WATCH",
-   "h1": -2.2,
-   "ts": "2026-12-04 14:30 UTC"
+   "h1": -2.5,
+   "ts": "2026-12-04 15:00 UTC"
   },
   {
    "symbol": "Chadmas",
@@ -981,8 +981,8 @@
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": -0.7,
-   "ts": "2026-12-04 14:30 UTC"
+   "h1": -1.8,
+   "ts": "2026-12-04 15:00 UTC"
   },
   {
    "symbol": "486",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "GIFTMAS",
    "tag": "WATCH",
-   "h1": -0.3,
-   "ts": "2026-12-04 14:30 UTC"
+   "h1": 0.4,
+   "ts": "2026-12-04 15:00 UTC"
   },
   {
    "symbol": "PumpMas",
-   "tag": "FADING",
-   "h1": -39.5,
-   "ts": "2026-12-04 14:30 UTC"
+   "tag": "WATCH",
+   "h1": 0.7,
+   "ts": "2026-12-04 15:00 UTC"
   }
  ],
  "live_closes": [
