@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T03:04:25.658774+00:00",
+ "generated": "2026-12-04T03:34:25.802594+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3236,
-  "cohort_wallets": 1543,
+  "cohort_runs": 3237,
+  "cohort_wallets": 1559,
   "cohort_qualified": 296,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 82
+   "count": 83
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T03:30:51.435060+00:00",
+   "symbol": "WUDOLPH",
+   "mint": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 15.2% > 12% gate",
+   "entry_price": 5.943e-05,
+   "mcap": 59369,
+   "liq": 15878.78,
+   "h1": -7.2,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T03:30:51.430044+00:00",
+   "symbol": "MOOSUZY",
+   "mint": "GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0002997,
+   "mcap": 299134,
+   "liq": 37821.97,
+   "h1": 934,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T03:30:51.422583+00:00",
+   "symbol": "Bob",
+   "mint": "93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Liquidity $20260 < $25000",
+   "entry_price": 8.94e-05,
+   "mcap": 89404,
+   "liq": 20260.36,
+   "h1": 208,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T02:00:42.724368+00:00",
    "symbol": "QBIT",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T15:00:36.403797+00:00",
-   "symbol": "PQC",
-   "mint": "3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump",
-   "score": 107,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001722,
-   "mcap": 172234,
-   "liq": 27524.13,
-   "h1": 416,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T15:00:36.396941+00:00",
-   "symbol": "TIME",
-   "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Liquidity $16926 < $25000",
-   "entry_price": 6.594e-05,
-   "mcap": 65838,
-   "liq": 16926.05,
-   "h1": 153,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T14:00:40.686176+00:00",
-   "symbol": "QI",
-   "mint": "FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Liquidity $18032 < $25000",
-   "entry_price": 7.648e-05,
-   "mcap": 76485,
-   "liq": 18031.63,
-   "h1": 87.83,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -743,7 +743,7 @@
     "BB84",
     "SQI"
    ],
-   "last": "2026-12-04 02:30 UTC"
+   "last": "2026-12-04 03:30 UTC"
   },
   {
    "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
@@ -975,14 +975,14 @@
   {
    "symbol": "MARS",
    "tag": "FADING",
-   "h1": -23.2,
-   "ts": "2026-12-04 03:00 UTC"
+   "h1": -25.9,
+   "ts": "2026-12-04 03:30 UTC"
   },
   {
    "symbol": "QI",
    "tag": "WATCH",
-   "h1": -9.4,
-   "ts": "2026-12-04 03:00 UTC"
+   "h1": 64.7,
+   "ts": "2026-12-04 03:30 UTC"
   },
   {
    "symbol": "QI",
@@ -993,26 +993,26 @@
   {
    "symbol": "BB84",
    "tag": "WATCH",
-   "h1": -7.4,
-   "ts": "2026-12-04 03:00 UTC"
+   "h1": 3.3,
+   "ts": "2026-12-04 03:30 UTC"
   },
   {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
-   "h1": -0.6,
-   "ts": "2026-12-04 03:00 UTC"
+   "h1": -0.2,
+   "ts": "2026-12-04 03:30 UTC"
   },
   {
    "symbol": "486",
    "tag": "WATCH",
-   "h1": -6.7,
-   "ts": "2026-12-04 03:00 UTC"
+   "h1": 29.2,
+   "ts": "2026-12-04 03:30 UTC"
   },
   {
    "symbol": "SQI",
    "tag": "WATCH",
-   "h1": 5.2,
-   "ts": "2026-12-04 03:00 UTC"
+   "h1": 10.1,
+   "ts": "2026-12-04 03:30 UTC"
   }
  ],
  "live_closes": [
