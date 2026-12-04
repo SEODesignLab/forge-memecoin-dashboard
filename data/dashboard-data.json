@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:04:32.345176+00:00",
+ "generated": "2026-12-04T23:34:32.468987+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3276,
-  "cohort_wallets": 1919,
+  "cohort_runs": 3277,
+  "cohort_wallets": 1926,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T23:30:44.474012+00:00",
+   "symbol": "Swan",
+   "mint": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 29.5% > 12% gate",
+   "entry_price": 1.746e-05,
+   "mcap": 17466,
+   "liq": 7542.46,
+   "h1": -21.2,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T23:00:40.252171+00:00",
    "symbol": "QUANTUMGUY",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T06:00:42.986537+00:00",
-   "symbol": "Emmy",
-   "mint": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.001257,
-   "mcap": 1257136,
-   "liq": 79886.34,
-   "h1": -23.4,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -1010,9 +1010,9 @@
   },
   {
    "symbol": "SANTA",
-   "tag": "WATCH",
-   "h1": -7.3,
-   "ts": "2026-12-04 23:00 UTC"
+   "tag": "FADING",
+   "h1": -25.6,
+   "ts": "2026-12-04 23:30 UTC"
   }
  ],
  "live_closes": [
