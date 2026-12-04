@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:04:29.979900+00:00",
+ "generated": "2026-12-04T16:34:30.113954+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3262,
-  "cohort_wallets": 1805,
+  "cohort_runs": 3263,
+  "cohort_wallets": 1819,
   "cohort_qualified": 300,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 82
+   "count": 84
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T16:30:44.406803+00:00",
+   "symbol": "Seg",
+   "mint": "9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001797,
+   "mcap": 179722,
+   "liq": 28150.12,
+   "h1": 10.52,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T16:30:44.398144+00:00",
+   "symbol": "Pean",
+   "mint": "AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump",
+   "score": 111,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0002548,
+   "mcap": 254769,
+   "liq": 33751.81,
+   "h1": 196,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T15:30:46.073415+00:00",
    "symbol": "KEM",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T21:30:36.563256+00:00",
-   "symbol": "PQS",
-   "mint": "3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002445,
-   "mcap": 244592,
-   "liq": 34608.42,
-   "h1": 161,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T21:00:42.593641+00:00",
-   "symbol": "BTC",
-   "mint": "8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "Top holder 18.4% > 12% gate",
-   "entry_price": 0.002104,
-   "mcap": 44196,
-   "liq": 16008.31,
-   "h1": 59.24,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "SQI",
     "GIFTMAS"
    ],
-   "last": "2026-12-04 16:00 UTC"
+   "last": "2026-12-04 16:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -788,7 +788,7 @@
     "SQI",
     "PumpMas"
    ],
-   "last": "2026-12-04 15:00 UTC"
+   "last": "2026-12-04 16:30 UTC"
   },
   {
    "wallet": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
@@ -945,8 +945,8 @@
   {
    "symbol": "NAUGHTY",
    "tag": "WATCH",
-   "h1": 0.0,
-   "ts": "2026-12-04 16:00 UTC"
+   "h1": 3.4,
+   "ts": "2026-12-04 16:30 UTC"
   },
   {
    "symbol": "Chadmas",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "GIFTMAS",
    "tag": "WATCH",
-   "h1": -2.9,
-   "ts": "2026-12-04 16:00 UTC"
+   "h1": 2.6,
+   "ts": "2026-12-04 16:30 UTC"
   },
   {
    "symbol": "PumpMas",
    "tag": "WATCH",
-   "h1": -14.2,
-   "ts": "2026-12-04 16:00 UTC"
+   "h1": -9.0,
+   "ts": "2026-12-04 16:30 UTC"
   }
  ],
  "live_closes": [
