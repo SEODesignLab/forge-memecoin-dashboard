@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:04:31.645211+00:00",
+ "generated": "2026-12-04T21:34:31.813789+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3272,
-  "cohort_wallets": 1891,
+  "cohort_runs": 3273,
+  "cohort_wallets": 1897,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 80
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T21:30:45.871467+00:00",
+   "symbol": "STC",
+   "mint": "63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.001701,
+   "mcap": 1701178,
+   "liq": 88199.4,
+   "h1": 1965,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T21:30:45.862315+00:00",
+   "symbol": "Qvault",
+   "mint": "BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Top holder 18.3% > 12% gate",
+   "entry_price": 3.522e-05,
+   "mcap": 35185,
+   "liq": 11338.67,
+   "h1": 41.58,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T21:30:45.857168+00:00",
+   "symbol": "MQIM",
+   "mint": "B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Top holder 27.4% > 12% gate",
+   "entry_price": 1.406e-05,
+   "mcap": 14067,
+   "liq": 7093.38,
+   "h1": -53.52,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T21:00:45.762581+00:00",
    "symbol": "CHAD",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T04:30:42.672818+00:00",
-   "symbol": "VAEL",
-   "mint": "Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump",
-   "score": 105,
-   "decision": "SKIP",
-   "reason": "Top holder 15.7% > 12% gate",
-   "entry_price": 4.729e-05,
-   "mcap": 47224,
-   "liq": 14094.88,
-   "h1": 57.7,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T03:30:51.435060+00:00",
-   "symbol": "WUDOLPH",
-   "mint": "AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 15.2% > 12% gate",
-   "entry_price": 5.943e-05,
-   "mcap": 59369,
-   "liq": 15878.78,
-   "h1": -7.2,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T03:30:51.430044+00:00",
-   "symbol": "MOOSUZY",
-   "mint": "GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002997,
-   "mcap": 299134,
-   "liq": 37821.97,
-   "h1": 934,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "PumpMas",
     "SANTA"
    ],
-   "last": "2026-12-04 21:00 UTC"
+   "last": "2026-12-04 21:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "PumpMas",
    "tag": "WATCH",
-   "h1": -16.5,
-   "ts": "2026-12-04 21:00 UTC"
+   "h1": -0.6,
+   "ts": "2026-12-04 21:30 UTC"
   },
   {
    "symbol": "SANTA",
    "tag": "WATCH",
-   "h1": 1.5,
-   "ts": "2026-12-04 21:00 UTC"
+   "h1": 5.2,
+   "ts": "2026-12-04 21:30 UTC"
   }
  ],
  "live_closes": [
