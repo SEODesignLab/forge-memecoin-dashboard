@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:04:30.322601+00:00",
+ "generated": "2026-12-04T17:34:30.453100+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3264,
-  "cohort_wallets": 1831,
+  "cohort_runs": 3265,
+  "cohort_wallets": 1847,
   "cohort_qualified": 300,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 84
+   "count": 85
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T17:30:47.706678+00:00",
+   "symbol": "CIPHER",
+   "mint": "EPJ936uCRHTeowRc5wKvVLJoytWPUP76KiHiUozCiPH",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.000199,
+   "mcap": 199054,
+   "liq": 27801.79,
+   "h1": -13.49,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T17:30:47.692572+00:00",
+   "symbol": "GOONER",
+   "mint": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001997,
+   "mcap": 199582,
+   "liq": 29415.52,
+   "h1": 367,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T17:30:47.684660+00:00",
+   "symbol": "SUZY",
+   "mint": "EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "Liquidity $20920 < $25000",
+   "entry_price": 0.0001043,
+   "mcap": 104312,
+   "liq": 20920.16,
+   "h1": 221,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T16:30:44.406803+00:00",
    "symbol": "Seg",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T22:30:37.436627+00:00",
-   "symbol": "QCOIN",
-   "mint": "4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump",
-   "score": 113,
-   "decision": "SKIP",
-   "reason": "Liquidity $12029 < $25000",
-   "entry_price": 3.459e-05,
-   "mcap": 34598,
-   "liq": 12029.19,
-   "h1": 23.84,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T22:30:37.428131+00:00",
-   "symbol": "PQL",
-   "mint": "5kzMYps1QqG8mxEZNG5AM7sn1HYAedcdvLjPvwH5pump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 27.8% > 12% gate",
-   "entry_price": 1.696e-05,
-   "mcap": 16937,
-   "liq": 8252.92,
-   "h1": -42.79,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-03T22:00:32.874854+00:00",
-   "symbol": "TIMMY",
-   "mint": "3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump",
-   "score": 101,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001406,
-   "mcap": 140642,
-   "liq": 25616.31,
-   "h1": 57.76,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "NAUGHTY",
-   "tag": "WATCH",
-   "h1": 4.7,
-   "ts": "2026-12-04 17:00 UTC"
-  },
-  {
    "symbol": "Chadmas",
    "tag": "WATCH",
    "h1": 2.6,
@@ -1011,8 +1005,14 @@
   {
    "symbol": "PumpMas",
    "tag": "WATCH",
-   "h1": 13.6,
-   "ts": "2026-12-04 17:00 UTC"
+   "h1": 27.5,
+   "ts": "2026-12-04 17:30 UTC"
+  },
+  {
+   "symbol": "SANTA",
+   "tag": "WATCH",
+   "h1": 26.3,
+   "ts": "2026-12-04 17:30 UTC"
   }
  ],
  "live_closes": [
