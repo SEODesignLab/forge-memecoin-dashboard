@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:34:30.780826+00:00",
+ "generated": "2026-12-04T19:04:30.958694+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3267,
-  "cohort_wallets": 1870,
+  "cohort_runs": 3268,
+  "cohort_wallets": 1877,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 82
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T19:00:45.511497+00:00",
+   "symbol": "Zpepe",
+   "mint": "EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 12.7% > 12% gate",
+   "entry_price": 7.135e-05,
+   "mcap": 71355,
+   "liq": 18291.05,
+   "h1": 93.51,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-04T19:00:45.506731+00:00",
+   "symbol": "JESUSINU",
+   "mint": "EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0007204,
+   "mcap": 720412,
+   "liq": 57270.02,
+   "h1": 670,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T18:30:42.323269+00:00",
    "symbol": "POCAT",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T00:30:40.320288+00:00",
-   "symbol": "WOLF",
-   "mint": "4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump",
-   "score": 101,
-   "decision": "SKIP",
-   "reason": "Liquidity $21016 < $25000",
-   "entry_price": 6.563e-05,
-   "mcap": 65501,
-   "liq": 21016.33,
-   "h1": 42.83,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T00:00:39.478036+00:00",
-   "symbol": "OPTIMISM",
-   "mint": "7yD9NYqu6PpP1Lpgassdiy1P161CKCGKz9yzJzmBpump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Liquidity $3635 < $25000",
-   "entry_price": 4.729e-06,
-   "mcap": 4724,
-   "liq": 3634.82,
-   "h1": -84.24,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -788,7 +788,7 @@
     "SQI",
     "PumpMas"
    ],
-   "last": "2026-12-04 16:30 UTC"
+   "last": "2026-12-04 19:00 UTC"
   },
   {
    "wallet": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "PumpMas",
    "tag": "WATCH",
-   "h1": -10.7,
-   "ts": "2026-12-04 18:30 UTC"
+   "h1": -14.8,
+   "ts": "2026-12-04 19:00 UTC"
   },
   {
    "symbol": "SANTA",
    "tag": "WATCH",
-   "h1": -9.6,
-   "ts": "2026-12-04 18:30 UTC"
+   "h1": -5.8,
+   "ts": "2026-12-04 19:00 UTC"
   }
  ],
  "live_closes": [
