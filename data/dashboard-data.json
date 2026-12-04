@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:34:31.813789+00:00",
+ "generated": "2026-12-04T22:04:32.011458+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3273,
-  "cohort_wallets": 1897,
+  "cohort_runs": 3274,
+  "cohort_wallets": 1901,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-04T22:00:42.219694+00:00",
+   "symbol": "TFEX",
+   "mint": "7hFaGT6tHknPktJhe16SCUGMWzkiZ1Dm6wntfxKr3icP",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001578,
+   "mcap": 157871,
+   "liq": 35012.21,
+   "h1": 16.73,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T21:30:45.871467+00:00",
    "symbol": "STC",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T04:30:42.679344+00:00",
-   "symbol": "BOB",
-   "mint": "3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 21.1% > 12% gate",
-   "entry_price": 5.036e-05,
-   "mcap": 50369,
-   "liq": 18162.65,
-   "h1": 5.08,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "PumpMas",
     "SANTA"
    ],
-   "last": "2026-12-04 21:30 UTC"
+   "last": "2026-12-04 22:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "PumpMas",
    "tag": "WATCH",
-   "h1": -0.6,
-   "ts": "2026-12-04 21:30 UTC"
+   "h1": -11.3,
+   "ts": "2026-12-04 22:00 UTC"
   },
   {
    "symbol": "SANTA",
    "tag": "WATCH",
-   "h1": 5.2,
-   "ts": "2026-12-04 21:30 UTC"
+   "h1": 5.7,
+   "ts": "2026-12-04 22:00 UTC"
   }
  ],
  "live_closes": [
