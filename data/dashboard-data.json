@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:34:39.330410+00:00",
+ "generated": "2026-12-05T20:04:39.525427+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,7 +9,7 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3317,
+  "cohort_runs": 3318,
   "cohort_wallets": 1777,
   "cohort_qualified": 304,
   "live_closes": 18,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T20:00:51.092997+00:00",
+   "symbol": "QESUS",
+   "mint": "4gMrgCFwS7nzWGyaU8jkfixp6ovMqGgK6excekUEpump",
+   "score": 101,
+   "decision": "SKIP",
+   "reason": "Liquidity $20782 < $25000",
+   "entry_price": 0.0001115,
+   "mcap": 111523,
+   "liq": 20781.55,
+   "h1": 55.56,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T19:30:52.759815+00:00",
    "symbol": "A=NUS",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T20:00:47.979122+00:00",
-   "symbol": "Burger",
-   "mint": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 13.9% > 12% gate",
-   "entry_price": 6.18e-05,
-   "mcap": 61711,
-   "liq": 15739.94,
-   "h1": 136,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "Cooke",
     "OMNI"
    ],
-   "last": "2026-12-05 19:30 UTC"
+   "last": "2026-12-05 20:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "QI",
-   "tag": "WATCH",
-   "h1": 2.9,
-   "ts": "2026-12-04 01:00 UTC"
-  },
-  {
    "symbol": "BB84",
    "tag": "WATCH",
    "h1": 7.5,
@@ -1011,8 +1005,14 @@
   {
    "symbol": "OMNI",
    "tag": "WATCH",
-   "h1": 23.7,
-   "ts": "2026-12-05 19:30 UTC"
+   "h1": -18.1,
+   "ts": "2026-12-05 20:00 UTC"
+  },
+  {
+   "symbol": "Fluffball",
+   "tag": "CHASE",
+   "h1": 405.0,
+   "ts": "2026-12-05 20:00 UTC"
   }
  ],
  "live_closes": [
