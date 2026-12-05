@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:34:33.491957+00:00",
+ "generated": "2026-12-05T03:04:33.702202+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3283,
-  "cohort_wallets": 1944,
+  "cohort_runs": 3284,
+  "cohort_wallets": 1946,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -53,6 +53,10 @@
    "count": 5
   },
   {
+   "reason": "Top holder 16.2% > 12% gate",
+   "count": 5
+  },
+  {
    "reason": "RugCheck risk 52>45",
    "count": 5
   },
@@ -67,13 +71,69 @@
   {
    "reason": "Top holder 13.0% > 12% gate",
    "count": 4
-  },
-  {
-   "reason": "Top holder 17.5% > 12% gate",
-   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T03:00:49.807863+00:00",
+   "symbol": "QAURA",
+   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+   "score": 104,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003146,
+   "mcap": 314656,
+   "liq": 35494,
+   "h1": 325,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-05T03:00:49.799936+00:00",
+   "symbol": "safecoin",
+   "mint": "CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 16.2% > 12% gate",
+   "entry_price": 3.937e-05,
+   "mcap": 39375,
+   "liq": 11624.3,
+   "h1": 69.9,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-05T03:00:49.795494+00:00",
+   "symbol": "QESUS",
+   "mint": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0005315,
+   "mcap": 531565,
+   "liq": 46439.02,
+   "h1": 645,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-05T03:00:49.788490+00:00",
+   "symbol": "Potatude",
+   "mint": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Liquidity $20793 < $25000",
+   "entry_price": 0.0001171,
+   "mcap": 117015,
+   "liq": 20792.61,
+   "h1": 399,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T02:30:40.275803+00:00",
    "symbol": "P=NP",
@@ -613,66 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T14:00:43.043394+00:00",
-   "symbol": "AEQUOR",
-   "mint": "Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 14.2% > 12% gate",
-   "entry_price": 5.702e-05,
-   "mcap": 57022,
-   "liq": 16611.76,
-   "h1": 110,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T12:00:38.307027+00:00",
-   "symbol": "JAM",
-   "mint": "2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 12.5% > 12% gate",
-   "entry_price": 0.0001053,
-   "mcap": 105330,
-   "liq": 24747.01,
-   "h1": 279,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T11:30:33.268843+00:00",
-   "symbol": "RIZZMAS3",
-   "mint": "B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 76>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 6.851e-05,
-   "mcap": 61660,
-   "liq": 17107.16,
-   "h1": 146,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T10:00:37.769583+00:00",
-   "symbol": "SI",
-   "mint": "6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Liquidity $20480 < $25000",
-   "entry_price": 9.513e-05,
-   "mcap": 95022,
-   "liq": 20480.34,
-   "h1": 242,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "SANTA",
     "FUNNY"
    ],
-   "last": "2026-12-05 02:30 UTC"
+   "last": "2026-12-05 03:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "SANTA",
    "tag": "WATCH",
-   "h1": 4.0,
-   "ts": "2026-12-05 02:30 UTC"
+   "h1": 5.8,
+   "ts": "2026-12-05 03:00 UTC"
   }
  ],
  "live_closes": [
