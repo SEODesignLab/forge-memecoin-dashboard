@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:04:33.016387+00:00",
+ "generated": "2026-12-05T01:34:33.166903+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,7 +9,7 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3280,
+  "cohort_runs": 3281,
   "cohort_wallets": 1942,
   "cohort_qualified": 301,
   "live_closes": 18,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 80
+   "count": 81
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T01:30:43.394638+00:00",
+   "symbol": "QPANIC",
+   "mint": "EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003275,
+   "mcap": 327539,
+   "liq": 36150.38,
+   "h1": 305,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-04T23:30:44.474012+00:00",
    "symbol": "Swan",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T07:00:41.528561+00:00",
-   "symbol": "PQBTC",
-   "mint": "4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "Top holder 17.8% > 12% gate",
-   "entry_price": 3.039e-05,
-   "mcap": 30392,
-   "liq": 10900.18,
-   "h1": 7.46,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -1011,8 +1011,8 @@
   {
    "symbol": "SANTA",
    "tag": "WATCH",
-   "h1": -5.0,
-   "ts": "2026-12-05 01:00 UTC"
+   "h1": -10.4,
+   "ts": "2026-12-05 01:30 UTC"
   }
  ],
  "live_closes": [
