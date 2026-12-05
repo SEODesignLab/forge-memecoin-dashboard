@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:34:38.300097+00:00",
+ "generated": "2026-12-05T17:04:38.502038+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3311,
-  "cohort_wallets": 1706,
+  "cohort_runs": 3312,
+  "cohort_wallets": 1717,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 82
+   "count": 83
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T17:00:47.869317+00:00",
+   "symbol": "P=U55Y",
+   "mint": "4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.000318,
+   "mcap": 318012,
+   "liq": 35124.75,
+   "h1": 563,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-05T17:00:47.861922+00:00",
+   "symbol": "EI",
+   "mint": "E7EgZwxwqAQ37mTSYeigLyxzifR4ciSXz9kaU5oQN4ZG",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 23.8% > 12% gate",
+   "entry_price": 1.965e-05,
+   "mcap": 19586,
+   "liq": 7847.89,
+   "h1": 51.31,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T15:30:48.486832+00:00",
    "symbol": "FEAR",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T18:01:34.327870+00:00",
-   "symbol": "ANSEM",
-   "mint": "37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "Top holder 12.1% > 12% gate",
-   "entry_price": 8.057e-05,
-   "mcap": 80570,
-   "liq": 18173.72,
-   "h1": 152,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T18:01:34.321221+00:00",
-   "symbol": "FALCON",
-   "mint": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "Top holder 13.8% > 12% gate",
-   "entry_price": 6.038e-05,
-   "mcap": 60323,
-   "liq": 16089.52,
-   "h1": 126,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "XMAS",
     "Cooke"
    ],
-   "last": "2026-12-05 16:30 UTC"
+   "last": "2026-12-05 17:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
