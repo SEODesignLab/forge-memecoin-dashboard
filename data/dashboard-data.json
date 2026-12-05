@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:34:33.854880+00:00",
+ "generated": "2026-12-05T04:04:34.019943+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3285,
-  "cohort_wallets": 1947,
+  "cohort_runs": 3286,
+  "cohort_wallets": 1948,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 81
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -35,14 +35,6 @@
   {
    "reason": "Top holder 13.8% > 12% gate",
    "count": 7
-  },
-  {
-   "reason": "Top holder 19.7% > 12% gate",
-   "count": 5
-  },
-  {
-   "reason": "Top holder 17.8% > 12% gate",
-   "count": 5
   },
   {
    "reason": "Top holder 17.1% > 12% gate",
@@ -71,9 +63,47 @@
   {
    "reason": "Top holder 17.5% > 12% gate",
    "count": 4
+  },
+  {
+   "reason": "Top holder 21.8% > 12% gate",
+   "count": 4
+  },
+  {
+   "reason": "Top holder 19.7% > 12% gate",
+   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T04:00:43.436994+00:00",
+   "symbol": "QBTC",
+   "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0007225,
+   "mcap": 722504,
+   "liq": 54519.14,
+   "h1": 681,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-05T04:00:43.429712+00:00",
+   "symbol": "PQSB",
+   "mint": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Top holder 13.9% > 12% gate",
+   "entry_price": 5.472e-05,
+   "mcap": 54727,
+   "liq": 14126.95,
+   "h1": 127,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T03:30:52.684702+00:00",
    "symbol": "i=nu",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T15:00:40.364513+00:00",
-   "symbol": "dickdog",
-   "mint": "5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 22.7% > 12% gate",
-   "entry_price": 2.484e-05,
-   "mcap": 24850,
-   "liq": 9654.94,
-   "h1": -11.3,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T15:00:40.357810+00:00",
-   "symbol": "Swan",
-   "mint": "2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 17.8% > 12% gate",
-   "entry_price": 3.959e-05,
-   "mcap": 39525,
-   "liq": 12418.81,
-   "h1": 49.02,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "SANTA",
     "FUNNY"
    ],
-   "last": "2026-12-05 03:30 UTC"
+   "last": "2026-12-05 04:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "Chadmas",
-   "tag": "WATCH",
-   "h1": 2.6,
-   "ts": "2026-12-03 04:00 UTC"
-  },
-  {
    "symbol": "MARS",
    "tag": "FADING",
    "h1": -80.2,
@@ -1011,8 +1005,14 @@
   {
    "symbol": "SANTA",
    "tag": "WATCH",
-   "h1": 3.2,
-   "ts": "2026-12-05 03:30 UTC"
+   "h1": 3.3,
+   "ts": "2026-12-05 04:00 UTC"
+  },
+  {
+   "symbol": "Potatude",
+   "tag": "WATCH",
+   "h1": 96.1,
+   "ts": "2026-12-05 04:00 UTC"
   }
  ],
  "live_closes": [
