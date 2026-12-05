@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:04:39.525427+00:00",
+ "generated": "2026-12-05T20:34:39.661421+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,7 +9,7 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3318,
+  "cohort_runs": 3319,
   "cohort_wallets": 1777,
   "cohort_qualified": 304,
   "live_closes": 18,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 83
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -38,6 +38,10 @@
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
+   "count": 5
+  },
+  {
+   "reason": "Top holder 17.5% > 12% gate",
    "count": 5
   },
   {
@@ -57,10 +61,6 @@
    "count": 4
   },
   {
-   "reason": "Top holder 17.5% > 12% gate",
-   "count": 4
-  },
-  {
    "reason": "Top holder 21.8% > 12% gate",
    "count": 4
   },
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T20:30:55.016143+00:00",
+   "symbol": "THICC",
+   "mint": "8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 17.5% > 12% gate",
+   "entry_price": 3.872e-05,
+   "mcap": 38720,
+   "liq": 11896.7,
+   "h1": 67.6,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-05T20:30:55.011097+00:00",
+   "symbol": "QXM",
+   "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+   "score": 109,
+   "decision": "SKIP",
+   "reason": "Liquidity $21626 < $25000",
+   "entry_price": 0.0001214,
+   "mcap": 121475,
+   "liq": 21626.13,
+   "h1": 281,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T20:00:51.092997+00:00",
    "symbol": "QESUS",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T20:30:38.272729+00:00",
-   "symbol": "BTC",
-   "mint": "GYGoRnQccmqwfTJfeQSJ3tmY8uovP4ADK9vHWXTfpump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "Liquidity $23381 < $25000",
-   "entry_price": 0.000136,
-   "mcap": 136078,
-   "liq": 23380.85,
-   "h1": 283,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T20:00:47.986407+00:00",
-   "symbol": "NORESTOCK",
-   "mint": "9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 13.3% > 12% gate",
-   "entry_price": 6.67e-05,
-   "mcap": 66623,
-   "liq": 16153.96,
-   "h1": 91.39,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "Cooke",
     "OMNI"
    ],
-   "last": "2026-12-05 20:00 UTC"
+   "last": "2026-12-05 20:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -1005,14 +1005,14 @@
   {
    "symbol": "OMNI",
    "tag": "WATCH",
-   "h1": -18.1,
-   "ts": "2026-12-05 20:00 UTC"
+   "h1": -9.8,
+   "ts": "2026-12-05 20:30 UTC"
   },
   {
    "symbol": "Fluffball",
    "tag": "CHASE",
-   "h1": 405.0,
-   "ts": "2026-12-05 20:00 UTC"
+   "h1": 221.0,
+   "ts": "2026-12-05 20:30 UTC"
   }
  ],
  "live_closes": [
