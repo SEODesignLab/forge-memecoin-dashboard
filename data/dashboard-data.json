@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T18:04:38.814295+00:00",
+ "generated": "2026-12-05T18:34:38.987863+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3314,
-  "cohort_wallets": 1741,
-  "cohort_qualified": 301,
+  "cohort_runs": 3315,
+  "cohort_wallets": 1754,
+  "cohort_qualified": 304,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T18:30:45.519020+00:00",
+   "symbol": "QROK",
+   "mint": "DQYyeTngpqipsEme4WEx2TxVWtqoZLmumm4K2XHmpump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Liquidity $17426 < $25000",
+   "entry_price": 7.87e-05,
+   "mcap": 78690,
+   "liq": 17426.5,
+   "h1": -0.8,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-05T18:30:45.513507+00:00",
+   "symbol": "P=syop",
+   "mint": "Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "Liquidity $21610 < $25000",
+   "entry_price": 0.0001256,
+   "mcap": 125570,
+   "liq": 21610.38,
+   "h1": 346,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T18:00:56.308781+00:00",
    "symbol": "QUANTONK",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T19:00:45.511497+00:00",
-   "symbol": "Zpepe",
-   "mint": "EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 12.7% > 12% gate",
-   "entry_price": 7.135e-05,
-   "mcap": 71355,
-   "liq": 18291.05,
-   "h1": 93.51,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T19:00:45.506731+00:00",
-   "symbol": "JESUSINU",
-   "mint": "EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0007204,
-   "mcap": 720412,
-   "liq": 57270.02,
-   "h1": 670,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "XMAS",
     "Cooke"
    ],
-   "last": "2026-12-05 18:00 UTC"
+   "last": "2026-12-05 18:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -773,7 +773,7 @@
     "BB84",
     "GIFTMAS"
    ],
-   "last": "2026-12-04 13:00 UTC"
+   "last": "2026-12-05 18:30 UTC"
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
@@ -1011,8 +1011,8 @@
   {
    "symbol": "Cooke",
    "tag": "WATCH",
-   "h1": 21.3,
-   "ts": "2026-12-05 18:00 UTC"
+   "h1": 16.1,
+   "ts": "2026-12-05 18:30 UTC"
   }
  ],
  "live_closes": [
