@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:34:37.226426+00:00",
+ "generated": "2026-12-05T14:04:37.441386+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3305,
-  "cohort_wallets": 1643,
+  "cohort_runs": 3306,
+  "cohort_wallets": 1654,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 83
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T14:00:49.085744+00:00",
+   "symbol": "BTCTO",
+   "mint": "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 15.9% > 12% gate",
+   "entry_price": 3.92e-05,
+   "mcap": 39206,
+   "liq": 11729.43,
+   "h1": 78.6,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T12:30:43.791767+00:00",
    "symbol": "QSCRIBE",
@@ -655,21 +670,6 @@
    "mcap": 199054,
    "liq": 27801.79,
    "h1": -13.49,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T17:30:47.692572+00:00",
-   "symbol": "GOONER",
-   "mint": "CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001997,
-   "mcap": 199582,
-   "liq": 29415.52,
-   "h1": 367,
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
