@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T17:04:38.502038+00:00",
+ "generated": "2026-12-05T17:34:38.637419+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3312,
-  "cohort_wallets": 1717,
+  "cohort_runs": 3313,
+  "cohort_wallets": 1730,
   "cohort_qualified": 301,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 83
+   "count": 82
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-05T17:30:54.898257+00:00",
+   "symbol": "LAURA",
+   "mint": "GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH",
+   "score": 101,
+   "decision": "SKIP",
+   "reason": "Top holder 25.2% > 12% gate",
+   "entry_price": 3.504e-05,
+   "mcap": 35044,
+   "liq": 13590.54,
+   "h1": -25.39,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-05T17:00:47.869317+00:00",
    "symbol": "P=U55Y",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T18:01:34.332524+00:00",
-   "symbol": "POINTLESS",
-   "mint": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "Liquidity $23191 < $25000",
-   "entry_price": 0.0001264,
-   "mcap": 126357,
-   "liq": 23190.94,
-   "h1": 66.38,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "XMAS",
     "Cooke"
    ],
-   "last": "2026-12-05 17:00 UTC"
+   "last": "2026-12-05 17:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
