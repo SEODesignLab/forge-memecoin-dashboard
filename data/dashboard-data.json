@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:34:43.149358+00:00",
+ "generated": "2026-12-06T07:04:43.379528+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3339,
-  "cohort_wallets": 1875,
+  "cohort_runs": 3340,
+  "cohort_wallets": 1890,
   "cohort_qualified": 304,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T07:00:55.961872+00:00",
+   "symbol": "ZEPE",
+   "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "Top holder 15.3% > 12% gate",
+   "entry_price": 7.993e-05,
+   "mcap": 79790,
+   "liq": 21553.66,
+   "h1": 108,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T06:00:49.430701+00:00",
    "symbol": "POGE",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T03:00:49.807863+00:00",
-   "symbol": "QAURA",
-   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003146,
-   "mcap": 314656,
-   "liq": 35494,
-   "h1": 325,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "BB84",
-   "tag": "WATCH",
-   "h1": 7.5,
-   "ts": "2026-12-04 14:00 UTC"
-  },
-  {
    "symbol": "DUMBSDAY",
    "tag": "WATCH",
    "h1": -1.8,
@@ -1000,7 +994,7 @@
    "symbol": "Cooke",
    "tag": "WATCH",
    "h1": 0.0,
-   "ts": "2026-12-06 06:30 UTC"
+   "ts": "2026-12-06 07:00 UTC"
   },
   {
    "symbol": "OMNI",
@@ -1013,6 +1007,12 @@
    "tag": "CHASE",
    "h1": 221.0,
    "ts": "2026-12-05 20:30 UTC"
+  },
+  {
+   "symbol": "QUANTONK",
+   "tag": "FADING",
+   "h1": -45.0,
+   "ts": "2026-12-06 07:00 UTC"
   }
  ],
  "live_closes": [
