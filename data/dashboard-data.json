@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:04:46.083619+00:00",
+ "generated": "2026-12-06T15:34:46.217035+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3356,
-  "cohort_wallets": 1577,
+  "cohort_runs": 3357,
+  "cohort_wallets": 1589,
   "cohort_qualified": 305,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T15:30:56.903286+00:00",
+   "symbol": "QROLL",
+   "mint": "Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump",
+   "score": 106,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0002609,
+   "mcap": 260843,
+   "liq": 33420.05,
+   "h1": 97.05,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T14:30:57.234521+00:00",
    "symbol": "PQSB",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T08:00:42.419091+00:00",
-   "symbol": "BURN",
-   "mint": "Hmqgt9EgJay7mcU8rsgnhrLvketWipBAZsaLfjGhcux7",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 21.2% > 12% gate",
-   "entry_price": 2.414e-05,
-   "mcap": 24128,
-   "liq": 9735,
-   "h1": -3.99,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -1005,14 +1005,14 @@
   {
    "symbol": "FOLD",
    "tag": "WATCH",
-   "h1": 2.6,
-   "ts": "2026-12-06 15:00 UTC"
+   "h1": -2.7,
+   "ts": "2026-12-06 15:30 UTC"
   },
   {
    "symbol": "FEPE",
-   "tag": "WATCH",
-   "h1": -10.5,
-   "ts": "2026-12-06 15:00 UTC"
+   "tag": "FADING",
+   "h1": -31.6,
+   "ts": "2026-12-06 15:30 UTC"
   }
  ],
  "live_closes": [
