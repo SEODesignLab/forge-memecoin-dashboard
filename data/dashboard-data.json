@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:04:42.614297+00:00",
+ "generated": "2026-12-06T05:34:42.798268+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3336,
-  "cohort_wallets": 1860,
+  "cohort_runs": 3337,
+  "cohort_wallets": 1865,
   "cohort_qualified": 304,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T05:30:55.013268+00:00",
+   "symbol": "Pinu",
+   "mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Liquidity $24844 < $25000",
+   "entry_price": 0.0001361,
+   "mcap": 136186,
+   "liq": 24843.5,
+   "h1": 455,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T04:31:00.307002+00:00",
    "symbol": "TEST",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T03:00:49.795494+00:00",
-   "symbol": "QESUS",
-   "mint": "P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0005315,
-   "mcap": 531565,
-   "liq": 46439.02,
-   "h1": 645,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "Cooke",
     "OMNI"
    ],
-   "last": "2026-12-06 05:00 UTC"
+   "last": "2026-12-06 05:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -999,14 +999,14 @@
   {
    "symbol": "Cooke",
    "tag": "WATCH",
-   "h1": -1.4,
-   "ts": "2026-12-06 05:00 UTC"
+   "h1": 2.7,
+   "ts": "2026-12-06 05:30 UTC"
   },
   {
    "symbol": "OMNI",
    "tag": "WATCH",
-   "h1": -5.3,
-   "ts": "2026-12-06 05:00 UTC"
+   "h1": -6.7,
+   "ts": "2026-12-06 05:30 UTC"
   },
   {
    "symbol": "Fluffball",
