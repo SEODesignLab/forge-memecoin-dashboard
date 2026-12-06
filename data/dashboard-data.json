@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:34:41.734532+00:00",
+ "generated": "2026-12-06T03:04:41.912844+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3331,
-  "cohort_wallets": 1844,
+  "cohort_runs": 3332,
+  "cohort_wallets": 1845,
   "cohort_qualified": 304,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 84
+   "count": 85
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T03:01:23.771774+00:00",
+   "symbol": "DOGEMAS",
+   "mint": "2o53h6wWfhfdoy4V83KjUJ4oDYUNW7KwF4j21nKTpump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 57>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 3.279e-05,
+   "mcap": 32745,
+   "liq": 12240.58,
+   "h1": -1.35,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-06T03:01:23.767076+00:00",
+   "symbol": "GBTC",
+   "mint": "Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001914,
+   "mcap": 191494,
+   "liq": 28221.41,
+   "h1": 120,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T01:30:52.549734+00:00",
    "symbol": "NUG",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T01:30:43.394638+00:00",
-   "symbol": "QPANIC",
-   "mint": "EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003275,
-   "mcap": 327539,
-   "liq": 36150.38,
-   "h1": 305,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T23:30:44.474012+00:00",
-   "symbol": "Swan",
-   "mint": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Top holder 29.5% > 12% gate",
-   "entry_price": 1.746e-05,
-   "mcap": 17466,
-   "liq": 7542.46,
-   "h1": -21.2,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "Cooke",
     "OMNI"
    ],
-   "last": "2026-12-06 02:30 UTC"
+   "last": "2026-12-06 03:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -999,14 +999,14 @@
   {
    "symbol": "Cooke",
    "tag": "WATCH",
-   "h1": -1.2,
-   "ts": "2026-12-06 02:30 UTC"
+   "h1": 1.8,
+   "ts": "2026-12-06 03:00 UTC"
   },
   {
    "symbol": "OMNI",
    "tag": "WATCH",
-   "h1": 1.1,
-   "ts": "2026-12-06 02:30 UTC"
+   "h1": -8.3,
+   "ts": "2026-12-06 03:00 UTC"
   },
   {
    "symbol": "Fluffball",
