@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:04:41.264284+00:00",
+ "generated": "2026-12-06T01:34:41.423213+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3328,
-  "cohort_wallets": 1833,
+  "cohort_runs": 3329,
+  "cohort_wallets": 1836,
   "cohort_qualified": 304,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T01:30:52.549734+00:00",
+   "symbol": "NUG",
+   "mint": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 55>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 2.917e-05,
+   "mcap": 25821,
+   "liq": 13929.09,
+   "h1": -36.75,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T00:00:55.399183+00:00",
    "symbol": "worth",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-04T23:00:40.252171+00:00",
-   "symbol": "QUANTUMGUY",
-   "mint": "4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump",
-   "score": 99,
-   "decision": "SKIP",
-   "reason": "Top holder 19.3% > 12% gate",
-   "entry_price": 2.748e-05,
-   "mcap": 27481,
-   "liq": 9576.98,
-   "h1": 9.37,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "Cooke",
     "OMNI"
    ],
-   "last": "2026-12-06 01:00 UTC"
+   "last": "2026-12-06 01:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -773,7 +773,7 @@
     "BB84",
     "GIFTMAS"
    ],
-   "last": "2026-12-05 18:30 UTC"
+   "last": "2026-12-06 01:30 UTC"
   },
   {
    "wallet": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k",
@@ -999,14 +999,14 @@
   {
    "symbol": "Cooke",
    "tag": "WATCH",
-   "h1": 10.2,
-   "ts": "2026-12-06 01:00 UTC"
+   "h1": 9.1,
+   "ts": "2026-12-06 01:30 UTC"
   },
   {
    "symbol": "OMNI",
    "tag": "WATCH",
-   "h1": 3.5,
-   "ts": "2026-12-06 01:00 UTC"
+   "h1": 6.0,
+   "ts": "2026-12-06 01:30 UTC"
   },
   {
    "symbol": "Fluffball",
