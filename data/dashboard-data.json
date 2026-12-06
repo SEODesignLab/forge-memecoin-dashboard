@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:04:45.043202+00:00",
+ "generated": "2026-12-06T12:34:45.194669+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3350,
-  "cohort_wallets": 1511,
+  "cohort_runs": 3351,
+  "cohort_wallets": 1521,
   "cohort_qualified": 304,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 85
+   "count": 84
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T12:30:57.220309+00:00",
+   "symbol": "MINT",
+   "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 15.0% > 12% gate",
+   "entry_price": 4.951e-05,
+   "mcap": 49029,
+   "liq": 14515.03,
+   "h1": 200,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-06T12:30:57.214439+00:00",
+   "symbol": "Blip",
+   "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+   "score": 110,
+   "decision": "SKIP",
+   "reason": "Top holder 17.4% > 12% gate",
+   "entry_price": 5.675e-05,
+   "mcap": 55447,
+   "liq": 17962.07,
+   "h1": 48.47,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-06T12:30:57.207030+00:00",
+   "symbol": "Thanos",
+   "mint": "87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 12.1% > 12% gate",
+   "entry_price": 7.68e-05,
+   "mcap": 76682,
+   "liq": 17669.26,
+   "h1": 207,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T08:30:56.497373+00:00",
    "symbol": "ELFONT",
@@ -625,51 +670,6 @@
    "mcap": 722504,
    "liq": 54519.14,
    "h1": 681,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T04:00:43.429712+00:00",
-   "symbol": "PQSB",
-   "mint": "DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 13.9% > 12% gate",
-   "entry_price": 5.472e-05,
-   "mcap": 54727,
-   "liq": 14126.95,
-   "h1": 127,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T03:30:52.684702+00:00",
-   "symbol": "i=nu",
-   "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 23.9% > 12% gate",
-   "entry_price": 1.982e-05,
-   "mcap": 19825,
-   "liq": 8279.98,
-   "h1": -12.77,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T03:30:52.680031+00:00",
-   "symbol": "NONCE",
-   "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "Top holder 16.4% > 12% gate",
-   "entry_price": 4.313e-05,
-   "mcap": 43095,
-   "liq": 12638.71,
-   "h1": 86.56,
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
