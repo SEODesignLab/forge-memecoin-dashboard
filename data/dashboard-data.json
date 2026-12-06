@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:34:46.525985+00:00",
+ "generated": "2026-12-06T17:04:46.742510+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3359,
-  "cohort_wallets": 1614,
+  "cohort_runs": 3360,
+  "cohort_wallets": 1631,
   "cohort_qualified": 305,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T17:01:03.175309+00:00",
+   "symbol": "Nasduck",
+   "mint": "HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "Top holder 15.5% > 12% gate",
+   "entry_price": 8.471e-05,
+   "mcap": 84561,
+   "liq": 24190.47,
+   "h1": 91.53,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T16:00:58.200153+00:00",
    "symbol": "GNOCCHI",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T11:00:47.896347+00:00",
-   "symbol": "Freeze",
-   "mint": "2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump",
-   "score": 105,
-   "decision": "SKIP",
-   "reason": "Top holder 18.7% > 12% gate",
-   "entry_price": 2.673e-05,
-   "mcap": 26736,
-   "liq": 9633.19,
-   "h1": 11.17,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -999,20 +999,20 @@
   {
    "symbol": "FOLD",
    "tag": "WATCH",
-   "h1": -4.7,
-   "ts": "2026-12-06 16:30 UTC"
+   "h1": 0.1,
+   "ts": "2026-12-06 17:00 UTC"
   },
   {
    "symbol": "FEPE",
-   "tag": "WATCH",
-   "h1": 4.7,
-   "ts": "2026-12-06 16:30 UTC"
+   "tag": "FADING",
+   "h1": -21.1,
+   "ts": "2026-12-06 17:00 UTC"
   },
   {
    "symbol": "QROLL",
-   "tag": "WATCH",
-   "h1": 91.5,
-   "ts": "2026-12-06 16:30 UTC"
+   "tag": "FADING",
+   "h1": -21.4,
+   "ts": "2026-12-06 17:00 UTC"
   }
  ],
  "live_closes": [
