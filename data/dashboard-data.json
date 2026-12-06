@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T04:04:42.278216+00:00",
+ "generated": "2026-12-06T04:34:42.425846+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3334,
-  "cohort_wallets": 1848,
+  "cohort_runs": 3335,
+  "cohort_wallets": 1855,
   "cohort_qualified": 304,
   "live_closes": 18,
   "live_wins": 4,
@@ -34,7 +34,7 @@
   },
   {
    "reason": "Top holder 13.8% > 12% gate",
-   "count": 7
+   "count": 6
   },
   {
    "reason": "Top holder 19.5% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-06T04:31:00.307002+00:00",
+   "symbol": "TEST",
+   "mint": "9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 16.1% > 12% gate",
+   "entry_price": 4.152e-05,
+   "mcap": 41530,
+   "liq": 12895.14,
+   "h1": 67.14,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-06T04:31:00.299958+00:00",
+   "symbol": "PMC",
+   "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+   "score": 94,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0008241,
+   "mcap": 824128,
+   "liq": 59969.98,
+   "h1": 809,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-06T04:00:55.001410+00:00",
    "symbol": "inbox",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T03:00:49.788490+00:00",
-   "symbol": "Potatude",
-   "mint": "572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump",
-   "score": 91,
-   "decision": "SKIP",
-   "reason": "Liquidity $20793 < $25000",
-   "entry_price": 0.0001171,
-   "mcap": 117015,
-   "liq": 20792.61,
-   "h1": 399,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T02:30:40.275803+00:00",
-   "symbol": "P=NP",
-   "mint": "56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003243,
-   "mcap": 324374,
-   "liq": 36180.35,
-   "h1": 261,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "Cooke",
     "OMNI"
    ],
-   "last": "2026-12-06 04:00 UTC"
+   "last": "2026-12-06 04:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -833,7 +833,7 @@
     "BLACKOUT",
     "OMNI"
    ],
-   "last": "2026-12-06 04:00 UTC"
+   "last": "2026-12-06 04:30 UTC"
   },
   {
    "wallet": "HFX2dqzyQeRAdkjp41D4qThfsPPSyBDkVoruBr93zhY9",
@@ -999,14 +999,14 @@
   {
    "symbol": "Cooke",
    "tag": "WATCH",
-   "h1": 1.9,
-   "ts": "2026-12-06 04:00 UTC"
+   "h1": -2.1,
+   "ts": "2026-12-06 04:30 UTC"
   },
   {
    "symbol": "OMNI",
    "tag": "WATCH",
-   "h1": 2.1,
-   "ts": "2026-12-06 04:00 UTC"
+   "h1": 7.9,
+   "ts": "2026-12-06 04:30 UTC"
   },
   {
    "symbol": "Fluffball",
