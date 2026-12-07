@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:04:50.426386+00:00",
+ "generated": "2026-12-07T04:34:50.590633+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.333,
   "need_settled": 50,
-  "cohort_runs": 3382,
-  "cohort_wallets": 1844,
+  "cohort_runs": 3383,
+  "cohort_wallets": 1853,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 92
+   "count": 93
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 61
+   "count": 60
   },
   {
    "reason": "Top holder 13.8% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T04:30:58.132264+00:00",
+   "symbol": "BI",
+   "mint": "3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump",
+   "score": 107,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0002677,
+   "mcap": 267725,
+   "liq": 34231.73,
+   "h1": 239,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T03:01:07.336333+00:00",
    "symbol": "BOB",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T03:01:23.767076+00:00",
-   "symbol": "GBTC",
-   "mint": "Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001914,
-   "mcap": 191494,
-   "liq": 28221.41,
-   "h1": 120,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -729,7 +729,7 @@
     "FOLD",
     "QBTC"
    ],
-   "last": "2026-12-07 03:00 UTC"
+   "last": "2026-12-07 04:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -982,8 +982,8 @@
   {
    "symbol": "QBTC",
    "tag": "WATCH",
-   "h1": -2.1,
-   "ts": "2026-12-07 04:00 UTC"
+   "h1": 2.9,
+   "ts": "2026-12-07 04:30 UTC"
   },
   {
    "symbol": "NYSE",
@@ -1006,14 +1006,14 @@
   {
    "symbol": "LAURA",
    "tag": "WATCH",
-   "h1": 25.2,
-   "ts": "2026-12-07 04:00 UTC"
+   "h1": 33.7,
+   "ts": "2026-12-07 04:30 UTC"
   },
   {
    "symbol": "PumpFrog",
    "tag": "WATCH",
-   "h1": 12.9,
-   "ts": "2026-12-07 04:00 UTC"
+   "h1": -16.8,
+   "ts": "2026-12-07 04:30 UTC"
   }
  ],
  "live_closes": [
