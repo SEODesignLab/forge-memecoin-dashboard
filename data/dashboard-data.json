@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T13:34:53.757832+00:00",
+ "generated": "2026-12-07T14:04:53.938545+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3401,
-  "cohort_wallets": 1557,
+  "cohort_runs": 3402,
+  "cohort_wallets": 1572,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 55
+   "count": 53
   },
   {
    "reason": "Top holder 13.4% > 12% gate",
@@ -53,6 +53,10 @@
    "count": 5
   },
   {
+   "reason": "Top holder 16.7% > 12% gate",
+   "count": 4
+  },
+  {
    "reason": "Top holder 21.8% > 12% gate",
    "count": 4
   },
@@ -67,13 +71,39 @@
   {
    "reason": "Top holder 16.6% > 12% gate",
    "count": 4
-  },
-  {
-   "reason": "Top holder 18.6% > 12% gate",
-   "count": 3
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T14:01:09.221729+00:00",
+   "symbol": "SI-01",
+   "mint": "Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 12.4% > 12% gate",
+   "entry_price": 7.648e-05,
+   "mcap": 76356,
+   "liq": 17638.49,
+   "h1": 202,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T14:01:09.216589+00:00",
+   "symbol": "Schr\u00f6ders",
+   "mint": "BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 16.7% > 12% gate",
+   "entry_price": 4.641e-05,
+   "mcap": 46416,
+   "liq": 13268.42,
+   "h1": 82.13,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T12:01:11.735623+00:00",
    "symbol": "STC",
@@ -645,36 +675,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T16:00:58.200153+00:00",
-   "symbol": "GNOCCHI",
-   "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Top holder 14.1% > 12% gate",
-   "entry_price": 4.613e-05,
-   "mcap": 46138,
-   "liq": 13577.55,
-   "h1": 85.23,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T16:00:58.195034+00:00",
-   "symbol": "Clavicular",
-   "mint": "CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 13.8% > 12% gate",
-   "entry_price": 6.358e-05,
-   "mcap": 63521,
-   "liq": 16039.97,
-   "h1": 147,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -945,12 +945,6 @@
  ],
  "mints": [
   {
-   "symbol": "QUANTONK",
-   "tag": "FADING",
-   "h1": -20.4,
-   "ts": "2026-12-06 10:00 UTC"
-  },
-  {
    "symbol": "FOLD",
    "tag": "WATCH",
    "h1": -14.4,
@@ -995,14 +989,14 @@
   {
    "symbol": "LAURA",
    "tag": "WATCH",
-   "h1": 86.9,
-   "ts": "2026-12-07 13:30 UTC"
+   "h1": 53.8,
+   "ts": "2026-12-07 14:00 UTC"
   },
   {
    "symbol": "PumpFrog",
    "tag": "WATCH",
-   "h1": 4.6,
-   "ts": "2026-12-07 13:30 UTC"
+   "h1": -2.7,
+   "ts": "2026-12-07 14:00 UTC"
   },
   {
    "symbol": "TERELAC",
@@ -1013,8 +1007,14 @@
   {
    "symbol": "SCHROD",
    "tag": "FADING",
-   "h1": -80.5,
-   "ts": "2026-12-07 13:30 UTC"
+   "h1": -74.4,
+   "ts": "2026-12-07 14:00 UTC"
+  },
+  {
+   "symbol": "Jesus",
+   "tag": "WATCH",
+   "h1": 29.2,
+   "ts": "2026-12-07 14:00 UTC"
   }
  ],
  "live_closes": [
