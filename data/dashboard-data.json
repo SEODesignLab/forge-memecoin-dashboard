@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:34:49.921117+00:00",
+ "generated": "2026-12-07T03:04:50.106171+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.333,
   "need_settled": 50,
-  "cohort_runs": 3379,
-  "cohort_wallets": 1814,
+  "cohort_runs": 3380,
+  "cohort_wallets": 1821,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 63
+   "count": 61
   },
   {
    "reason": "Top holder 13.8% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T03:01:07.336333+00:00",
+   "symbol": "BOB",
+   "mint": "9YeVSmQssATfrNRsCcS8kA87bReB2AJ9L6EQnFdoHCaz",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 15.9% > 12% gate",
+   "entry_price": 3.67e-05,
+   "mcap": 36710,
+   "liq": 12626.6,
+   "h1": 41.96,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T03:01:07.331321+00:00",
+   "symbol": "feetchain",
+   "mint": "8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet",
+   "score": 105,
+   "decision": "SKIP",
+   "reason": "Top holder 21.5% > 12% gate",
+   "entry_price": 2.298e-05,
+   "mcap": 22980,
+   "liq": 9067,
+   "h1": -9.97,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T02:31:05.341712+00:00",
    "symbol": "BITCOINER",
@@ -644,36 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T01:30:52.549734+00:00",
-   "symbol": "NUG",
-   "mint": "EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 55>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 2.917e-05,
-   "mcap": 25821,
-   "liq": 13929.09,
-   "h1": -36.75,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T00:00:55.399183+00:00",
-   "symbol": "worth",
-   "mint": "8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump",
-   "score": 105,
-   "decision": "SKIP",
-   "reason": "Liquidity $19424 < $25000",
-   "entry_price": 0.0001013,
-   "mcap": 101321,
-   "liq": 19424.05,
-   "h1": 253,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -729,7 +729,7 @@
     "FOLD",
     "QBTC"
    ],
-   "last": "2026-12-07 02:30 UTC"
+   "last": "2026-12-07 03:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -982,8 +982,8 @@
   {
    "symbol": "QBTC",
    "tag": "WATCH",
-   "h1": 4.3,
-   "ts": "2026-12-07 02:30 UTC"
+   "h1": 0.9,
+   "ts": "2026-12-07 03:00 UTC"
   },
   {
    "symbol": "NYSE",
@@ -1006,14 +1006,14 @@
   {
    "symbol": "LAURA",
    "tag": "WATCH",
-   "h1": 37.2,
-   "ts": "2026-12-07 02:30 UTC"
+   "h1": 16.4,
+   "ts": "2026-12-07 03:00 UTC"
   },
   {
    "symbol": "PumpFrog",
    "tag": "CHASE",
-   "h1": 1200.0,
-   "ts": "2026-12-07 02:30 UTC"
+   "h1": 1571.0,
+   "ts": "2026-12-07 03:00 UTC"
   }
  ],
  "live_closes": [
