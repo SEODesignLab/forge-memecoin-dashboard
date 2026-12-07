@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:04:55.745638+00:00",
+ "generated": "2026-12-07T19:34:55.872080+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3412,
-  "cohort_wallets": 1662,
+  "cohort_runs": 3413,
+  "cohort_wallets": 1668,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 97
+   "count": 98
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 48
+   "count": 43
   },
   {
    "reason": "Top holder 13.4% > 12% gate",
@@ -74,6 +74,81 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T19:31:10.676071+00:00",
+   "symbol": "QKey",
+   "mint": "DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 49>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 7.359e-05,
+   "mcap": 73485,
+   "liq": 17308.31,
+   "h1": 170,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T19:31:10.671384+00:00",
+   "symbol": "MIM",
+   "mint": "DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump",
+   "score": 107,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001715,
+   "mcap": 171572,
+   "liq": 27661.31,
+   "h1": 589,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T19:31:10.665170+00:00",
+   "symbol": "BTC",
+   "mint": "En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump",
+   "score": 114,
+   "decision": "SKIP",
+   "reason": "Liquidity $20152 < $25000",
+   "entry_price": 0.0001054,
+   "mcap": 105418,
+   "liq": 20152.3,
+   "h1": 253,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T19:31:10.660718+00:00",
+   "symbol": "BTC",
+   "mint": "3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump",
+   "score": 118,
+   "decision": "SKIP",
+   "reason": "Liquidity $20381 < $25000",
+   "entry_price": 0.0001078,
+   "mcap": 107776,
+   "liq": 20381.14,
+   "h1": 271,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T19:31:10.655604+00:00",
+   "symbol": "RIZZMAS3",
+   "mint": "13N3bsxQVrX9cHjve4C23c7e18Nh8zutM79gmTFxpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 78>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 7.099e-06,
+   "mcap": 7089,
+   "liq": 4530.55,
+   "h1": -72.3,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T19:01:05.443445+00:00",
    "symbol": "SOLCAT",
@@ -599,81 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T02:31:05.341712+00:00",
-   "symbol": "BITCOINER",
-   "mint": "BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump",
-   "score": 106,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002229,
-   "mcap": 222925,
-   "liq": 31308.25,
-   "h1": 183,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T02:31:05.335320+00:00",
-   "symbol": "PumpFrog",
-   "mint": "ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.001101,
-   "mcap": 1101704,
-   "liq": 70302.14,
-   "h1": 1200,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T01:00:57.586582+00:00",
-   "symbol": "BTC",
-   "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003226,
-   "mcap": 322657,
-   "liq": 37588.4,
-   "h1": 308,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T01:00:57.579692+00:00",
-   "symbol": "LAURA",
-   "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.001889,
-   "mcap": 1889048,
-   "liq": 93251.21,
-   "h1": 2599,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T01:00:57.572533+00:00",
-   "symbol": "SCHROD",
-   "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
-   "score": 96,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001815,
-   "mcap": 181460,
-   "liq": 27493.68,
-   "h1": 235,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -718,18 +718,18 @@
  "wallets": [
   {
    "wallet": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-   "hits": 156,
+   "hits": 157,
    "symbols": [
-    "XMAS",
     "Cooke",
     "OMNI",
     "FEPE",
     "FOLD",
     "QBTC",
     "2027",
-    "Suzy"
+    "Suzy",
+    "FIONA"
    ],
-   "last": "2026-12-07 19:00 UTC"
+   "last": "2026-12-07 19:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -970,8 +970,8 @@
   {
    "symbol": "LAURA",
    "tag": "FADING",
-   "h1": -46.8,
-   "ts": "2026-12-07 19:00 UTC"
+   "h1": -27.2,
+   "ts": "2026-12-07 19:30 UTC"
   },
   {
    "symbol": "PumpFrog",
@@ -1000,8 +1000,8 @@
   {
    "symbol": "Suzy",
    "tag": "WATCH",
-   "h1": 0.5,
-   "ts": "2026-12-07 19:00 UTC"
+   "h1": -14.5,
+   "ts": "2026-12-07 19:30 UTC"
   },
   {
    "symbol": "2027",
