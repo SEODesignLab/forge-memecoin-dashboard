@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:04:54.286110+00:00",
+ "generated": "2026-12-07T15:34:54.438668+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3404,
-  "cohort_wallets": 1591,
+  "cohort_runs": 3405,
+  "cohort_wallets": 1596,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 52
+   "count": 50
   },
   {
    "reason": "Top holder 13.4% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T15:31:06.688876+00:00",
+   "symbol": "CelebrityGPT",
+   "mint": "BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Liquidity $18461 < $25000",
+   "entry_price": 8.432e-05,
+   "mcap": 84158,
+   "liq": 18460.99,
+   "h1": 237,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T15:31:06.683923+00:00",
+   "symbol": "Poppy",
+   "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 18.2% > 12% gate",
+   "entry_price": 2.265e-05,
+   "mcap": 22654,
+   "liq": 9367.14,
+   "h1": -2.04,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T14:31:10.211101+00:00",
    "symbol": "Pseudonymous",
@@ -645,36 +675,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T18:01:12.194764+00:00",
-   "symbol": "NYSE",
-   "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
-   "score": 105,
-   "decision": "SKIP",
-   "reason": "Liquidity $21263 < $25000",
-   "entry_price": 0.0001112,
-   "mcap": 111264,
-   "liq": 21263.18,
-   "h1": 249,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T18:01:12.190404+00:00",
-   "symbol": "PQC",
-   "mint": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump",
-   "score": 99,
-   "decision": "SKIP",
-   "reason": "Top holder 14.7% > 12% gate",
-   "entry_price": 6.396e-05,
-   "mcap": 63957,
-   "liq": 16208.91,
-   "h1": -19.85,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -983,8 +983,8 @@
   {
    "symbol": "LAURA",
    "tag": "WATCH",
-   "h1": -12.4,
-   "ts": "2026-12-07 15:00 UTC"
+   "h1": 0.2,
+   "ts": "2026-12-07 15:30 UTC"
   },
   {
    "symbol": "PumpFrog",
@@ -1007,14 +1007,14 @@
   {
    "symbol": "Jesus",
    "tag": "WATCH",
-   "h1": -0.3,
-   "ts": "2026-12-07 15:00 UTC"
+   "h1": -8.7,
+   "ts": "2026-12-07 15:30 UTC"
   },
   {
    "symbol": "Suzy",
    "tag": "WATCH",
-   "h1": 5.6,
-   "ts": "2026-12-07 15:00 UTC"
+   "h1": -3.6,
+   "ts": "2026-12-07 15:30 UTC"
   }
  ],
  "live_closes": [
