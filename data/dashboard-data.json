@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:04:51.140741+00:00",
+ "generated": "2026-12-07T06:34:51.306260+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.333,
   "need_settled": 50,
-  "cohort_runs": 3386,
-  "cohort_wallets": 1890,
+  "cohort_runs": 3387,
+  "cohort_wallets": 1901,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 94
+   "count": 95
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -69,11 +69,26 @@
    "count": 4
   },
   {
-   "reason": "Top holder 18.9% > 12% gate",
+   "reason": "Top holder 15.0% > 12% gate",
    "count": 3
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T06:31:09.670090+00:00",
+   "symbol": "TERELAC",
+   "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001777,
+   "mcap": 177757,
+   "liq": 27976.12,
+   "h1": 499,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T06:01:08.807695+00:00",
    "symbol": "FISHBILL",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T05:30:55.013268+00:00",
-   "symbol": "Pinu",
-   "mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Liquidity $24844 < $25000",
-   "entry_price": 0.0001361,
-   "mcap": 136186,
-   "liq": 24843.5,
-   "h1": 455,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -944,12 +944,6 @@
  ],
  "mints": [
   {
-   "symbol": "OMNI",
-   "tag": "WATCH",
-   "h1": 1.8,
-   "ts": "2026-12-06 06:30 UTC"
-  },
-  {
    "symbol": "Fluffball",
    "tag": "CHASE",
    "h1": 221.0,
@@ -982,8 +976,8 @@
   {
    "symbol": "QBTC",
    "tag": "WATCH",
-   "h1": -3.5,
-   "ts": "2026-12-07 06:00 UTC"
+   "h1": 6.5,
+   "ts": "2026-12-07 06:30 UTC"
   },
   {
    "symbol": "NYSE",
@@ -1005,15 +999,21 @@
   },
   {
    "symbol": "LAURA",
-   "tag": "WATCH",
-   "h1": -1.6,
-   "ts": "2026-12-07 06:00 UTC"
+   "tag": "FADING",
+   "h1": -21.1,
+   "ts": "2026-12-07 06:30 UTC"
   },
   {
    "symbol": "PumpFrog",
    "tag": "WATCH",
-   "h1": 16.0,
-   "ts": "2026-12-07 06:00 UTC"
+   "h1": -16.3,
+   "ts": "2026-12-07 06:30 UTC"
+  },
+  {
+   "symbol": "TERELAC",
+   "tag": "CHASE",
+   "h1": 499.0,
+   "ts": "2026-12-07 06:30 UTC"
   }
  ],
  "live_closes": [
