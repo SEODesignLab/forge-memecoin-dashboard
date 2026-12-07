@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:04:56.138870+00:00",
+ "generated": "2026-12-07T20:34:56.265206+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3414,
-  "cohort_wallets": 1676,
+  "cohort_runs": 3415,
+  "cohort_wallets": 1682,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 39
+   "count": 38
   },
   {
    "reason": "Top holder 13.4% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T20:31:10.639946+00:00",
+   "symbol": "SI",
+   "mint": "9BRY3Pzxcbow5WKDfBXoowV4fX1KGPxx4YD6YAB4pump",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "RugCheck risk 80>45 (need holder\u226412% + liq\u2265$15000)",
+   "entry_price": 6.565e-05,
+   "mcap": 65652,
+   "liq": 16054.81,
+   "h1": -14.37,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T20:01:17.012805+00:00",
    "symbol": "STARKD",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T05:01:07.104710+00:00",
-   "symbol": "MEME",
-   "mint": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
-   "score": 103,
-   "decision": "SKIP",
-   "reason": "Chase filter: +171% in 1h > 40% cap",
-   "entry_price": 0.0001901,
-   "mcap": 190116,
-   "liq": 28614.81,
-   "h1": 171,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -970,8 +970,8 @@
   {
    "symbol": "LAURA",
    "tag": "WATCH",
-   "h1": 20.8,
-   "ts": "2026-12-07 20:00 UTC"
+   "h1": 38.9,
+   "ts": "2026-12-07 20:30 UTC"
   },
   {
    "symbol": "PumpFrog",
@@ -1000,8 +1000,8 @@
   {
    "symbol": "Suzy",
    "tag": "WATCH",
-   "h1": -9.1,
-   "ts": "2026-12-07 20:00 UTC"
+   "h1": 1.5,
+   "ts": "2026-12-07 20:30 UTC"
   },
   {
    "symbol": "2027",
