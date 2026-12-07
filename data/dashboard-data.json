@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:04:54.979724+00:00",
+ "generated": "2026-12-07T17:34:55.102133+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3408,
-  "cohort_wallets": 1621,
+  "cohort_runs": 3409,
+  "cohort_wallets": 1629,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 97
+   "count": 98
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 50
+   "count": 49
   },
   {
    "reason": "Top holder 13.4% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T17:31:06.284801+00:00",
+   "symbol": "AMC",
+   "mint": "HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump",
+   "score": 106,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003018,
+   "mcap": 301820,
+   "liq": 35812.58,
+   "h1": 289,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T17:01:08.620387+00:00",
    "symbol": "GFT",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T22:31:02.017251+00:00",
-   "symbol": "WBTC",
-   "mint": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0004245,
-   "mcap": 424479,
-   "liq": 43376.16,
-   "h1": 399,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -976,8 +976,8 @@
   {
    "symbol": "LAURA",
    "tag": "FADING",
-   "h1": -34.3,
-   "ts": "2026-12-07 17:00 UTC"
+   "h1": -44.5,
+   "ts": "2026-12-07 17:30 UTC"
   },
   {
    "symbol": "PumpFrog",
@@ -1006,8 +1006,8 @@
   {
    "symbol": "Suzy",
    "tag": "WATCH",
-   "h1": 8.4,
-   "ts": "2026-12-07 17:00 UTC"
+   "h1": -12.7,
+   "ts": "2026-12-07 17:30 UTC"
   },
   {
    "symbol": "2027",
