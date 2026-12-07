@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:04:54.630218+00:00",
+ "generated": "2026-12-07T16:34:54.776638+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3406,
-  "cohort_wallets": 1605,
+  "cohort_runs": 3407,
+  "cohort_wallets": 1612,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T16:31:12.885502+00:00",
+   "symbol": "FSG",
+   "mint": "GDcdtEnBEBqrMpMwpYXUtWfvEn28wCUF6BFUrrXgbonk",
+   "score": 92,
+   "decision": "SKIP",
+   "reason": "Top holder 27.1% > 12% gate",
+   "entry_price": 1.476e-05,
+   "mcap": 14764,
+   "liq": 8419.27,
+   "h1": -41.09,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T16:01:05.480289+00:00",
    "symbol": "GRINCH",
@@ -659,22 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T19:01:10.957795+00:00",
-   "symbol": "QBTC",
-   "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
-   "score": 90,
-   "decision": "PAPER_BUY",
-   "reason": "OK study:holder8%full,unlockedLP\u00d70.85,band85-99",
-   "entry_price": 0.000175,
-   "mcap": 175016,
-   "liq": 26629.39,
-   "h1": 18.41,
-   "settled": true,
-   "exit_price": 0.0001512,
-   "pnl_pct": -0.136,
-   "settled_ts": "2026-12-06T20:04:47.673041+00:00"
   }
  ],
  "narrative_paper": [
@@ -719,18 +718,18 @@
  "wallets": [
   {
    "wallet": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-   "hits": 154,
+   "hits": 155,
    "symbols": [
-    "SANTA",
     "FUNNY",
     "XMAS",
     "Cooke",
     "OMNI",
     "FEPE",
     "FOLD",
-    "QBTC"
+    "QBTC",
+    "2027"
    ],
-   "last": "2026-12-07 05:00 UTC"
+   "last": "2026-12-07 16:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -976,9 +975,9 @@
   },
   {
    "symbol": "LAURA",
-   "tag": "WATCH",
-   "h1": -8.4,
-   "ts": "2026-12-07 16:00 UTC"
+   "tag": "FADING",
+   "h1": -26.8,
+   "ts": "2026-12-07 16:30 UTC"
   },
   {
    "symbol": "PumpFrog",
@@ -1007,14 +1006,14 @@
   {
    "symbol": "Suzy",
    "tag": "WATCH",
-   "h1": -9.2,
-   "ts": "2026-12-07 16:00 UTC"
+   "h1": 5.8,
+   "ts": "2026-12-07 16:30 UTC"
   },
   {
    "symbol": "2027",
    "tag": "WATCH",
-   "h1": 38.2,
-   "ts": "2026-12-07 16:00 UTC"
+   "h1": 11.3,
+   "ts": "2026-12-07 16:30 UTC"
   }
  ],
  "live_closes": [
