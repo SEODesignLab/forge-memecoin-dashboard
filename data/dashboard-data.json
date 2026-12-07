@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:34:50.590633+00:00",
+ "generated": "2026-12-07T05:04:50.779787+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.333,
   "need_settled": 50,
-  "cohort_runs": 3383,
-  "cohort_wallets": 1853,
+  "cohort_runs": 3384,
+  "cohort_wallets": 1866,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,15 +26,15 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 93
+   "count": 94
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 60
+   "count": 58
   },
   {
    "reason": "Top holder 13.8% > 12% gate",
-   "count": 6
+   "count": 5
   },
   {
    "reason": "Top holder 17.5% > 12% gate",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T05:01:07.113347+00:00",
+   "symbol": "BRO",
+   "mint": "7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "Top holder 27.2% > 12% gate",
+   "entry_price": 3.023e-05,
+   "mcap": 30177,
+   "liq": 14362.8,
+   "h1": -5.03,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T05:01:07.104710+00:00",
+   "symbol": "MEME",
+   "mint": "6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump",
+   "score": 103,
+   "decision": "SKIP",
+   "reason": "Chase filter: +171% in 1h > 40% cap",
+   "entry_price": 0.0001901,
+   "mcap": 190116,
+   "liq": 28614.81,
+   "h1": 171,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T05:01:07.097433+00:00",
+   "symbol": "SATINU",
+   "mint": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
+   "score": 92,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0007485,
+   "mcap": 748490,
+   "liq": 57988.85,
+   "h1": 709,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T04:30:58.132264+00:00",
    "symbol": "BI",
@@ -629,51 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T04:00:55.001410+00:00",
-   "symbol": "inbox",
-   "mint": "5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "Top holder 17.0% > 12% gate",
-   "entry_price": 3.986e-05,
-   "mcap": 39866,
-   "liq": 12190.2,
-   "h1": 66.18,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T03:30:49.651637+00:00",
-   "symbol": "qrBTC",
-   "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.001165,
-   "mcap": 1165217,
-   "liq": 71409.51,
-   "h1": 1111,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T03:01:23.771774+00:00",
-   "symbol": "DOGEMAS",
-   "mint": "2o53h6wWfhfdoy4V83KjUJ4oDYUNW7KwF4j21nKTpump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 57>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 3.279e-05,
-   "mcap": 32745,
-   "liq": 12240.58,
-   "h1": -1.35,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -729,7 +729,7 @@
     "FOLD",
     "QBTC"
    ],
-   "last": "2026-12-07 04:30 UTC"
+   "last": "2026-12-07 05:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -982,8 +982,8 @@
   {
    "symbol": "QBTC",
    "tag": "WATCH",
-   "h1": 2.9,
-   "ts": "2026-12-07 04:30 UTC"
+   "h1": -9.6,
+   "ts": "2026-12-07 05:00 UTC"
   },
   {
    "symbol": "NYSE",
@@ -1006,14 +1006,14 @@
   {
    "symbol": "LAURA",
    "tag": "WATCH",
-   "h1": 33.7,
-   "ts": "2026-12-07 04:30 UTC"
+   "h1": 1.9,
+   "ts": "2026-12-07 05:00 UTC"
   },
   {
    "symbol": "PumpFrog",
    "tag": "WATCH",
-   "h1": -16.8,
-   "ts": "2026-12-07 04:30 UTC"
+   "h1": -9.1,
+   "ts": "2026-12-07 05:00 UTC"
   }
  ],
  "live_closes": [
