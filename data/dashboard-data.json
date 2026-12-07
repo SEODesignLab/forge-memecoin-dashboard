@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:34:49.205670+00:00",
+ "generated": "2026-12-07T01:04:49.400162+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 1,
   "paper_win_rate": 0.333,
   "need_settled": 50,
-  "cohort_runs": 3375,
-  "cohort_wallets": 1789,
+  "cohort_runs": 3376,
+  "cohort_wallets": 1796,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,15 +26,15 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 87
+   "count": 90
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 64
+   "count": 63
   },
   {
    "reason": "Top holder 13.8% > 12% gate",
-   "count": 7
+   "count": 6
   },
   {
    "reason": "Top holder 17.5% > 12% gate",
@@ -74,6 +74,51 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T01:00:57.586582+00:00",
+   "symbol": "BTC",
+   "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003226,
+   "mcap": 322657,
+   "liq": 37588.4,
+   "h1": 308,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T01:00:57.579692+00:00",
+   "symbol": "LAURA",
+   "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+   "score": 102,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.001889,
+   "mcap": 1889048,
+   "liq": 93251.21,
+   "h1": 2599,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-07T01:00:57.572533+00:00",
+   "symbol": "SCHROD",
+   "mint": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001815,
+   "mcap": 181460,
+   "liq": 27493.68,
+   "h1": 235,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T00:01:01.023959+00:00",
    "symbol": "QAURA",
@@ -629,51 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T21:30:57.172344+00:00",
-   "symbol": "MEMESTONK",
-   "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
-   "score": 114,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0004147,
-   "mcap": 414729,
-   "liq": 41637.31,
-   "h1": 471,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T21:30:57.165506+00:00",
-   "symbol": "QCHAN",
-   "mint": "BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump",
-   "score": 105,
-   "decision": "SKIP",
-   "reason": "Liquidity $21591 < $25000",
-   "entry_price": 0.0001234,
-   "mcap": 123314,
-   "liq": 21591.37,
-   "h1": 361,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-05T21:00:49.705634+00:00",
-   "symbol": "Migrated",
-   "mint": "NyQXMdCG6JMPHMZWsLX1eeeKtUDUhMeBqYynpnopump",
-   "score": 99,
-   "decision": "SKIP",
-   "reason": "Top holder 31.6% > 12% gate",
-   "entry_price": 1.981e-05,
-   "mcap": 19814,
-   "liq": 7954.5,
-   "h1": -17.86,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -944,12 +944,6 @@
  ],
  "mints": [
   {
-   "symbol": "SANTA",
-   "tag": "WATCH",
-   "h1": -7.1,
-   "ts": "2026-12-05 05:00 UTC"
-  },
-  {
    "symbol": "Potatude",
    "tag": "CHASE",
    "h1": 197.0,
@@ -982,8 +976,8 @@
   {
    "symbol": "FOLD",
    "tag": "WATCH",
-   "h1": -10.8,
-   "ts": "2026-12-07 00:30 UTC"
+   "h1": -14.4,
+   "ts": "2026-12-07 01:00 UTC"
   },
   {
    "symbol": "FEPE",
@@ -1000,8 +994,8 @@
   {
    "symbol": "QBTC",
    "tag": "WATCH",
-   "h1": -2.7,
-   "ts": "2026-12-07 00:30 UTC"
+   "h1": 4.3,
+   "ts": "2026-12-07 01:00 UTC"
   },
   {
    "symbol": "NYSE",
@@ -1014,6 +1008,12 @@
    "tag": "WATCH",
    "h1": 147.0,
    "ts": "2026-12-06 22:00 UTC"
+  },
+  {
+   "symbol": "BTC",
+   "tag": "CHASE",
+   "h1": 314.0,
+   "ts": "2026-12-07 01:00 UTC"
   }
  ],
  "live_closes": [
