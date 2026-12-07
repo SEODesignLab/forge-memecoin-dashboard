@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:34:55.102133+00:00",
+ "generated": "2026-12-07T18:04:55.300410+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3409,
-  "cohort_wallets": 1629,
+  "cohort_runs": 3410,
+  "cohort_wallets": 1637,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 98
+   "count": 97
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-07T18:01:13.251807+00:00",
+   "symbol": "SIRIUS",
+   "mint": "DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump",
+   "score": 110,
+   "decision": "SKIP",
+   "reason": "Liquidity $19010 < $25000",
+   "entry_price": 9.166e-05,
+   "mcap": 91646,
+   "liq": 19010.41,
+   "h1": 126,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-07T17:31:06.284801+00:00",
    "symbol": "AMC",
@@ -659,21 +674,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-06T22:31:02.023941+00:00",
-   "symbol": "LAURA",
-   "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0001614,
-   "mcap": 161434,
-   "liq": 36523.06,
-   "h1": -40.06,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -944,12 +944,6 @@
  ],
  "mints": [
   {
-   "symbol": "QROLL",
-   "tag": "WATCH",
-   "h1": 25.2,
-   "ts": "2026-12-06 18:30 UTC"
-  },
-  {
    "symbol": "QBTC",
    "tag": "WATCH",
    "h1": 6.5,
@@ -976,8 +970,8 @@
   {
    "symbol": "LAURA",
    "tag": "FADING",
-   "h1": -44.5,
-   "ts": "2026-12-07 17:30 UTC"
+   "h1": -28.4,
+   "ts": "2026-12-07 18:00 UTC"
   },
   {
    "symbol": "PumpFrog",
@@ -1006,14 +1000,20 @@
   {
    "symbol": "Suzy",
    "tag": "WATCH",
-   "h1": -12.7,
-   "ts": "2026-12-07 17:30 UTC"
+   "h1": -8.9,
+   "ts": "2026-12-07 18:00 UTC"
   },
   {
    "symbol": "2027",
    "tag": "WATCH",
    "h1": -12.7,
    "ts": "2026-12-07 17:00 UTC"
+  },
+  {
+   "symbol": "Lucy",
+   "tag": "WATCH",
+   "h1": 11.9,
+   "ts": "2026-12-07 18:00 UTC"
   }
  ],
  "live_closes": [
