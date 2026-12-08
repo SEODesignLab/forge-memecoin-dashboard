@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:04:44.129561+00:00",
+ "generated": "2026-12-08T06:34:44.284122+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3434,
-  "cohort_wallets": 1789,
+  "cohort_runs": 3435,
+  "cohort_wallets": 1798,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T06:31:02.335574+00:00",
+   "symbol": "WAJ",
+   "mint": "yPcCWoEKbnneXfHTJ713d3Zm2deDFCbxrBvEE2Mpump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "Top holder 22.7% > 12% gate",
+   "entry_price": 2.168e-05,
+   "mcap": 21689,
+   "liq": 8691.98,
+   "h1": -11.04,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T06:00:55.594823+00:00",
    "symbol": "MIM",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T17:31:06.284801+00:00",
-   "symbol": "AMC",
-   "mint": "HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump",
-   "score": 106,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0003018,
-   "mcap": 301820,
-   "liq": 35812.58,
-   "h1": 289,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -717,18 +717,18 @@
  "wallets": [
   {
    "wallet": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-   "hits": 158,
+   "hits": 159,
    "symbols": [
-    "OMNI",
     "FEPE",
     "FOLD",
     "QBTC",
     "2027",
     "Suzy",
     "FIONA",
-    "Lucy"
+    "Lucy",
+    "PumpMas"
    ],
-   "last": "2026-12-08 04:00 UTC"
+   "last": "2026-12-08 06:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -911,6 +911,21 @@
    "last": "2026-12-03 02:30 UTC"
   },
   {
+   "wallet": "9fcMp3GNGnd3qTn4krE399UYEsUNfkVsXQvo8np47NGW",
+   "hits": 28,
+   "symbols": [
+    "Bust",
+    "WASTED",
+    "Santa",
+    "SHIA",
+    "QI",
+    "SANTA",
+    "Cooke",
+    "TENDIES"
+   ],
+   "last": "2026-12-08 06:30 UTC"
+  },
+  {
    "wallet": "77H4ozFy3cZT54rsGLebyDB5nHfczakZdSEzF35aqMVX",
    "hits": 27,
    "symbols": [
@@ -924,21 +939,6 @@
     "HUSS"
    ],
    "last": "2026-11-24 05:00 UTC"
-  },
-  {
-   "wallet": "9fcMp3GNGnd3qTn4krE399UYEsUNfkVsXQvo8np47NGW",
-   "hits": 27,
-   "symbols": [
-    "CoT",
-    "Bust",
-    "WASTED",
-    "Santa",
-    "SHIA",
-    "QI",
-    "SANTA",
-    "Cooke"
-   ],
-   "last": "2026-12-05 18:00 UTC"
   }
  ],
  "mints": [
@@ -1005,14 +1005,14 @@
   {
    "symbol": "Flokimas",
    "tag": "WATCH",
-   "h1": 0.6,
-   "ts": "2026-12-08 06:00 UTC"
+   "h1": -11.1,
+   "ts": "2026-12-08 06:30 UTC"
   },
   {
    "symbol": "TENDIES",
    "tag": "WATCH",
-   "h1": 7.1,
-   "ts": "2026-12-08 06:00 UTC"
+   "h1": 17.0,
+   "ts": "2026-12-08 06:30 UTC"
   }
  ],
  "live_closes": [
