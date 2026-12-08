@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:34:42.431069+00:00",
+ "generated": "2026-12-08T02:04:42.629104+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3425,
-  "cohort_wallets": 1745,
+  "cohort_runs": 3426,
+  "cohort_wallets": 1746,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 101
+   "count": 102
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 31
+   "count": 30
   },
   {
    "reason": "Top holder 13.4% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T02:00:51.876336+00:00",
+   "symbol": "ballhog",
+   "mint": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001903,
+   "mcap": 190369,
+   "liq": 28982.64,
+   "h1": 661,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T01:30:57.110632+00:00",
    "symbol": "Squirrel",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T10:01:10.416531+00:00",
-   "symbol": "Smug",
-   "mint": "71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Top holder 19.9% > 12% gate",
-   "entry_price": 4.337e-05,
-   "mcap": 43372,
-   "liq": 13199.8,
-   "h1": 66.55,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -851,6 +851,21 @@
    "last": "2026-12-07 13:30 UTC"
   },
   {
+   "wallet": "2tgUbS9UMoQD6GkDZBiqKYCURnGrSb6ocYwRABrSJUvY",
+   "hits": 32,
+   "symbols": [
+    "Huang",
+    "Socks",
+    "XRL",
+    "CHAR",
+    "HUSS",
+    "MOSTO",
+    "FOLD",
+    "Lucy"
+   ],
+   "last": "2026-12-08 02:00 UTC"
+  },
+  {
    "wallet": "CdeT4gc7dT5JVpVszWioFbugqS2E5SbmbZHDWiRjyvam",
    "hits": 31,
    "symbols": [
@@ -864,21 +879,6 @@
     "HUSS"
    ],
    "last": "2026-11-24 02:30 UTC"
-  },
-  {
-   "wallet": "2tgUbS9UMoQD6GkDZBiqKYCURnGrSb6ocYwRABrSJUvY",
-   "hits": 31,
-   "symbols": [
-    "Shitcoin",
-    "Huang",
-    "Socks",
-    "XRL",
-    "CHAR",
-    "HUSS",
-    "MOSTO",
-    "FOLD"
-   ],
-   "last": "2026-12-07 00:00 UTC"
   },
   {
    "wallet": "3byvsa7YHf9iqN37iguJN4jWZMtpvBL1SL9XCJvGuVwT",
@@ -1005,8 +1005,8 @@
   {
    "symbol": "Lucy",
    "tag": "WATCH",
-   "h1": -0.8,
-   "ts": "2026-12-08 01:30 UTC"
+   "h1": 8.1,
+   "ts": "2026-12-08 02:00 UTC"
   },
   {
    "symbol": "solANON",
