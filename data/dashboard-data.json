@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:34:42.012713+00:00",
+ "generated": "2026-12-08T01:04:42.215982+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3423,
-  "cohort_wallets": 1740,
+  "cohort_runs": 3424,
+  "cohort_wallets": 1742,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 100
+   "count": 99
   },
   {
    "reason": "Mint/freeze not renounced",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T01:00:50.883936+00:00",
+   "symbol": "Solvex",
+   "mint": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+   "score": 105,
+   "decision": "SKIP",
+   "reason": "Liquidity $17999 < $25000",
+   "entry_price": 7.738e-05,
+   "mcap": 77381,
+   "liq": 17999.49,
+   "h1": 199,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T00:30:54.508658+00:00",
    "symbol": "PJ.2.1",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T09:01:10.841740+00:00",
-   "symbol": "Popdog",
-   "mint": "C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 13.1% > 12% gate",
-   "entry_price": 7.505e-05,
-   "mcap": 74965,
-   "liq": 17783.14,
-   "h1": 199,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,22 +728,22 @@
     "FIONA",
     "Lucy"
    ],
-   "last": "2026-12-08 00:30 UTC"
+   "last": "2026-12-08 01:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
-   "hits": 131,
+   "hits": 132,
    "symbols": [
-    "GROKTIMUS",
     "$XMAS",
     "QI",
     "BB84",
     "SQI",
     "SANTA",
     "QBTC",
-    "NYSE"
+    "NYSE",
+    "FIONA"
    ],
-   "last": "2026-12-07 02:00 UTC"
+   "last": "2026-12-08 01:00 UTC"
   },
   {
    "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "QBTC",
-   "tag": "WATCH",
-   "h1": 6.5,
-   "ts": "2026-12-07 06:30 UTC"
-  },
-  {
    "symbol": "NYSE",
    "tag": "FADING",
    "h1": -22.2,
@@ -1011,8 +1005,14 @@
   {
    "symbol": "Lucy",
    "tag": "WATCH",
-   "h1": -6.9,
-   "ts": "2026-12-08 00:30 UTC"
+   "h1": -16.6,
+   "ts": "2026-12-08 01:00 UTC"
+  },
+  {
+   "symbol": "solANON",
+   "tag": "CHASE",
+   "h1": 223.0,
+   "ts": "2026-12-08 01:00 UTC"
   }
  ],
  "live_closes": [
