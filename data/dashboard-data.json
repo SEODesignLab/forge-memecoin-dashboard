@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:04:46.038101+00:00",
+ "generated": "2026-12-08T11:34:46.195001+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3444,
-  "cohort_wallets": 1865,
+  "cohort_runs": 3445,
+  "cohort_wallets": 1875,
   "cohort_qualified": 308,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 16
+   "count": 15
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T11:30:54.201309+00:00",
+   "symbol": "yoshi",
+   "mint": "6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 30.2% > 12% gate",
+   "entry_price": 1.501e-05,
+   "mcap": 15017,
+   "liq": 7004.69,
+   "h1": -39.56,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T10:01:01.753222+00:00",
    "symbol": "ASSETS",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T19:31:10.665170+00:00",
-   "symbol": "BTC",
-   "mint": "En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump",
-   "score": 114,
-   "decision": "SKIP",
-   "reason": "Liquidity $20152 < $25000",
-   "entry_price": 0.0001054,
-   "mcap": 105418,
-   "liq": 20152.3,
-   "h1": 253,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "LAURA",
-   "tag": "FADING",
-   "h1": -75.2,
-   "ts": "2026-12-08 00:30 UTC"
-  },
-  {
    "symbol": "PumpFrog",
    "tag": "WATCH",
    "h1": -2.7,
@@ -999,8 +993,8 @@
   {
    "symbol": "Flokimas",
    "tag": "WATCH",
-   "h1": -2.2,
-   "ts": "2026-12-08 11:00 UTC"
+   "h1": 2.8,
+   "ts": "2026-12-08 11:30 UTC"
   },
   {
    "symbol": "TENDIES",
@@ -1011,8 +1005,14 @@
   {
    "symbol": "SATINU",
    "tag": "FADING",
-   "h1": -47.5,
-   "ts": "2026-12-08 11:00 UTC"
+   "h1": -42.5,
+   "ts": "2026-12-08 11:30 UTC"
+  },
+  {
+   "symbol": "URANUS",
+   "tag": "CHASE",
+   "h1": 916.0,
+   "ts": "2026-12-08 11:30 UTC"
   }
  ],
  "live_closes": [
