@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:04:43.014409+00:00",
+ "generated": "2026-12-08T03:34:43.150674+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3428,
-  "cohort_wallets": 1751,
+  "cohort_runs": 3429,
+  "cohort_wallets": 1753,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 104
+   "count": 105
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 27
+   "count": 25
   },
   {
    "reason": "Top holder 13.8% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T03:31:03.981238+00:00",
+   "symbol": "MEME",
+   "mint": "6qS3XajSgkdfXLebweKm6RP6KZKrjT4hFxDaDKb9pump",
+   "score": 105,
+   "decision": "SKIP",
+   "reason": "Top holder 17.9% > 12% gate",
+   "entry_price": 3.846e-05,
+   "mcap": 38418,
+   "liq": 12153.86,
+   "h1": 54.75,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-08T03:31:03.976591+00:00",
+   "symbol": "GRINDOOR",
+   "mint": "14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001804,
+   "mcap": 180414,
+   "liq": 27861.29,
+   "h1": 99.05,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T03:00:49.237596+00:00",
    "symbol": "Flokimas",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T14:31:10.211101+00:00",
-   "symbol": "Pseudonymous",
-   "mint": "9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0002473,
-   "mcap": 247347,
-   "liq": 34712.68,
-   "h1": 867,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T14:31:10.204787+00:00",
-   "symbol": "LOU",
-   "mint": "2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.0007317,
-   "mcap": 731705,
-   "liq": 56390.14,
-   "h1": 1761,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -728,7 +728,7 @@
     "FIONA",
     "Lucy"
    ],
-   "last": "2026-12-08 03:00 UTC"
+   "last": "2026-12-08 03:30 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -1005,8 +1005,8 @@
   {
    "symbol": "Lucy",
    "tag": "WATCH",
-   "h1": -1.8,
-   "ts": "2026-12-08 02:30 UTC"
+   "h1": 0.7,
+   "ts": "2026-12-08 03:30 UTC"
   },
   {
    "symbol": "solANON",
