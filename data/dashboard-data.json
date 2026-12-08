@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T04:34:43.561184+00:00",
+ "generated": "2026-12-08T05:04:43.759872+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3431,
-  "cohort_wallets": 1768,
+  "cohort_runs": 3432,
+  "cohort_wallets": 1776,
   "cohort_qualified": 307,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 106
+   "count": 107
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 24
+   "count": 23
   },
   {
    "reason": "Top holder 13.8% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T05:00:56.912537+00:00",
+   "symbol": "GRINDOOR",
+   "mint": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
+   "score": 96,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0004661,
+   "mcap": 466129,
+   "liq": 45690.32,
+   "h1": 412,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T04:30:53.762775+00:00",
    "symbol": "Animates",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T16:31:12.885502+00:00",
-   "symbol": "FSG",
-   "mint": "GDcdtEnBEBqrMpMwpYXUtWfvEn28wCUF6BFUrrXgbonk",
-   "score": 92,
-   "decision": "SKIP",
-   "reason": "Top holder 27.1% > 12% gate",
-   "entry_price": 1.476e-05,
-   "mcap": 14764,
-   "liq": 8419.27,
-   "h1": -41.09,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "s/acc",
-   "tag": "WATCH",
-   "h1": 147.0,
-   "ts": "2026-12-06 22:00 UTC"
-  },
-  {
    "symbol": "BTC",
    "tag": "FADING",
    "h1": -30.2,
@@ -1011,8 +1005,14 @@
   {
    "symbol": "Flokimas",
    "tag": "WATCH",
-   "h1": 21.5,
-   "ts": "2026-12-08 04:30 UTC"
+   "h1": -8.8,
+   "ts": "2026-12-08 05:00 UTC"
+  },
+  {
+   "symbol": "TENDIES",
+   "tag": "WATCH",
+   "h1": 1.5,
+   "ts": "2026-12-08 05:00 UTC"
   }
  ],
  "live_closes": [
