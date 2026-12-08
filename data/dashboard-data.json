@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:34:47.802635+00:00",
+ "generated": "2026-12-08T16:04:48.018284+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3453,
-  "cohort_wallets": 1927,
+  "cohort_runs": 3454,
+  "cohort_wallets": 1934,
   "cohort_qualified": 308,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T16:01:08.720326+00:00",
+   "symbol": "SATOSHIT",
+   "mint": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Liquidity $24278 < $25000",
+   "entry_price": 0.0001482,
+   "mcap": 148201,
+   "liq": 24277.9,
+   "h1": -2.64,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-08T16:01:08.714062+00:00",
+   "symbol": "NEURALESE",
+   "mint": "BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "Top holder 17.9% > 12% gate",
+   "entry_price": 3.925e-05,
+   "mcap": 39250,
+   "liq": 13189.12,
+   "h1": 59.6,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T14:30:59.493920+00:00",
    "symbol": "Shitcoin",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T20:01:17.008289+00:00",
-   "symbol": "MIAOMIAO",
-   "mint": "ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 12.7% > 12% gate",
-   "entry_price": 9.128e-05,
-   "mcap": 91289,
-   "liq": 19460.65,
-   "h1": 256,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T20:01:17.003394+00:00",
-   "symbol": "WORTH",
-   "mint": "DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump",
-   "score": 101,
-   "decision": "SKIP",
-   "reason": "Liquidity $22406 < $25000",
-   "entry_price": 0.0001286,
-   "mcap": 128678,
-   "liq": 22405.74,
-   "h1": 335,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -732,18 +732,18 @@
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
-   "hits": 133,
+   "hits": 134,
    "symbols": [
-    "QI",
     "BB84",
     "SQI",
     "SANTA",
     "QBTC",
     "NYSE",
     "FIONA",
-    "TENDIES"
+    "TENDIES",
+    "ballhog"
    ],
-   "last": "2026-12-08 07:00 UTC"
+   "last": "2026-12-08 16:00 UTC"
   },
   {
    "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "TERELAC",
-   "tag": "WATCH",
-   "h1": 0.1,
-   "ts": "2026-12-07 09:30 UTC"
-  },
-  {
    "symbol": "SCHROD",
    "tag": "WATCH",
    "h1": 39.0,
@@ -999,20 +993,26 @@
   {
    "symbol": "SATINU",
    "tag": "WATCH",
-   "h1": 1.2,
-   "ts": "2026-12-08 15:30 UTC"
+   "h1": 3.2,
+   "ts": "2026-12-08 16:00 UTC"
   },
   {
    "symbol": "URANUS",
    "tag": "WATCH",
-   "h1": -4.8,
-   "ts": "2026-12-08 15:30 UTC"
+   "h1": -12.8,
+   "ts": "2026-12-08 16:00 UTC"
   },
   {
    "symbol": "DUDU",
    "tag": "WATCH",
-   "h1": -1.9,
-   "ts": "2026-12-08 15:30 UTC"
+   "h1": 0.2,
+   "ts": "2026-12-08 16:00 UTC"
+  },
+  {
+   "symbol": "ballhog",
+   "tag": "WATCH",
+   "h1": -19.1,
+   "ts": "2026-12-08 16:00 UTC"
   }
  ],
  "live_closes": [
