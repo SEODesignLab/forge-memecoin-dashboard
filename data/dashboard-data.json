@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:34:48.553259+00:00",
+ "generated": "2026-12-08T18:04:48.762554+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3457,
-  "cohort_wallets": 1947,
-  "cohort_qualified": 309,
+  "cohort_runs": 3458,
+  "cohort_wallets": 1950,
+  "cohort_qualified": 310,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 12
+   "count": 11
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T18:01:19.704190+00:00",
+   "symbol": "SHIPORDIE",
+   "mint": "Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump",
+   "score": 91,
+   "decision": "SKIP",
+   "reason": "Top holder 22.0% > 12% gate",
+   "entry_price": 2.492e-05,
+   "mcap": 24929,
+   "liq": 9563.49,
+   "h1": 0.33,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-08T18:01:19.698962+00:00",
+   "symbol": "HOE",
+   "mint": "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump",
+   "score": 97,
+   "decision": "SKIP",
+   "reason": "Liquidity $22970 < $25000",
+   "entry_price": 0.000131,
+   "mcap": 131012,
+   "liq": 22969.51,
+   "h1": 212,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T17:01:03.388193+00:00",
    "symbol": "hug",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T22:01:08.780407+00:00",
-   "symbol": "IBG",
-   "mint": "GeyagmAZzTFE8DATn7QYWquRHLLrZ1aTtoZM2APmDxGk",
-   "score": 110,
-   "decision": "SKIP",
-   "reason": "Top holder 19.5% > 12% gate",
-   "entry_price": 0.001207,
-   "mcap": 25361,
-   "liq": 10320.25,
-   "h1": 2.16,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-07T20:31:10.639946+00:00",
-   "symbol": "SI",
-   "mint": "9BRY3Pzxcbow5WKDfBXoowV4fX1KGPxx4YD6YAB4pump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "RugCheck risk 80>45 (need holder\u226412% + liq\u2265$15000)",
-   "entry_price": 6.565e-05,
-   "mcap": 65652,
-   "liq": 16054.81,
-   "h1": -14.37,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -993,20 +993,20 @@
   {
    "symbol": "SATINU",
    "tag": "WATCH",
-   "h1": -9.1,
-   "ts": "2026-12-08 17:30 UTC"
+   "h1": -1.2,
+   "ts": "2026-12-08 18:00 UTC"
   },
   {
    "symbol": "URANUS",
-   "tag": "FADING",
-   "h1": -46.1,
-   "ts": "2026-12-08 17:30 UTC"
+   "tag": "WATCH",
+   "h1": -18.9,
+   "ts": "2026-12-08 18:00 UTC"
   },
   {
    "symbol": "DUDU",
    "tag": "WATCH",
-   "h1": 0.1,
-   "ts": "2026-12-08 17:30 UTC"
+   "h1": 2.0,
+   "ts": "2026-12-08 18:00 UTC"
   },
   {
    "symbol": "ballhog",
