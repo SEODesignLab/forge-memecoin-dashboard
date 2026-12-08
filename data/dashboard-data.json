@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:34:49.618110+00:00",
+ "generated": "2026-12-08T21:04:49.823849+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3463,
-  "cohort_wallets": 1973,
+  "cohort_runs": 3464,
+  "cohort_wallets": 1979,
   "cohort_qualified": 310,
   "live_closes": 18,
   "live_wins": 4,
@@ -30,7 +30,7 @@
   },
   {
    "reason": "Mint/freeze not renounced",
-   "count": 9
+   "count": 8
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-08T21:01:59.485582+00:00",
+   "symbol": "INU",
+   "mint": "BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Top holder 15.1% > 12% gate",
+   "entry_price": 5.318e-05,
+   "mcap": 53185,
+   "liq": 14231.15,
+   "h1": 114,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-08T20:31:05.401017+00:00",
    "symbol": "Jeje",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-08T01:30:57.110632+00:00",
-   "symbol": "Squirrel",
-   "mint": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "No cohort wallet with 3+ hits on this mint",
-   "entry_price": 0.000374,
-   "mcap": 374094,
-   "liq": 39826.3,
-   "h1": 537,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "Jesus",
-   "tag": "WATCH",
-   "h1": -8.7,
-   "ts": "2026-12-07 15:30 UTC"
-  },
-  {
    "symbol": "Suzy",
    "tag": "WATCH",
    "h1": 3.5,
@@ -993,14 +987,14 @@
   {
    "symbol": "URANUS",
    "tag": "WATCH",
-   "h1": 19.0,
-   "ts": "2026-12-08 20:30 UTC"
+   "h1": 39.0,
+   "ts": "2026-12-08 21:00 UTC"
   },
   {
    "symbol": "DUDU",
    "tag": "WATCH",
    "h1": 0.0,
-   "ts": "2026-12-08 20:30 UTC"
+   "ts": "2026-12-08 21:00 UTC"
   },
   {
    "symbol": "ballhog",
@@ -1010,9 +1004,15 @@
   },
   {
    "symbol": "jim",
-   "tag": "FADING",
-   "h1": -39.2,
-   "ts": "2026-12-08 20:30 UTC"
+   "tag": "WATCH",
+   "h1": 38.9,
+   "ts": "2026-12-08 21:00 UTC"
+  },
+  {
+   "symbol": "LC",
+   "tag": "WATCH",
+   "h1": 3.4,
+   "ts": "2026-12-08 21:00 UTC"
   }
  ],
  "live_closes": [
