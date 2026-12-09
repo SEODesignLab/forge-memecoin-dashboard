@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:04:50.811888+00:00",
+ "generated": "2026-12-09T00:34:50.962520+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3470,
-  "cohort_wallets": 1996,
+  "cohort_runs": 3471,
+  "cohort_wallets": 1998,
   "cohort_qualified": 310,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 111
+   "count": 112
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
@@ -74,6 +74,36 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-09T00:31:13.197440+00:00",
+   "symbol": "Cloudfart",
+   "mint": "FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump",
+   "score": 90,
+   "decision": "SKIP",
+   "reason": "Liquidity $20623 < $25000",
+   "entry_price": 0.0001041,
+   "mcap": 104132,
+   "liq": 20622.54,
+   "h1": 322,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-09T00:31:13.192545+00:00",
+   "symbol": "ButtInu",
+   "mint": "Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump",
+   "score": 108,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0003136,
+   "mcap": 313666,
+   "liq": 36313.49,
+   "h1": 359,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-09T00:01:06.580430+00:00",
    "symbol": "AMERICA",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-08T06:00:55.587505+00:00",
-   "symbol": "Panda",
-   "mint": "GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump",
-   "score": 102,
-   "decision": "SKIP",
-   "reason": "Top holder 19.7% > 12% gate",
-   "entry_price": 3.506e-05,
-   "mcap": 35060,
-   "liq": 11448.9,
-   "h1": 41.26,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-08T05:30:47.650995+00:00",
-   "symbol": "CRYPTO",
-   "mint": "ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5",
-   "score": 94,
-   "decision": "SKIP",
-   "reason": "Top holder 39.4% > 12% gate",
-   "entry_price": 1.44e-05,
-   "mcap": 14384,
-   "liq": 6804.45,
-   "h1": -40.35,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -743,7 +743,7 @@
     "ballhog",
     "jim"
    ],
-   "last": "2026-12-08 23:30 UTC"
+   "last": "2026-12-09 00:30 UTC"
   },
   {
    "wallet": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
@@ -981,8 +981,8 @@
   {
    "symbol": "URANUS",
    "tag": "WATCH",
-   "h1": -1.7,
-   "ts": "2026-12-09 00:00 UTC"
+   "h1": 28.3,
+   "ts": "2026-12-09 00:30 UTC"
   },
   {
    "symbol": "DUDU",
@@ -998,9 +998,9 @@
   },
   {
    "symbol": "jim",
-   "tag": "FADING",
-   "h1": -29.5,
-   "ts": "2026-12-09 00:00 UTC"
+   "tag": "WATCH",
+   "h1": 1.5,
+   "ts": "2026-12-09 00:30 UTC"
   },
   {
    "symbol": "LC",
