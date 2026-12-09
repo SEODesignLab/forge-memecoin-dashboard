@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:34:53.108482+00:00",
+ "generated": "2026-12-09T07:04:53.294277+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3483,
-  "cohort_wallets": 1539,
+  "cohort_runs": 3484,
+  "cohort_wallets": 1540,
   "cohort_qualified": 310,
   "live_closes": 18,
   "live_wins": 4,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 115
+   "count": 114
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
@@ -39,10 +39,6 @@
   {
    "reason": "RugCheck risk 52>45",
    "count": 5
-  },
-  {
-   "reason": "Top holder 19.5% > 12% gate",
-   "count": 4
   },
   {
    "reason": "Top holder 17.5% > 12% gate",
@@ -71,9 +67,43 @@
   {
    "reason": "Top holder 17.8% > 12% gate",
    "count": 4
+  },
+  {
+   "reason": "Top holder 16.6% > 12% gate",
+   "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-09T07:01:40.588001+00:00",
+   "symbol": "Clownflare",
+   "mint": "4GaEuJzeQLk9QMeXLq1VqxmmoYinGeE4XvCufq7vpump",
+   "score": 98,
+   "decision": "SKIP",
+   "reason": "Top holder 14.8% > 12% gate",
+   "entry_price": 5.077e-05,
+   "mcap": 50780,
+   "liq": 14197.23,
+   "h1": 106,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-09T07:01:40.583034+00:00",
+   "symbol": "\u20bf",
+   "mint": "5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "Top holder 28.4% > 12% gate",
+   "entry_price": 3.782e-05,
+   "mcap": 37826,
+   "liq": 15233.38,
+   "h1": -20.57,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-09T06:31:01.840172+00:00",
    "symbol": "ForeFork",
@@ -643,36 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-08T14:30:59.493920+00:00",
-   "symbol": "Shitcoin",
-   "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
-   "score": 95,
-   "decision": "SKIP",
-   "reason": "Top holder 16.4% > 12% gate",
-   "entry_price": 3.928e-05,
-   "mcap": 39287,
-   "liq": 12720.81,
-   "h1": 61.28,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-08T14:00:54.893800+00:00",
-   "symbol": "SPACEDOG",
-   "mint": "H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 15.7% > 12% gate",
-   "entry_price": 5.077e-05,
-   "mcap": 50771,
-   "liq": 13997.46,
-   "h1": 106,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -956,9 +956,9 @@
   },
   {
    "symbol": "URANUS",
-   "tag": "WATCH",
-   "h1": -8.4,
-   "ts": "2026-12-09 06:30 UTC"
+   "tag": "FADING",
+   "h1": -20.1,
+   "ts": "2026-12-09 07:00 UTC"
   },
   {
    "symbol": "DUDU",
@@ -1005,8 +1005,8 @@
   {
    "symbol": "ForeFork",
    "tag": "CHASE",
-   "h1": 567.0,
-   "ts": "2026-12-09 06:30 UTC"
+   "h1": 246.0,
+   "ts": "2026-12-09 07:00 UTC"
   },
   {
    "symbol": "UNRUG",
