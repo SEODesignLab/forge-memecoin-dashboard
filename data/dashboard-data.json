@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:34:56.679566+00:00",
+ "generated": "2026-12-09T17:04:56.906727+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3503,
-  "cohort_wallets": 1648,
+  "cohort_runs": 3504,
+  "cohort_wallets": 1653,
   "cohort_qualified": 316,
   "live_closes": 18,
   "live_wins": 4,
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-09T17:01:10.458434+00:00",
+   "symbol": "Patchup",
+   "mint": "2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump",
+   "score": 112,
+   "decision": "SKIP",
+   "reason": "Top holder 14.0% > 12% gate",
+   "entry_price": 6.23e-05,
+   "mcap": 62214,
+   "liq": 16206.24,
+   "h1": 141,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-09T16:31:05.399678+00:00",
    "symbol": "LEANPAD",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-08T18:31:02.454408+00:00",
-   "symbol": "NOTHING",
-   "mint": "DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump",
-   "score": 100,
-   "decision": "SKIP",
-   "reason": "Liquidity $20274 < $25000",
-   "entry_price": 0.0001028,
-   "mcap": 102804,
-   "liq": 20274.31,
-   "h1": 247,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -717,18 +717,18 @@
  "wallets": [
   {
    "wallet": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
-   "hits": 161,
+   "hits": 162,
    "symbols": [
-    "QBTC",
     "2027",
     "Suzy",
     "FIONA",
     "Lucy",
     "PumpMas",
     "UNRUG",
-    "chomik"
+    "chomik",
+    "Wheel"
    ],
-   "last": "2026-12-09 16:30 UTC"
+   "last": "2026-12-09 17:00 UTC"
   },
   {
    "wallet": "gasTzr94Pmp4Gf8vknQnqxeYxdgwFjbgdJa4msYRpnB",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "SATINU",
-   "tag": "WATCH",
-   "h1": 1.0,
-   "ts": "2026-12-08 20:30 UTC"
-  },
-  {
    "symbol": "URANUS",
    "tag": "WATCH",
    "h1": -9.9,
@@ -1005,14 +999,20 @@
   {
    "symbol": "UNRUG",
    "tag": "WATCH",
-   "h1": 4.1,
-   "ts": "2026-12-09 16:30 UTC"
+   "h1": 0.5,
+   "ts": "2026-12-09 17:00 UTC"
   },
   {
    "symbol": "chomik",
-   "tag": "FADING",
-   "h1": -28.4,
-   "ts": "2026-12-09 16:30 UTC"
+   "tag": "WATCH",
+   "h1": 4.3,
+   "ts": "2026-12-09 17:00 UTC"
+  },
+  {
+   "symbol": "Wheel",
+   "tag": "WATCH",
+   "h1": -11.1,
+   "ts": "2026-12-09 17:00 UTC"
   }
  ],
  "live_closes": [
