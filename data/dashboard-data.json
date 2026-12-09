@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:04:56.146563+00:00",
+ "generated": "2026-12-09T15:34:56.321112+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3500,
-  "cohort_wallets": 1638,
-  "cohort_qualified": 314,
+  "cohort_runs": 3501,
+  "cohort_wallets": 1640,
+  "cohort_qualified": 315,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -26,7 +26,7 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 114
+   "count": 115
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-09T15:31:15.573560+00:00",
+   "symbol": "Cupsey",
+   "mint": "8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump",
+   "score": 109,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001658,
+   "mcap": 165805,
+   "liq": 26573.68,
+   "h1": 165,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-09T12:31:03.704417+00:00",
    "symbol": "UPDOG",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-08T18:01:19.698962+00:00",
-   "symbol": "HOE",
-   "mint": "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump",
-   "score": 97,
-   "decision": "SKIP",
-   "reason": "Liquidity $22970 < $25000",
-   "entry_price": 0.000131,
-   "mcap": 131012,
-   "liq": 22969.51,
-   "h1": 212,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -1011,8 +1011,8 @@
   {
    "symbol": "chomik",
    "tag": "WATCH",
-   "h1": 44.6,
-   "ts": "2026-12-09 15:00 UTC"
+   "h1": 20.0,
+   "ts": "2026-12-09 15:30 UTC"
   }
  ],
  "live_closes": [
