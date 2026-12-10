@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:04:59.516878+00:00",
+ "generated": "2026-12-10T00:34:59.697011+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,8 +9,8 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3516,
-  "cohort_wallets": 1756,
+  "cohort_runs": 3517,
+  "cohort_wallets": 1761,
   "cohort_qualified": 318,
   "live_closes": 18,
   "live_wins": 4,
@@ -33,10 +33,6 @@
    "count": 6
   },
   {
-   "reason": "Top holder 16.2% > 12% gate",
-   "count": 5
-  },
-  {
    "reason": "RugCheck risk 52>45",
    "count": 5
   },
@@ -47,6 +43,10 @@
   {
    "reason": "Top holder 18.3% > 12% gate",
    "count": 5
+  },
+  {
+   "reason": "Top holder 16.2% > 12% gate",
+   "count": 4
   },
   {
    "reason": "Top holder 21.8% > 12% gate",
@@ -74,6 +74,21 @@
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-10T00:31:36.832382+00:00",
+   "symbol": "ALT",
+   "mint": "EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump",
+   "score": 99,
+   "decision": "SKIP",
+   "reason": "Top holder 46.1% > 12% gate",
+   "entry_price": 5.694e-06,
+   "mcap": 5694,
+   "liq": 4207.43,
+   "h1": 43.82,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-10T00:01:29.313581+00:00",
    "symbol": "DOG",
@@ -658,21 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-09T00:31:13.197440+00:00",
-   "symbol": "Cloudfart",
-   "mint": "FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump",
-   "score": 90,
-   "decision": "SKIP",
-   "reason": "Liquidity $20623 < $25000",
-   "entry_price": 0.0001041,
-   "mcap": 104132,
-   "liq": 20622.54,
-   "h1": 322,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "ballhog",
-   "tag": "FADING",
-   "h1": -29.4,
-   "ts": "2026-12-08 16:30 UTC"
-  },
-  {
    "symbol": "jim",
    "tag": "WATCH",
    "h1": 11.9,
@@ -999,20 +993,26 @@
   {
    "symbol": "Wheel",
    "tag": "WATCH",
-   "h1": -1.8,
-   "ts": "2026-12-10 00:00 UTC"
+   "h1": 1.3,
+   "ts": "2026-12-10 00:30 UTC"
   },
   {
    "symbol": "LIANG",
    "tag": "WATCH",
-   "h1": -5.4,
-   "ts": "2026-12-10 00:00 UTC"
+   "h1": 7.1,
+   "ts": "2026-12-10 00:30 UTC"
   },
   {
    "symbol": "WW",
    "tag": "WATCH",
+   "h1": -2.3,
+   "ts": "2026-12-10 00:30 UTC"
+  },
+  {
+   "symbol": "ZOGE",
+   "tag": "WATCH",
    "h1": -4.2,
-   "ts": "2026-12-10 00:00 UTC"
+   "ts": "2026-12-10 00:30 UTC"
   }
  ],
  "live_closes": [
