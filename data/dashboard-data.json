@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:04:00.606844+00:00",
+ "generated": "2026-12-10T03:34:00.767250+00:00",
  "mode": "PAPER \u2014 live buys off",
  "summary": {
   "paper_rows": 500,
@@ -9,9 +9,9 @@
   "paper_wins": 2,
   "paper_win_rate": 0.5,
   "need_settled": 50,
-  "cohort_runs": 3522,
-  "cohort_wallets": 1793,
-  "cohort_qualified": 319,
+  "cohort_runs": 3523,
+  "cohort_wallets": 1806,
+  "cohort_qualified": 320,
   "live_closes": 18,
   "live_wins": 4,
   "live_pnl_usdc": -12.71,
@@ -26,11 +26,11 @@
  "skip_reasons": [
   {
    "reason": "No cohort wallet with 3+ hits on this mint",
-   "count": 113
+   "count": 114
   },
   {
    "reason": "Top holder 19.7% > 12% gate",
-   "count": 6
+   "count": 5
   },
   {
    "reason": "RugCheck risk 52>45",
@@ -43,10 +43,6 @@
   {
    "reason": "Top holder 18.3% > 12% gate",
    "count": 5
-  },
-  {
-   "reason": "Top holder 21.8% > 12% gate",
-   "count": 4
   },
   {
    "reason": "Top holder 18.7% > 12% gate",
@@ -69,11 +65,60 @@
    "count": 4
   },
   {
+   "reason": "Top holder 12.7% > 12% gate",
+   "count": 4
+  },
+  {
    "reason": "Top holder 13.4% > 12% gate",
    "count": 4
   }
  ],
  "paper": [
+  {
+   "ts": "2026-12-10T03:30:17.989565+00:00",
+   "symbol": "SHRINCS",
+   "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+   "score": 93,
+   "decision": "SKIP",
+   "reason": "No cohort wallet with 3+ hits on this mint",
+   "entry_price": 0.0001934,
+   "mcap": 193404,
+   "liq": 39577.01,
+   "h1": 271,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-10T03:30:17.983173+00:00",
+   "symbol": "QOGE",
+   "mint": "4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump",
+   "score": 95,
+   "decision": "SKIP",
+   "reason": "Top holder 20.0% > 12% gate",
+   "entry_price": 4.338e-05,
+   "mcap": 43336,
+   "liq": 16483.98,
+   "h1": -3.52,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
+  {
+   "ts": "2026-12-10T03:30:17.978046+00:00",
+   "symbol": "QUANTICULAR",
+   "mint": "6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump",
+   "score": 100,
+   "decision": "SKIP",
+   "reason": "Top holder 12.7% > 12% gate",
+   "entry_price": 7.652e-05,
+   "mcap": 76431,
+   "liq": 18528.48,
+   "h1": 201,
+   "settled": false,
+   "exit_price": null,
+   "pnl_pct": null
+  },
   {
    "ts": "2026-12-10T02:30:14.674417+00:00",
    "symbol": "ANI",
@@ -628,51 +673,6 @@
    "settled": false,
    "exit_price": null,
    "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-09T04:01:18.163976+00:00",
-   "symbol": "Billy",
-   "mint": "6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump",
-   "score": 93,
-   "decision": "SKIP",
-   "reason": "Top holder 19.5% > 12% gate",
-   "entry_price": 3.145e-05,
-   "mcap": 31394,
-   "liq": 10677.49,
-   "h1": 28.17,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-09T03:31:16.769610+00:00",
-   "symbol": "topblast",
-   "mint": "5Eq2pwUew2GkxNUtkMESoTK4J4ztgkm8NunVSbSBpump",
-   "score": 98,
-   "decision": "SKIP",
-   "reason": "Top holder 18.7% > 12% gate",
-   "entry_price": 2.401e-05,
-   "mcap": 24016,
-   "liq": 9090.66,
-   "h1": -5.2,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
-  },
-  {
-   "ts": "2026-12-09T03:01:34.266385+00:00",
-   "symbol": "CLAVICULAR",
-   "mint": "AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump",
-   "score": 104,
-   "decision": "SKIP",
-   "reason": "Liquidity $22817 < $25000",
-   "entry_price": 0.0001309,
-   "mcap": 130939,
-   "liq": 22816.86,
-   "h1": 146,
-   "settled": false,
-   "exit_price": null,
-   "pnl_pct": null
   }
  ],
  "narrative_paper": [
@@ -822,18 +822,18 @@
   },
   {
    "wallet": "GLiCiNEnku3pQsmkVkRvnDLbfUN9BWbsrPDWLdPaADng",
-   "hits": 43,
+   "hits": 44,
    "symbols": [
-    "FIONA",
     "Rizzmas",
     "STEADY",
     "XRP1000",
     "BLACKOUT",
     "OMNI",
     "CBUCKS",
-    "URANUS"
+    "URANUS",
+    "WW"
    ],
-   "last": "2026-12-09 02:00 UTC"
+   "last": "2026-12-10 03:30 UTC"
   },
   {
    "wallet": "HFX2dqzyQeRAdkjp41D4qThfsPPSyBDkVoruBr93zhY9",
@@ -943,12 +943,6 @@
  ],
  "mints": [
   {
-   "symbol": "QWANTA",
-   "tag": "FADING",
-   "h1": -36.6,
-   "ts": "2026-12-09 00:00 UTC"
-  },
-  {
    "symbol": "UEI",
    "tag": "WATCH",
    "h1": 14.4,
@@ -993,26 +987,32 @@
   {
    "symbol": "WW",
    "tag": "WATCH",
-   "h1": 3.4,
-   "ts": "2026-12-10 03:00 UTC"
+   "h1": -0.9,
+   "ts": "2026-12-10 03:30 UTC"
   },
   {
    "symbol": "ZOGE",
    "tag": "WATCH",
-   "h1": 2.9,
-   "ts": "2026-12-10 03:00 UTC"
+   "h1": 8.1,
+   "ts": "2026-12-10 03:30 UTC"
   },
   {
    "symbol": "HOLD",
    "tag": "WATCH",
-   "h1": 26.8,
-   "ts": "2026-12-10 03:00 UTC"
+   "h1": 78.2,
+   "ts": "2026-12-10 03:30 UTC"
   },
   {
    "symbol": "QEPE",
+   "tag": "CHASE",
+   "h1": 212.0,
+   "ts": "2026-12-10 03:30 UTC"
+  },
+  {
+   "symbol": "SPRTN",
    "tag": "WATCH",
-   "h1": 131.0,
-   "ts": "2026-12-10 03:00 UTC"
+   "h1": -1.4,
+   "ts": "2026-12-10 03:30 UTC"
   }
  ],
  "live_closes": [
